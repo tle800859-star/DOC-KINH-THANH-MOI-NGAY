@@ -1,6 +1,7 @@
-/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.
+/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.1.
    5 lộ trình, ngân hàng bài kiểm tra, suy ngẫm, trích dẫn và 42 video ngắn giữ nguyên văn từ v4.
-   v5 thêm: 42 video bài giảng dài (mỗi lộ trình/tháng một video dài bên cạnh video ngắn). */
+   v5 thêm: 42 video bài giảng dài (mỗi lộ trình/tháng một video dài bên cạnh video ngắn).
+   v5.1 sửa: thay 12 video đã hỏng (hình thu nhỏ xám) — 2 video ngắn Lộ Trình 2 Tháng 2–3, 3 video ngắn Lộ Trình 4, 4 video ngắn Lộ Trình 5, 3 video dài (Lộ Trình 2 Tháng 6, Lộ Trình 3 Tháng 3, Lộ Trình 5 Tháng 5). */
 (function (global) {
   "use strict";
   var DATA = {
@@ -6348,16 +6349,16 @@
    {
     "month": 2,
     "theme": "Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ Trọng Thể & Thầy Tế Lễ Mên-chi-xê-đéc",
-    "id": "R1tC9s1y3oA",
-    "title": "Các lễ trọng thể trong Siôn",
-    "duration": "4:11"
+    "id": "CtWb58AKRkQ",
+    "title": "Các lễ trọng thể trong Siôn và sự cứu rỗi",
+    "duration": "4:10"
    },
    {
     "month": 3,
     "theme": "Hành Trình Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
-    "id": "n_0zq7C8QeQ",
+    "id": "ivW3qu1bVXg",
     "title": "Hãy nhớ ngày Sabát đặng làm nên ngày thánh",
-    "duration": "4:04"
+    "duration": "4:03"
    },
    {
     "month": 4,
@@ -6485,9 +6486,9 @@
    {
     "month": 3,
     "theme": "Lòng Hiếu Kính Cha Mẹ & Sự Khôn Ngoan Tuổi Trẻ",
-    "id": "zTQnXQhXa3I",
-    "title": "Hãy hiếu kính cha mẹ ngươi",
-    "duration": "4:28"
+    "id": "zyTNMxTrZlw",
+    "title": "Hiếu kính cha mẹ và phước lành của Đức Chúa Trời",
+    "duration": "4:27"
    },
    {
     "month": 4,
@@ -6499,25 +6500,25 @@
    {
     "month": 5,
     "theme": "Tình Bạn Thánh Sạch & Thái Độ Sống Vui Mừng",
-    "id": "U8TqI9pR7M0",
-    "title": "Hãy vui mừng mãi mãi",
-    "duration": "8:06"
+    "id": "HmDLrhb3M90",
+    "title": "Sẽ gặt hái cách vui mừng",
+    "duration": "5:51"
    },
    {
     "month": 6,
     "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem & Hy Vọng Nước Thiên Đàng",
-    "id": "5oA2vYv9v0A",
-    "title": "Cô Dâu của Chiên Con là Giê-ru-sa-lem trên trời, tức Đức Chúa Trời Mẹ",
-    "duration": "4:36"
+    "id": "RQEWhaEfyQ4",
+    "title": "Cô Dâu của Tiệc cưới Nước Thiên Đàng là Đức Chúa Trời Mẹ",
+    "duration": "4:35"
    }
   ],
   "cap3": [
    {
     "month": 1,
     "theme": "Bản Sắc Con Cái Đức Chúa Trời & Lẽ Thật Elohim",
-    "id": "wWk2wKqQYhE",
-    "title": "Đức Chúa Trời của chúng ta, những người tin vào Đức Chúa Trời Cha và Đức Chúa Trời Mẹ Elohim",
-    "duration": "2:57"
+    "id": "5XY17eCeD9Q",
+    "title": "Quý vị có biết Đức Chúa Trời Êlôhim không?",
+    "duration": "7:01"
    },
    {
     "month": 2,
@@ -6536,23 +6537,23 @@
    {
     "month": 4,
     "theme": "Sự Khôn Ngoan Đỉnh Cao & Định Hướng Tương Lai",
-    "id": "eK2S3QnQYhE",
-    "title": "Người khôn ngoan nhất",
-    "duration": "3:39"
+    "id": "oPF8-JY-tEc",
+    "title": "Những người được đảm bảo hạnh phúc ở hiện tại và tương lai",
+    "duration": "4:56"
    },
    {
     "month": 5,
     "theme": "Lẽ Thật Đức Chúa Trời Mẹ & Luật Khăn Trùm Đầu",
-    "id": "eK6F3QnQYhE",
-    "title": "Điều răn cảm tạ",
-    "duration": "4:41"
+    "id": "1UzIavAkh7w",
+    "title": "Khăn trùm đầu",
+    "duration": "3:35"
    },
    {
     "month": 6,
     "theme": "Ấn Bảo Vệ & Nước Sự Sống Thiên Đàng",
-    "id": "8CKK3QnQYhE",
+    "id": "8CKKjM8hyCc",
     "title": "Vợ Mới, Đấng ban nước sự sống, là Đức Chúa Trời Mẹ",
-    "duration": "4:18"
+    "duration": "4:17"
    }
   ]
  },
@@ -6567,16 +6568,16 @@
   {
    "month": 2,
    "theme": "Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ Trọng Thể & Thầy Tế Lễ Mên-chi-xê-đéc",
-   "id": "R1tC9s1y3oA",
-   "title": "Các lễ trọng thể trong Siôn",
-   "duration": "4:11"
+   "id": "CtWb58AKRkQ",
+   "title": "Các lễ trọng thể trong Siôn và sự cứu rỗi",
+   "duration": "4:10"
   },
   {
    "month": 3,
    "theme": "Hành Trình Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
-   "id": "n_0zq7C8QeQ",
+   "id": "ivW3qu1bVXg",
    "title": "Hãy nhớ ngày Sabát đặng làm nên ngày thánh",
-   "duration": "4:04"
+   "duration": "4:03"
   },
   {
    "month": 4,
@@ -7053,9 +7054,9 @@
   {
    "month": 6,
    "theme": "Lễ Vượt Qua Phá Thần Tượng (Ê-xê-chia & Giô-si-a) & Thư Tín Ngục Tù",
-   "id": "L0jWmQ_7kNk",
-   "title": "Đức Chúa Trời ban sự tha tội cho loài người",
-   "duration": "35:00",
+   "id": "Cqn8V5QG-5A",
+   "title": "Lời hứa vĩ đại của Lễ Vượt Qua",
+   "duration": "36:25",
    "kind": "long"
   },
   {
@@ -7225,9 +7226,9 @@
   {
    "month": 3,
    "theme": "Hội Thánh Sơ Khai & Các Thư Tín Truyền Giáo Sa-bát",
-   "id": "-p1uK7x1E9U",
-   "title": "Hội Thánh của Đức Chúa Trời được lập trên nền các sứ đồ và các đấng tiên tri",
-   "duration": "32:53",
+   "id": "9vohVImszXY",
+   "title": "Hội Thánh của Đức Chúa Trời được dựng lên trên nền của các sứ đồ",
+   "duration": "32:52",
    "kind": "long"
   },
   {
@@ -7341,9 +7342,9 @@
   {
    "month": 5,
    "theme": "Lẽ Thật Đức Chúa Trời Mẹ & Luật Khăn Trùm Đầu",
-   "id": "a7e4k2m2Z9A",
-   "title": "Đừng quên luật pháp của Đức Chúa Trời",
-   "duration": "28:00",
+   "id": "TdhwK4L6a_I",
+   "title": "Đức Chúa Trời Mẹ và sự sống đời đời",
+   "duration": "30:04",
    "kind": "long"
   },
   {

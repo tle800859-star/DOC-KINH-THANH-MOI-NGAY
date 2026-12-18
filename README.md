@@ -1,4 +1,6 @@
-# Đọc Kinh Thánh Mỗi Ngày — Bản v5 (thêm video bài giảng dài)
+# Đọc Kinh Thánh Mỗi Ngày — Bản v5.1 (sửa 12 video hỏng)
+
+Bản v5.1 **giữ nguyên toàn bộ v5**, chỉ thay 12 video đã hỏng (hình thu nhỏ xám, không phát được) bằng video cùng kênh chính thức @wmscog_vi: 2 video ngắn Lộ Trình 2 (Tháng 2 “Các lễ trọng thể trong Siôn và sự cứu rỗi” 4:10; Tháng 3 “Hãy nhớ ngày Sabát đặng làm nên ngày thánh” 4:03), 3 video ngắn Lộ Trình 4 (Tháng 3, 5, 6), 4 video ngắn Lộ Trình 5 (Tháng 1, 4, 5, 6) và 3 video bài giảng dài (Lộ Trình 2 Tháng 6, Lộ Trình 3 Tháng 3, Lộ Trình 5 Tháng 5). Toàn bộ 84 video đã được kiểm tra hình thu nhỏ còn hoạt động.
 
 Bản v5 **giữ nguyên toàn bộ v4**: 5 lộ trình gốc, bài kiểm tra của từng lộ trình, 42 bài suy ngẫm, 107 trích dẫn Phan Khôi 1925 và 42 video ngắn. Điểm mới duy nhất là thêm **42 video bài giảng dài**.
 
