@@ -1,4 +1,4 @@
-/* Đọc Kinh Thánh Mỗi Ngày v3 — 5 lộ trình gốc + bài kiểm tra từng tháng. */
+/* Đọc Kinh Thánh Mỗi Ngày v4 — 5 lộ trình gốc + bài kiểm tra; video và suy ngẫm theo lộ trình (42 video, 42 bài), trích dẫn Phan Khôi 1925. */
 (function () {
   "use strict";
   var DATA = window.BIBLE_DATA;
@@ -31,7 +31,10 @@
     search: "",
     filter: "all",
     quizMonth: 1,
-    highlightId: null
+    highlightId: null,
+    quoteTopic: "all",
+    quoteSituation: "all",
+    quoteSearch: ""
   };
   function plan() { return planByCode[state.planCode]; }
   function dayId(month, day) { return "m" + month + "d" + day; }
@@ -79,6 +82,8 @@
     $("search-input").value = "";
     try { localStorage.setItem("saved_reading_plan_mode", code); } catch (e) {}
     renderAll();
+    renderVideos();
+    renderReflections();
   }
 
   /* ---------- Tiến độ ---------- */
@@ -290,21 +295,44 @@
 
   /* ---------- Suy ngẫm / Video / Trích dẫn ---------- */
   function renderReflections() {
-    $("reflection-grid").innerHTML = DATA.REFLECTIONS.map(function (r, i) {
-      return '<article class="reflection-card"><h3>' + esc(r.title) + "</h3><p>" + esc(r.excerpt) + "</p>" +
-        '<button type="button" class="btn btn-outline" data-reflection="' + i + '">Đọc bài suy ngẫm</button></article>';
+    var curMonth = new Date().getMonth() + 1;
+    var list = (DATA.REFLECTIONS_BY_PLAN && DATA.REFLECTIONS_BY_PLAN[state.planCode]) || DATA.REFLECTIONS;
+    var lead = $("reflection-lead");
+    if (lead) lead.textContent = "Đang hiện " + list.length + " bài suy ngẫm của lộ trình bạn đang chọn, theo từng tháng, kèm link đọc bài gốc trên WATV. Bài của tháng hiện tại được làm nổi bật.";
+    $("reflection-grid").innerHTML = list.map(function (r, i) {
+      var cur = r.month === curMonth;
+      return '<article class="reflection-card' + (cur ? " current-month" : "") + '">' +
+        (cur ? '<p class="current-badge">Tháng hiện tại</p>' : "") +
+        "<h3>" + esc(r.title) + "</h3>" +
+        '<p class="reflection-verse">' + esc(r.verseRef) + "</p><p>" + esc(r.excerpt) + "</p>" +
+        '<button type="button" class="btn btn-outline" data-reflection="' + i + '">Đọc bài suy ngẫm</button> ' +
+        '<a class="btn btn-ghost" href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener">Đọc bài gốc trên WATV</a></article>';
     }).join("");
     Array.prototype.forEach.call($("reflection-grid").querySelectorAll("[data-reflection]"), function (btn) {
       btn.addEventListener("click", function () {
-        var r = DATA.REFLECTIONS[Number(btn.getAttribute("data-reflection"))];
-        openModal(r.title, r.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join(""));
+        var r = list[Number(btn.getAttribute("data-reflection"))];
+        openModal(r.title,
+          '<p class="reflection-verse"><strong>Câu gốc chính:</strong> ' + esc(r.verseRef) + "</p>" +
+          r.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
+          "<p><strong>Câu hỏi tự xét:</strong> " + esc(r.question) + "</p>" +
+          "<p><strong>Lời cầu nguyện:</strong> " + esc(r.prayer) + "</p>" +
+          '<p><a href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener">Đọc bài gốc trên WATV</a></p>');
       });
     });
   }
   function renderVideos() {
-    $("video-grid").innerHTML = DATA.VIDEOS.map(function (v) {
-      return '<article class="video-card"><h3>' + esc(v.title) + "</h3>" +
-        '<button type="button" class="btn btn-primary" data-video="' + esc(v.id) + '" aria-label="Phát video ' + esc(v.title) + '">▶ Phát video</button>' +
+    var list = (DATA.VIDEOS_BY_PLAN && DATA.VIDEOS_BY_PLAN[state.planCode]) || DATA.VIDEOS || [];
+    var lead = $("video-lead");
+    if (lead) lead.textContent = "Đang hiện " + list.length + " video của lộ trình bạn đang chọn, theo từng tháng. Nhấn vào hình để phát (video chỉ tải khi bạn nhấn).";
+    $("video-grid").innerHTML = list.map(function (v) {
+      return '<article class="video-card">' +
+        '<button type="button" class="video-thumb" data-video="' + esc(v.id) + '" aria-label="Phát video Tháng ' + v.month + ": " + esc(v.title) + '">' +
+        '<img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" loading="lazy">' +
+        '<span class="video-play" aria-hidden="true">▶</span>' +
+        (v.duration ? '<span class="video-duration">' + esc(v.duration) + "</span>" : "") +
+        "</button>" +
+        '<div class="video-meta"><p class="video-month">Tháng ' + v.month + (v.theme ? " · " + esc(v.theme) : "") + "</p>" +
+        "<h3>" + esc(v.title) + "</h3></div>" +
         '<div class="video-frame" id="frame-' + esc(v.id) + '"></div></article>';
     }).join("");
     Array.prototype.forEach.call($("video-grid").querySelectorAll("[data-video]"), function (btn) {
@@ -315,24 +343,88 @@
       });
     });
   }
+  function quoteCard(v, personalIdx) {
+    var tags = (v.topics || []).concat(v.situations || []);
+    if (v.topic && tags.indexOf(v.topic) === -1) tags.push(v.topic);
+    var tagHtml = tags.map(function (t) { return '<span class="quote-topic">' + esc(t) + "</span>"; }).join(" ");
+    return '<article class="quote-card' + (personalIdx != null ? " personal" : "") + '"><p>“' + esc(v.text) + '”</p>' +
+      '<p class="quote-ref">' + esc(v.reference) + (personalIdx == null ? ' · <span class="quote-source">Bản dịch Phan Khôi 1925</span>' : "") + "</p>" +
+      (tagHtml ? '<p class="quote-tags">' + tagHtml + "</p>" : "") +
+      '<p class="quote-actions"><button type="button" class="btn btn-small btn-outline" data-copy-quote="' + esc(v.reference) + '">Sao chép</button> ' +
+      '<button type="button" class="btn btn-small btn-outline" data-share-quote="' + esc(v.reference) + '">Chia sẻ</button>' +
+      (personalIdx != null ? ' <button type="button" class="btn btn-small btn-danger-ghost" data-del-quote="' + personalIdx + '">Xóa</button>' : "") +
+      '</p><p class="form-note quote-status" aria-live="polite"></p></article>';
+  }
+  function findQuote(ref) {
+    var all = (DATA.QUOTES || []).concat(storeGet("personal_quotes", []));
+    for (var i = 0; i < all.length; i++) if (all[i].reference === ref) return all[i];
+    return null;
+  }
+  function copyText(text, statusEl) {
+    function done() { if (statusEl) statusEl.textContent = "Đã sao chép trích dẫn."; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  }
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  function renderQuoteFilters() {
+    function fill(id, items, allLabel, current) {
+      $(id).innerHTML = '<option value="all">' + allLabel + "</option>" + items.map(function (t) {
+        return '<option value="' + esc(t) + '"' + (t === current ? " selected" : "") + ">" + esc(t) + "</option>";
+      }).join("");
+    }
+    fill("quote-topic-filter", DATA.QUOTE_TOPICS || [], "Tất cả chủ đề", state.quoteTopic);
+    fill("quote-situation-filter", DATA.QUOTE_SITUATIONS || [], "Tất cả tình trạng", state.quoteSituation);
+  }
   function renderQuotes() {
+    renderQuoteFilters();
+    var q = norm(state.quoteSearch.trim());
+    var built = (DATA.QUOTES || []).filter(function (v) {
+      if (state.quoteTopic !== "all" && (v.topics || []).indexOf(state.quoteTopic) === -1) return false;
+      if (state.quoteSituation !== "all" && (v.situations || []).indexOf(state.quoteSituation) === -1) return false;
+      if (q && norm(v.text + " " + v.reference + " " + (v.topics || []).join(" ") + " " + (v.situations || []).join(" ")).indexOf(q) === -1) return false;
+      return true;
+    });
     var personal = storeGet("personal_quotes", []);
-    var built = DATA.VERSES.map(function (v) {
-      return '<article class="quote-card"><p>“' + esc(v.text) + '”</p><p class="quote-ref">' + esc(v.reference) +
-        (v.topic ? ' · <span class="quote-topic">' + esc(v.topic) + "</span>" : "") + "</p></article>";
-    }).join("");
-    var mine = personal.map(function (v, i) {
-      return '<article class="quote-card personal"><p>“' + esc(v.text) + '”</p><p class="quote-ref">' + esc(v.reference) +
-        (v.topic ? ' · <span class="quote-topic">' + esc(v.topic) + "</span>" : "") + "</p>" +
-        '<button type="button" class="btn btn-small btn-danger-ghost" data-del-quote="' + i + '">Xóa trích dẫn này</button></article>';
-    }).join("");
-    $("quote-grid").innerHTML = built + mine;
+    var showPersonal = state.quoteTopic === "all" && state.quoteSituation === "all" && !q;
+    $("quote-count").textContent = built.length + " trích dẫn Phan Khôi 1925" +
+      (state.quoteTopic !== "all" ? " · chủ đề: " + state.quoteTopic : "") +
+      (state.quoteSituation !== "all" ? " · tình trạng: " + state.quoteSituation : "") + ".";
+    $("quote-grid").innerHTML =
+      (built.length ? built.map(function (v) { return quoteCard(v, null); }).join("") : '<p class="empty-state">Không có trích dẫn nào khớp bộ lọc/tìm kiếm.</p>') +
+      (showPersonal ? personal.map(function (v, i) { return quoteCard(v, i); }).join("") : "");
     Array.prototype.forEach.call($("quote-grid").querySelectorAll("[data-del-quote]"), function (btn) {
       btn.addEventListener("click", function () {
         var arr = storeGet("personal_quotes", []);
         arr.splice(Number(btn.getAttribute("data-del-quote")), 1);
         storeSet("personal_quotes", arr);
         renderQuotes();
+      });
+    });
+    Array.prototype.forEach.call($("quote-grid").querySelectorAll("[data-copy-quote]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var v = findQuote(btn.getAttribute("data-copy-quote"));
+        if (v) copyText("“" + v.text + "” — " + v.reference + " (Bản dịch Phan Khôi 1925)", btn.closest(".quote-card").querySelector(".quote-status"));
+      });
+    });
+    Array.prototype.forEach.call($("quote-grid").querySelectorAll("[data-share-quote]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var v = findQuote(btn.getAttribute("data-share-quote"));
+        if (!v) return;
+        var text = "“" + v.text + "” — " + v.reference + " (Bản dịch Phan Khôi 1925)";
+        var statusEl = btn.closest(".quote-card").querySelector(".quote-status");
+        if (navigator.share) {
+          navigator.share({ title: "Trích dẫn Kinh Thánh", text: text }).catch(function () {});
+        } else {
+          copyText(text, statusEl);
+          if (statusEl) statusEl.textContent = "Thiết bị chưa hỗ trợ chia sẻ trực tiếp — đã sao chép để bạn dán gửi.";
+        }
       });
     });
   }
@@ -365,6 +457,9 @@
     var day = m.schedule[Math.min(now.getDate(), m.schedule.length) - 1].day;
     gotoDay(month, day);
   });
+  $("quote-topic-filter").addEventListener("change", function () { state.quoteTopic = this.value; renderQuotes(); });
+  $("quote-situation-filter").addEventListener("change", function () { state.quoteSituation = this.value; renderQuotes(); });
+  $("quote-search").addEventListener("input", function () { state.quoteSearch = this.value; renderQuotes(); });
   $("quote-form").addEventListener("submit", function (e) {
     e.preventDefault();
     var arr = storeGet("personal_quotes", []);

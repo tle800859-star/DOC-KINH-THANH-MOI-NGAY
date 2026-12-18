@@ -1,6 +1,7 @@
-/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v3.
-   5 lộ trình và ngân hàng bài kiểm tra được khôi phục nguyên văn từ bản gốc
-   (watvPlanData1925.js và index.html cũ). Muốn sửa nội dung: sửa trong file này. */
+/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v4.
+   5 lộ trình và ngân hàng bài kiểm tra giữ nguyên văn từ v3/bản gốc.
+   v4 thêm: video và suy ngẫm theo từng lộ trình (42 video, 42 bài suy ngẫm),
+   trích dẫn Phan Khôi 1925 theo chủ đề và theo tình trạng. */
 (function (global) {
   "use strict";
   var DATA = {
@@ -4916,154 +4917,2098 @@
  },
  "VERSES": [
   {
-   "text": "Lời Chúa là ngọn đèn cho chân tôi, là ánh sáng cho đường lối tôi.",
-   "reference": "Thi-thiên 119:105",
-   "topic": "Lời Chúa"
+   "text": "Vả, đức-tin là sự biết chắc vững-vàng của những điều mình đương trông-mong, là bằng-cớ của những điều mình chẳng xem thấy.",
+   "reference": "Hê-bơ-rơ 11:1",
+   "topic": "Đức tin"
   },
   {
-   "text": "Đức Giê-hô-va là Đấng chăn giữ tôi: tôi sẽ chẳng thiếu thốn gì.",
-   "reference": "Thi-thiên 23:1",
-   "topic": "Nương cậy"
+   "text": "Vả, không có đức-tin, thì chẳng hề có thế nào ở cho đẹp ý Ngài; vì kẻ đến gần Đức Chúa Trời phải tin rằng có Đức Chúa Trời, và Ngài là Đấng hay thưởng cho kẻ tìm-kiếm Ngài.",
+   "reference": "Hê-bơ-rơ 11:6",
+   "topic": "Đức tin"
   },
   {
-   "text": "Đừng sợ, vì Ta ở cùng ngươi; chớ kinh hãi, vì Ta là Đức Chúa Trời ngươi. Ta sẽ làm cho ngươi bền vững, phải, Ta sẽ giúp đỡ ngươi.",
-   "reference": "Ê-sai 41:10",
-   "topic": "Can đảm"
-  },
-  {
-   "text": "Ta để sự bình an lại cho các ngươi; Ta ban sự bình an của Ta cho các ngươi. Lòng các ngươi chớ bối rối và đừng sợ hãi.",
-   "reference": "Giăng 14:27",
-   "topic": "Bình an"
-  },
-  {
-   "text": "Ân điển Ta đủ cho ngươi rồi, vì sức mạnh của Ta nên trọn vẹn trong sự yếu đuối.",
-   "reference": "2 Cô-rinh-tô 12:9",
-   "topic": "Ân điển"
-  },
-  {
-   "text": "Tôi làm được mọi sự nhờ Đấng ban thêm sức cho tôi.",
-   "reference": "Phi-líp 4:13",
-   "topic": "Sức lực"
-  },
-  {
-   "text": "Vậy anh em chớ bỏ sự tin chắc mình, vốn có một phần thưởng lớn lao.",
-   "reference": "Hê-bơ-rơ 10:35",
-   "topic": "Bền đỗ"
-  },
-  {
-   "text": "Đức tin đến bởi sự người ta nghe, mà người ta nghe là khi lời Đức Chúa Trời được rao giảng.",
+   "text": "Như vậy, đức-tin đến bởi sự người ta nghe, mà người ta nghe, là khi lời của Đấng Christ được rao-giảng.",
    "reference": "Rô-ma 10:17",
    "topic": "Đức tin"
   },
   {
-   "text": "Các ngươi nhờ trái nó mà biết nó. Nào có ai hái trái nho nơi bụi gai, hay là trái vả nơi bụi tật lê bao giờ?",
-   "reference": "Ma-thi-ơ 7:16",
-   "topic": "Đời sống"
+   "text": "— vì chúng ta bước đi bởi đức-tin, chớ chẳng phải bởi mắt thấy.",
+   "reference": "II Cô-rinh-tô 5:7",
+   "topic": "Đức tin"
   },
   {
-   "text": "Ví bằng trong anh em có kẻ thiếu sự khôn ngoan, hãy cầu xin Đức Chúa Trời, là Đấng ban cho mọi người cách rộng rãi, không trách móc ai, thì kẻ ấy sẽ được ban cho.",
-   "reference": "Gia-cơ 1:5",
-   "topic": "Khôn ngoan"
+   "text": "Tôi đã bị đóng đinh vào thập-tự-giá với Đấng Christ, mà tôi sống, không phải là tôi sống nữa, nhưng Đấng Christ sống trong tôi; nay tôi còn sống trong xác-thịt, ấy là tôi sống trong đức-tin của Con Đức Chúa Trời, là Đấng đã yêu tôi, và đã phó chính mình Ngài vì tôi.",
+   "reference": "Ga-la-ti 2:20",
+   "topic": "Đức tin"
   },
   {
-   "text": "Đức Giê-hô-va ở gần những người có lòng đau thương, và cứu vớt kẻ có tâm hồn tan vỡ.",
-   "reference": "Thi-thiên 34:18",
-   "topic": "An ủi"
+   "text": "vì hễ sự gì sanh bởi Đức Chúa Trời, thì thắng hơn thế-gian; và sự thắng hơn thế-gian, ấy là đức-tin của chúng ta.",
+   "reference": "I Giăng 5:4",
+   "topic": "Đức tin"
   },
   {
-   "text": "Hỡi tâm hồn tôi, sao ngươi sờn lòng? Sao ngươi bồn chồn trong mình tôi? Hãy hy vọng nơi Đức Chúa Trời; tôi sẽ còn ngợi khen Ngài nữa.",
-   "reference": "Thi-thiên 42:11",
-   "topic": "Hy vọng"
-  },
-  {
-   "text": "Thịt xương tôi và lòng tôi hao mòn; nhưng Đức Chúa Trời là sức mạnh của lòng tôi, và là phần của tôi đời đời.",
-   "reference": "Thi-thiên 73:26",
-   "topic": "Sức lực"
-  },
-  {
-   "text": "Chớ lo bối rối chi cả, nhưng trong mọi sự hãy dùng lời cầu nguyện, tạ ơn, và sự nài xin mà trình các sự cầu xin của mình cho Đức Chúa Trời. Sự bình an của Đức Chúa Trời vượt quá mọi sự hiểu biết, sẽ giữ lòng và ý tưởng anh em trong Đức Chúa Giê-xu Cơ Đốc.",
-   "reference": "Phi-líp 4:6-7",
-   "topic": "Cầu nguyện"
-  },
-  {
-   "text": "Dầu khi tôi đi trong trũng bóng chết, tôi sẽ chẳng sợ tai họa nào; vì Chúa ở cùng tôi; gậy của Chúa và gậy tựa của Chúa an ủi tôi.",
-   "reference": "Thi-thiên 23:4",
-   "topic": "An ủi"
-  },
-  {
-   "text": "Ta đã bảo các ngươi những điều đó, hầu cho các ngươi có sự bình an trong Ta. Các ngươi sẽ có sự hoạn nạn trong thế gian, nhưng hãy yên lòng, Ta đã thắng thế gian rồi!",
-   "reference": "Giăng 16:33",
+   "text": "Ta để sự bình-an lại cho các ngươi; ta ban sự bình-an ta cho các ngươi; ta cho các ngươi sự bình-an chẳng phải như thế-gian cho. Lòng các ngươi chớ bối-rối và đừng sợ-hãi.",
+   "reference": "Giăng 14:27",
    "topic": "Bình an"
   },
   {
-   "text": "Hãy giữ vững sự xưng nhận về hy vọng chúng ta không chuyển lay, vì Đấng đã hứa là trung tín.",
-   "reference": "Hê-bơ-rơ 10:23",
+   "text": "Sự bình-an của Đức Chúa Trời vượt-quá mọi sự hiểu-biết, sẽ giữ-gìn lòng và ý-tưởng anh em trong Đức Chúa Jêsus-Christ.",
+   "reference": "Phi-líp 4:7",
+   "topic": "Bình an"
+  },
+  {
+   "text": "Người nào để trí mình nương-dựa nơi Ngài, thì Ngài sẽ gìn-giữ người trong sự bình-yên trọn-vẹn, vì người nhờ-cậy Ngài.",
+   "reference": "Ê-sai 26:3",
+   "topic": "Bình an"
+  },
+  {
+   "text": "Đức Giê-hô-va sẽ ban sức-mạnh cho dân-sự Ngài; Đức Giê-hô-va sẽ chúc phước bình-an cho dân-sự Ngài.",
+   "reference": "Thi-thiên 29:11",
+   "topic": "Bình an"
+  },
+  {
+   "text": "Nguyền xin sự bình-an của Đấng Christ cai-trị trong lòng anh em, là bình-an mà anh em đã được gọi đến đặng hiệp nên một thể; lại phải biết ơn.",
+   "reference": "Cô-lô-se 3:15",
+   "topic": "Bình an"
+  },
+  {
+   "text": "Cầu-xin Đức Giê-hô-va đoái xem ngươi và ban bình-an cho ngươi!",
+   "reference": "Dân-số Ký 6:26",
+   "topic": "Bình an"
+  },
+  {
+   "text": "Vậy xin Đức Chúa Trời của sự trông-cậy, làm cho anh em đầy-dẫy mọi điều vui-vẻ và mọi điều bình-an trong đức-tin, hầu cho anh em nhờ quyền-phép Đức Thánh-Linh được dư-dật sự trông-cậy!",
+   "reference": "Rô-ma 15:13",
    "topic": "Hy vọng"
   },
   {
-   "text": "Nhưng ai trông cậy Đức Giê-hô-va thì chắc chắn được sức mới, cất cánh bay cao như chim ưng, chạy mà không mệt nhọc, đi mà không giòn giã.",
-   "reference": "Ê-sai 40:31",
-   "topic": "Sức mới"
+   "text": "Đức Giê-hô-va phán: Vì ta biết ý-tưởng ta nghĩ đối cùng các ngươi, là ý-tưởng bình-an, không phải tai-họa, để cho các ngươi được sự trông-cậy trong lúc cuối-cùng của mình.",
+   "reference": "Giê-rê-mi 29:11",
+   "topic": "Hy vọng"
   },
   {
-   "text": "Phước cho những kẻ chịu bắt bớ vì sự công bình, vì nước thiên đàng là của những kẻ ấy!",
-   "reference": "Ma-thi-ơ 5:10",
-   "topic": "Phước lành"
+   "text": "Chúng ta giữ điều trông-cậy nầy như cái neo của linh-hồn, vững-vàng bền-chặt, thấu vào phía trong màn,",
+   "reference": "Hê-bơ-rơ 6:19",
+   "topic": "Hy vọng"
   },
   {
-   "text": "Vì chúng ta đánh trận, chẳng phải cùng thịt và huyết, bèn là cùng các quyền quản trị, cùng các thế lực, cùng các vua chúa của thế gian mờ tối này.",
-   "reference": "Ê-phê-sô 6:12",
-   "topic": "Chiến trận thuộc linh"
+   "text": "Ngợi-khen Đức Chúa Trời, là Cha Đức Chúa Jêsus-Christ chúng ta, Ngài lấy lòng thương-xót cả thể khiến chúng ta lại sanh, đặng chúng ta nhờ sự Đức Chúa Jêsus-Christ sống lại từ trong kẻ chết mà có sự trông-cậy sống,",
+   "reference": "I Phi-e-rơ 1:3",
+   "topic": "Hy vọng"
   },
   {
-   "text": "Hãy đến cùng Ta, hỡi những kẻ mệt mỏi và gánh nặng, Ta sẽ cho các ngươi được yên nghỉ.",
-   "reference": "Ma-thi-ơ 11:28",
-   "topic": "Yên nghỉ"
+   "text": "Hỡi Chúa, bây giờ tôi trông-đợi gì? Sự trông-cậy tôi ở nơi Chúa.",
+   "reference": "Thi-thiên 39:7",
+   "topic": "Hy vọng"
+  },
+  {
+   "text": "Song nếu chúng ta trông điều mình không thấy, ấy là chúng ta chờ-đợi điều đó cách nhịn-nhục.",
+   "reference": "Rô-ma 8:25",
+   "topic": "Hy vọng"
+  },
+  {
+   "text": "Ai chẳng yêu, thì không biết Đức Chúa Trời; vì Đức Chúa Trời là sự yêu-thương.",
+   "reference": "I Giăng 4:8",
+   "topic": "Tình yêu thương"
+  },
+  {
+   "text": "Chúng ta yêu, vì Chúa đã yêu chúng ta trước.",
+   "reference": "I Giăng 4:19",
+   "topic": "Tình yêu thương"
+  },
+  {
+   "text": "Ta ban cho các ngươi một điều-răn mới, nghĩa là các ngươi phải yêu nhau; như ta đã yêu các ngươi thể nào, thì các ngươi cũng hãy yêu nhau thể ấy.",
+   "reference": "Giăng 13:34",
+   "topic": "Tình yêu thương"
+  },
+  {
+   "text": "Nên bây giờ còn có ba điều nầy: Đức-tin, sự trông-cậy, tình yêu-thương; nhưng điều trọng hơn trong ba điều đó là tình yêu-thương.",
+   "reference": "I Cô-rinh-tô 13:13",
+   "topic": "Tình yêu thương"
+  },
+  {
+   "text": "Nhưng Đức Chúa Trời tỏ lòng yêu-thương Ngài đối với chúng ta, khi chúng ta còn là người có tội, thì Đấng Christ vì chúng ta chịu chết.",
+   "reference": "Rô-ma 5:8",
+   "topic": "Tình yêu thương"
+  },
+  {
+   "text": "Chẳng có sự yêu-thương nào lớn hơn là vì bạn-hữu mà phó sự sống mình.",
+   "reference": "Giăng 15:13",
+   "topic": "Tình yêu thương"
+  },
+  {
+   "text": "Chớ lo-phiền chi hết, nhưng trong mọi sự hãy dùng lời cầu-nguyện, nài-xin, và sự tạ ơn mà trình các sự cầu-xin của mình cho Đức Chúa Trời.",
+   "reference": "Phi-líp 4:6",
+   "topic": "Cầu nguyện"
+  },
+  {
+   "text": "cầu-nguyện không thôi,",
+   "reference": "I Tê-sa-lô-ni-ca 5:17",
+   "topic": "Cầu nguyện"
+  },
+  {
+   "text": "Hãy kêu-cầu ta, ta sẽ trả lời cho; ta sẽ tỏ cho ngươi những việc lớn và khó, là những việc ngươi chưa từng biết.",
+   "reference": "Giê-rê-mi 33:3",
+   "topic": "Cầu nguyện"
+  },
+  {
+   "text": "Hãy xin, sẽ được; hãy tìm, sẽ gặp; hãy gõ cửa, sẽ mở cho.",
+   "reference": "Ma-thi-ơ 7:7",
+   "topic": "Cầu nguyện"
+  },
+  {
+   "text": "Vậy hãy xưng tội cùng nhau và cầu-nguyện cho nhau, hầu cho anh em được lành bịnh: người công-bình lấy lòng sốt-sắng cầu-nguyện, thật có linh-nghiệm nhiều.",
+   "reference": "Gia-cơ 5:16",
+   "topic": "Cầu nguyện"
+  },
+  {
+   "text": "Đức Giê-hô-va ở gần mọi người cầu-khẩn Ngài. Tức ở gần mọi người có lòng thành-thực cầu-khẩn Ngài.",
+   "reference": "Thi-thiên 145:18",
+   "topic": "Cầu nguyện"
+  },
+  {
+   "text": "Rồi, Ngài ban phước cho ngày thứ bảy, đặt là ngày thánh; vì trong ngày đó, Ngài nghỉ các công-việc đã dựng nên và đã làm xong rồi.",
+   "reference": "Sáng-thế Ký 2:3",
+   "topic": "Ngày Sa-bát"
+  },
+  {
+   "text": "Hãy nhớ ngày nghỉ đặng làm nên ngày thánh.",
+   "reference": "Xuất Ê-díp-tô Ký 20:8",
+   "topic": "Ngày Sa-bát"
+  },
+  {
+   "text": "Nếu ngươi ngừa-giữ chân mình trong ngày Sa-bát, không làm vừa ý mình trong ngày thánh của ta; nếu ngươi xưng ngày Sa-bát là ngày vui-thích, coi ngày thánh của Đức Giê-hô-va là đáng kính; nếu ngươi tôn-trọng ngày đó, không đi đường riêng mình, không theo ý riêng mình, và không nói lời riêng mình,",
+   "reference": "Ê-sai 58:13",
+   "topic": "Ngày Sa-bát"
+  },
+  {
+   "text": "Đoạn, Ngài lại phán: Vì loài người mà lập ngày Sa-bát, chớ chẳng phải vì ngày Sa-bát mà dựng nên loài người.",
+   "reference": "Mác 2:27",
+   "topic": "Ngày Sa-bát"
+  },
+  {
+   "text": "Đức Chúa Jêsus đến thành Na-xa-rét, là nơi dưỡng-dục Ngài. Theo thói quen, nhằm ngày Sa-bát, Ngài vào nhà hội, đứng dậy và đọc.",
+   "reference": "Lu-ca 4:16",
+   "topic": "Ngày Sa-bát"
+  },
+  {
+   "text": "Vậy thì còn lại một ngày yên-nghỉ cho dân Đức Chúa Trời.",
+   "reference": "Hê-bơ-rơ 4:9",
+   "topic": "Ngày Sa-bát"
+  },
+  {
+   "text": "Huyết bôi trên nhà các ngươi ở, sẽ dùng làm dấu-hiệu; khi ta hành-hại xứ Ê-díp-tô, thấy huyết đó, thì sẽ vượt qua, chẳng có tai-nạn hủy-diệt các ngươi.",
+   "reference": "Xuất Ê-díp-tô Ký 12:13",
+   "topic": "Lễ Vượt Qua"
+  },
+  {
+   "text": "Các ngươi hãy ghi ngày đó làm kỷ-niệm; trải các đời hãy giữ làm một lễ cho Đức Giê-hô-va, tức là một lễ lập ra đời đời.",
+   "reference": "Xuất Ê-díp-tô Ký 12:14",
+   "topic": "Lễ Vượt Qua"
+  },
+  {
+   "text": "vì nầy là huyết ta, huyết của sự giao-ước đã đổ ra cho nhiều người được tha tội.",
+   "reference": "Ma-thi-ơ 26:28",
+   "topic": "Lễ Vượt Qua"
+  },
+  {
+   "text": "Ngài phán rằng: Ta rất muốn ăn lễ Vượt-qua nầy với các ngươi trước khi ta chịu đau-đớn.",
+   "reference": "Lu-ca 22:15",
+   "topic": "Lễ Vượt Qua"
+  },
+  {
+   "text": "Ai ăn thịt và uống huyết ta thì được sự sống đời đời; nơi ngày sau-rốt, ta sẽ khiến người đó sống lại.",
+   "reference": "Giăng 6:54",
+   "topic": "Lễ Vượt Qua"
+  },
+  {
+   "text": "Hãy làm cho mình sạch men cũ đi, hầu cho anh em trở nên bột nhồi mới không men, như anh em là bánh không men vậy. Vì Đấng Christ là con sinh lễ Vượt-qua của chúng ta, đã bị giết rồi.",
+   "reference": "I Cô-rinh-tô 5:7",
+   "topic": "Lễ Vượt Qua"
+  },
+  {
+   "text": "Nhưng thành Giê-ru-sa-lem ở trên cao là tự-do, và ấy là mẹ chúng ta.",
+   "reference": "Ga-la-ti 4:26",
+   "topic": "Đức Chúa Trời Mẹ"
+  },
+  {
+   "text": "Thánh-Linh và vợ mới cùng nói: Hãy đến! Kẻ nào nghe cũng hãy nói rằng: Hãy đến! Ai khát, khá đến. Kẻ nào muốn, khá nhận lấy nước sự sống cách nhưng không.",
+   "reference": "Khải-huyền 22:17",
+   "topic": "Đức Chúa Trời Mẹ"
+  },
+  {
+   "text": "Đức Chúa Trời dựng nên loài người như hình Ngài; Ngài dựng nên loài người giống như hình Đức Chúa Trời; Ngài dựng nên người nam cùng người nữ.",
+   "reference": "Sáng-thế Ký 1:27",
+   "topic": "Đức Chúa Trời Mẹ"
+  },
+  {
+   "text": "Ta sẽ yên-ủi các ngươi như mẹ yên-ủi con, và ấy là tại trong Giê-ru-sa-lem mà các ngươi sẽ được yên-ủi.",
+   "reference": "Ê-sai 66:13",
+   "topic": "Đức Chúa Trời Mẹ"
+  },
+  {
+   "text": "A-đam gọi vợ là Ê-va, vì là mẹ của cả loài người.",
+   "reference": "Sáng-thế Ký 3:20",
+   "topic": "Đức Chúa Trời Mẹ"
+  },
+  {
+   "text": "Tôi cũng thấy thành thánh, là Giê-ru-sa-lem mới, từ trên trời, ở nơi Đức Chúa Trời mà xuống, sửa-soạn sẵn như một người vợ mới cưới trang-sức cho chồng mình.",
+   "reference": "Khải-huyền 21:2",
+   "topic": "Đức Chúa Trời Mẹ"
+  },
+  {
+   "text": "Sự kính-sợ Đức Giê-hô-va là khởi-đầu sự tri-thức; Còn kẻ ngu-muội khinh-bỉ sự khôn-ngoan và lời khuyên-dạy.",
+   "reference": "Châm-ngôn 1:7",
+   "topic": "Sự khôn ngoan"
+  },
+  {
+   "text": "Hãy hết lòng tin-cậy Đức Giê-hô-va, Chớ nương-cậy nơi sự thông-sáng của con;",
+   "reference": "Châm-ngôn 3:5",
+   "topic": "Sự khôn ngoan"
+  },
+  {
+   "text": "Kính sợ Đức Giê-hô-va, ấy là khởi đầu sự khôn-ngoan; Sự nhìn-biết Đấng Thánh, đó là sự thông-sáng.",
+   "reference": "Châm-ngôn 9:10",
+   "topic": "Sự khôn ngoan"
+  },
+  {
+   "text": "Ví bằng trong anh em có kẻ kém khôn-ngoan, hãy cầu-xin Đức Chúa Trời, là Đấng ban cho mọi người cách rộng-rãi, không trách-móc ai, thì kẻ ấy sẽ được ban cho.",
+   "reference": "Gia-cơ 1:5",
+   "topic": "Sự khôn ngoan"
+  },
+  {
+   "text": "Được sự khôn-ngoan, thật quí hơn vàng ròng biết mấy! Được thông-sáng, đáng chuộng hơn bạc biết bao!",
+   "reference": "Châm-ngôn 16:16",
+   "topic": "Sự khôn ngoan"
+  },
+  {
+   "text": "Sự kính-sợ Đức Giê-hô-va là khởi-đầu sự khôn-ngoan; Phàm kẻ nào giữ theo điều-răn Ngài có trí hiểu. Sự ngợi-khen Ngài còn đến đời đời.",
+   "reference": "Thi-thiên 111:10",
+   "topic": "Sự khôn ngoan"
+  },
+  {
+   "text": "Nhưng trước hết, hãy tìm-kiếm nước Đức Chúa Trời và sự công-bình của Ngài, thì Ngài sẽ cho thêm các ngươi mọi điều ấy nữa.",
+   "reference": "Ma-thi-ơ 6:33",
+   "topic": "Nước Thiên Đàng"
+  },
+  {
+   "text": "Trong nhà Cha ta có nhiều chỗ ở; bằng chẳng vậy, ta đã nói cho các ngươi rồi. Ta đi sắm-sẵn cho các ngươi một chỗ.",
+   "reference": "Giăng 14:2",
+   "topic": "Nước Thiên Đàng"
+  },
+  {
+   "text": "Ngài sẽ lau ráo hết nước mắt khỏi mắt chúng, sẽ không có sự chết, cũng không có than-khóc, kêu-ca, hay là đau-đớn nữa; vì những sự thứ nhất đã qua rồi.",
+   "reference": "Khải-huyền 21:4",
+   "topic": "Nước Thiên Đàng"
+  },
+  {
+   "text": "Phước cho những kẻ có lòng khó-khăn, vì nước thiên-đàng là của những kẻ ấy!",
+   "reference": "Ma-thi-ơ 5:3",
+   "topic": "Nước Thiên Đàng"
+  },
+  {
+   "text": "Nhưng chúng ta là công-dân trên trời; ấy là từ nơi đó mà chúng ta trông-đợi Cứu-Chúa mình là Đức Chúa Jêsus-Christ,",
+   "reference": "Phi-líp 3:20",
+   "topic": "Nước Thiên Đàng"
+  },
+  {
+   "text": "Bấy giờ, vua sẽ phán cùng những kẻ ở bên hữu rằng: Hỡi các ngươi được Cha ta ban phước, hãy đến mà nhận lấy nước thiên-đàng đã sắm-sẵn cho các ngươi từ khi dựng nên trời đất.",
+   "reference": "Ma-thi-ơ 25:34",
+   "topic": "Nước Thiên Đàng"
   }
+ ],
+ "QUOTES": [
+  {
+   "reference": "Hê-bơ-rơ 11:1",
+   "text": "Vả, đức-tin là sự biết chắc vững-vàng của những điều mình đương trông-mong, là bằng-cớ của những điều mình chẳng xem thấy.",
+   "topics": [
+    "Đức tin"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Hê-bơ-rơ 11:6",
+   "text": "Vả, không có đức-tin, thì chẳng hề có thế nào ở cho đẹp ý Ngài; vì kẻ đến gần Đức Chúa Trời phải tin rằng có Đức Chúa Trời, và Ngài là Đấng hay thưởng cho kẻ tìm-kiếm Ngài.",
+   "topics": [
+    "Đức tin"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Rô-ma 10:17",
+   "text": "Như vậy, đức-tin đến bởi sự người ta nghe, mà người ta nghe, là khi lời của Đấng Christ được rao-giảng.",
+   "topics": [
+    "Đức tin"
+   ],
+   "situations": [
+    "Yếu đức tin"
+   ]
+  },
+  {
+   "reference": "II Cô-rinh-tô 5:7",
+   "text": "— vì chúng ta bước đi bởi đức-tin, chớ chẳng phải bởi mắt thấy.",
+   "topics": [
+    "Đức tin"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ga-la-ti 2:20",
+   "text": "Tôi đã bị đóng đinh vào thập-tự-giá với Đấng Christ, mà tôi sống, không phải là tôi sống nữa, nhưng Đấng Christ sống trong tôi; nay tôi còn sống trong xác-thịt, ấy là tôi sống trong đức-tin của Con Đức Chúa Trời, là Đấng đã yêu tôi, và đã phó chính mình Ngài vì tôi.",
+   "topics": [
+    "Đức tin"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "I Giăng 5:4",
+   "text": "vì hễ sự gì sanh bởi Đức Chúa Trời, thì thắng hơn thế-gian; và sự thắng hơn thế-gian, ấy là đức-tin của chúng ta.",
+   "topics": [
+    "Đức tin"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Giăng 14:27",
+   "text": "Ta để sự bình-an lại cho các ngươi; ta ban sự bình-an ta cho các ngươi; ta cho các ngươi sự bình-an chẳng phải như thế-gian cho. Lòng các ngươi chớ bối-rối và đừng sợ-hãi.",
+   "topics": [
+    "Bình an"
+   ],
+   "situations": [
+    "Lo sợ, bất an"
+   ]
+  },
+  {
+   "reference": "Phi-líp 4:7",
+   "text": "Sự bình-an của Đức Chúa Trời vượt-quá mọi sự hiểu-biết, sẽ giữ-gìn lòng và ý-tưởng anh em trong Đức Chúa Jêsus-Christ.",
+   "topics": [
+    "Bình an"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ê-sai 26:3",
+   "text": "Người nào để trí mình nương-dựa nơi Ngài, thì Ngài sẽ gìn-giữ người trong sự bình-yên trọn-vẹn, vì người nhờ-cậy Ngài.",
+   "topics": [
+    "Bình an"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Thi-thiên 29:11",
+   "text": "Đức Giê-hô-va sẽ ban sức-mạnh cho dân-sự Ngài; Đức Giê-hô-va sẽ chúc phước bình-an cho dân-sự Ngài.",
+   "topics": [
+    "Bình an"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Cô-lô-se 3:15",
+   "text": "Nguyền xin sự bình-an của Đấng Christ cai-trị trong lòng anh em, là bình-an mà anh em đã được gọi đến đặng hiệp nên một thể; lại phải biết ơn.",
+   "topics": [
+    "Bình an"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Dân-số Ký 6:26",
+   "text": "Cầu-xin Đức Giê-hô-va đoái xem ngươi và ban bình-an cho ngươi!",
+   "topics": [
+    "Bình an"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Rô-ma 15:13",
+   "text": "Vậy xin Đức Chúa Trời của sự trông-cậy, làm cho anh em đầy-dẫy mọi điều vui-vẻ và mọi điều bình-an trong đức-tin, hầu cho anh em nhờ quyền-phép Đức Thánh-Linh được dư-dật sự trông-cậy!",
+   "topics": [
+    "Hy vọng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Giê-rê-mi 29:11",
+   "text": "Đức Giê-hô-va phán: Vì ta biết ý-tưởng ta nghĩ đối cùng các ngươi, là ý-tưởng bình-an, không phải tai-họa, để cho các ngươi được sự trông-cậy trong lúc cuối-cùng của mình.",
+   "topics": [
+    "Hy vọng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Hê-bơ-rơ 6:19",
+   "text": "Chúng ta giữ điều trông-cậy nầy như cái neo của linh-hồn, vững-vàng bền-chặt, thấu vào phía trong màn,",
+   "topics": [
+    "Hy vọng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "I Phi-e-rơ 1:3",
+   "text": "Ngợi-khen Đức Chúa Trời, là Cha Đức Chúa Jêsus-Christ chúng ta, Ngài lấy lòng thương-xót cả thể khiến chúng ta lại sanh, đặng chúng ta nhờ sự Đức Chúa Jêsus-Christ sống lại từ trong kẻ chết mà có sự trông-cậy sống,",
+   "topics": [
+    "Hy vọng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Thi-thiên 39:7",
+   "text": "Hỡi Chúa, bây giờ tôi trông-đợi gì? Sự trông-cậy tôi ở nơi Chúa.",
+   "topics": [
+    "Hy vọng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Rô-ma 8:25",
+   "text": "Song nếu chúng ta trông điều mình không thấy, ấy là chúng ta chờ-đợi điều đó cách nhịn-nhục.",
+   "topics": [
+    "Hy vọng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "I Giăng 4:8",
+   "text": "Ai chẳng yêu, thì không biết Đức Chúa Trời; vì Đức Chúa Trời là sự yêu-thương.",
+   "topics": [
+    "Tình yêu thương"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "I Giăng 4:19",
+   "text": "Chúng ta yêu, vì Chúa đã yêu chúng ta trước.",
+   "topics": [
+    "Tình yêu thương"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Giăng 13:34",
+   "text": "Ta ban cho các ngươi một điều-răn mới, nghĩa là các ngươi phải yêu nhau; như ta đã yêu các ngươi thể nào, thì các ngươi cũng hãy yêu nhau thể ấy.",
+   "topics": [
+    "Tình yêu thương"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "I Cô-rinh-tô 13:13",
+   "text": "Nên bây giờ còn có ba điều nầy: Đức-tin, sự trông-cậy, tình yêu-thương; nhưng điều trọng hơn trong ba điều đó là tình yêu-thương.",
+   "topics": [
+    "Tình yêu thương"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Rô-ma 5:8",
+   "text": "Nhưng Đức Chúa Trời tỏ lòng yêu-thương Ngài đối với chúng ta, khi chúng ta còn là người có tội, thì Đấng Christ vì chúng ta chịu chết.",
+   "topics": [
+    "Tình yêu thương"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Giăng 15:13",
+   "text": "Chẳng có sự yêu-thương nào lớn hơn là vì bạn-hữu mà phó sự sống mình.",
+   "topics": [
+    "Tình yêu thương"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Phi-líp 4:6",
+   "text": "Chớ lo-phiền chi hết, nhưng trong mọi sự hãy dùng lời cầu-nguyện, nài-xin, và sự tạ ơn mà trình các sự cầu-xin của mình cho Đức Chúa Trời.",
+   "topics": [
+    "Cầu nguyện"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "I Tê-sa-lô-ni-ca 5:17",
+   "text": "cầu-nguyện không thôi,",
+   "topics": [
+    "Cầu nguyện"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Giê-rê-mi 33:3",
+   "text": "Hãy kêu-cầu ta, ta sẽ trả lời cho; ta sẽ tỏ cho ngươi những việc lớn và khó, là những việc ngươi chưa từng biết.",
+   "topics": [
+    "Cầu nguyện"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ma-thi-ơ 7:7",
+   "text": "Hãy xin, sẽ được; hãy tìm, sẽ gặp; hãy gõ cửa, sẽ mở cho.",
+   "topics": [
+    "Cầu nguyện"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Gia-cơ 5:16",
+   "text": "Vậy hãy xưng tội cùng nhau và cầu-nguyện cho nhau, hầu cho anh em được lành bịnh: người công-bình lấy lòng sốt-sắng cầu-nguyện, thật có linh-nghiệm nhiều.",
+   "topics": [
+    "Cầu nguyện"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Thi-thiên 145:18",
+   "text": "Đức Giê-hô-va ở gần mọi người cầu-khẩn Ngài. Tức ở gần mọi người có lòng thành-thực cầu-khẩn Ngài.",
+   "topics": [
+    "Cầu nguyện"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Sáng-thế Ký 2:3",
+   "text": "Rồi, Ngài ban phước cho ngày thứ bảy, đặt là ngày thánh; vì trong ngày đó, Ngài nghỉ các công-việc đã dựng nên và đã làm xong rồi.",
+   "topics": [
+    "Ngày Sa-bát"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Xuất Ê-díp-tô Ký 20:8",
+   "text": "Hãy nhớ ngày nghỉ đặng làm nên ngày thánh.",
+   "topics": [
+    "Ngày Sa-bát"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ê-sai 58:13",
+   "text": "Nếu ngươi ngừa-giữ chân mình trong ngày Sa-bát, không làm vừa ý mình trong ngày thánh của ta; nếu ngươi xưng ngày Sa-bát là ngày vui-thích, coi ngày thánh của Đức Giê-hô-va là đáng kính; nếu ngươi tôn-trọng ngày đó, không đi đường riêng mình, không theo ý riêng mình, và không nói lời riêng mình,",
+   "topics": [
+    "Ngày Sa-bát"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Mác 2:27",
+   "text": "Đoạn, Ngài lại phán: Vì loài người mà lập ngày Sa-bát, chớ chẳng phải vì ngày Sa-bát mà dựng nên loài người.",
+   "topics": [
+    "Ngày Sa-bát"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Lu-ca 4:16",
+   "text": "Đức Chúa Jêsus đến thành Na-xa-rét, là nơi dưỡng-dục Ngài. Theo thói quen, nhằm ngày Sa-bát, Ngài vào nhà hội, đứng dậy và đọc.",
+   "topics": [
+    "Ngày Sa-bát"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Hê-bơ-rơ 4:9",
+   "text": "Vậy thì còn lại một ngày yên-nghỉ cho dân Đức Chúa Trời.",
+   "topics": [
+    "Ngày Sa-bát"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Xuất Ê-díp-tô Ký 12:13",
+   "text": "Huyết bôi trên nhà các ngươi ở, sẽ dùng làm dấu-hiệu; khi ta hành-hại xứ Ê-díp-tô, thấy huyết đó, thì sẽ vượt qua, chẳng có tai-nạn hủy-diệt các ngươi.",
+   "topics": [
+    "Lễ Vượt Qua"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Xuất Ê-díp-tô Ký 12:14",
+   "text": "Các ngươi hãy ghi ngày đó làm kỷ-niệm; trải các đời hãy giữ làm một lễ cho Đức Giê-hô-va, tức là một lễ lập ra đời đời.",
+   "topics": [
+    "Lễ Vượt Qua"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ma-thi-ơ 26:28",
+   "text": "vì nầy là huyết ta, huyết của sự giao-ước đã đổ ra cho nhiều người được tha tội.",
+   "topics": [
+    "Lễ Vượt Qua"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Lu-ca 22:15",
+   "text": "Ngài phán rằng: Ta rất muốn ăn lễ Vượt-qua nầy với các ngươi trước khi ta chịu đau-đớn.",
+   "topics": [
+    "Lễ Vượt Qua"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Giăng 6:54",
+   "text": "Ai ăn thịt và uống huyết ta thì được sự sống đời đời; nơi ngày sau-rốt, ta sẽ khiến người đó sống lại.",
+   "topics": [
+    "Lễ Vượt Qua"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "I Cô-rinh-tô 5:7",
+   "text": "Hãy làm cho mình sạch men cũ đi, hầu cho anh em trở nên bột nhồi mới không men, như anh em là bánh không men vậy. Vì Đấng Christ là con sinh lễ Vượt-qua của chúng ta, đã bị giết rồi.",
+   "topics": [
+    "Lễ Vượt Qua"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ga-la-ti 4:26",
+   "text": "Nhưng thành Giê-ru-sa-lem ở trên cao là tự-do, và ấy là mẹ chúng ta.",
+   "topics": [
+    "Đức Chúa Trời Mẹ"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Khải-huyền 22:17",
+   "text": "Thánh-Linh và vợ mới cùng nói: Hãy đến! Kẻ nào nghe cũng hãy nói rằng: Hãy đến! Ai khát, khá đến. Kẻ nào muốn, khá nhận lấy nước sự sống cách nhưng không.",
+   "topics": [
+    "Đức Chúa Trời Mẹ"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Sáng-thế Ký 1:27",
+   "text": "Đức Chúa Trời dựng nên loài người như hình Ngài; Ngài dựng nên loài người giống như hình Đức Chúa Trời; Ngài dựng nên người nam cùng người nữ.",
+   "topics": [
+    "Đức Chúa Trời Mẹ"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ê-sai 66:13",
+   "text": "Ta sẽ yên-ủi các ngươi như mẹ yên-ủi con, và ấy là tại trong Giê-ru-sa-lem mà các ngươi sẽ được yên-ủi.",
+   "topics": [
+    "Đức Chúa Trời Mẹ"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Sáng-thế Ký 3:20",
+   "text": "A-đam gọi vợ là Ê-va, vì là mẹ của cả loài người.",
+   "topics": [
+    "Đức Chúa Trời Mẹ"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Khải-huyền 21:2",
+   "text": "Tôi cũng thấy thành thánh, là Giê-ru-sa-lem mới, từ trên trời, ở nơi Đức Chúa Trời mà xuống, sửa-soạn sẵn như một người vợ mới cưới trang-sức cho chồng mình.",
+   "topics": [
+    "Đức Chúa Trời Mẹ"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Châm-ngôn 1:7",
+   "text": "Sự kính-sợ Đức Giê-hô-va là khởi-đầu sự tri-thức; Còn kẻ ngu-muội khinh-bỉ sự khôn-ngoan và lời khuyên-dạy.",
+   "topics": [
+    "Sự khôn ngoan"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Châm-ngôn 3:5",
+   "text": "Hãy hết lòng tin-cậy Đức Giê-hô-va, Chớ nương-cậy nơi sự thông-sáng của con;",
+   "topics": [
+    "Sự khôn ngoan"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Châm-ngôn 9:10",
+   "text": "Kính sợ Đức Giê-hô-va, ấy là khởi đầu sự khôn-ngoan; Sự nhìn-biết Đấng Thánh, đó là sự thông-sáng.",
+   "topics": [
+    "Sự khôn ngoan"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Gia-cơ 1:5",
+   "text": "Ví bằng trong anh em có kẻ kém khôn-ngoan, hãy cầu-xin Đức Chúa Trời, là Đấng ban cho mọi người cách rộng-rãi, không trách-móc ai, thì kẻ ấy sẽ được ban cho.",
+   "topics": [
+    "Sự khôn ngoan"
+   ],
+   "situations": [
+    "Yếu đức tin"
+   ]
+  },
+  {
+   "reference": "Châm-ngôn 16:16",
+   "text": "Được sự khôn-ngoan, thật quí hơn vàng ròng biết mấy! Được thông-sáng, đáng chuộng hơn bạc biết bao!",
+   "topics": [
+    "Sự khôn ngoan"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Thi-thiên 111:10",
+   "text": "Sự kính-sợ Đức Giê-hô-va là khởi-đầu sự khôn-ngoan; Phàm kẻ nào giữ theo điều-răn Ngài có trí hiểu. Sự ngợi-khen Ngài còn đến đời đời.",
+   "topics": [
+    "Sự khôn ngoan"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ma-thi-ơ 6:33",
+   "text": "Nhưng trước hết, hãy tìm-kiếm nước Đức Chúa Trời và sự công-bình của Ngài, thì Ngài sẽ cho thêm các ngươi mọi điều ấy nữa.",
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Giăng 14:2",
+   "text": "Trong nhà Cha ta có nhiều chỗ ở; bằng chẳng vậy, ta đã nói cho các ngươi rồi. Ta đi sắm-sẵn cho các ngươi một chỗ.",
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Khải-huyền 21:4",
+   "text": "Ngài sẽ lau ráo hết nước mắt khỏi mắt chúng, sẽ không có sự chết, cũng không có than-khóc, kêu-ca, hay là đau-đớn nữa; vì những sự thứ nhất đã qua rồi.",
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ma-thi-ơ 5:3",
+   "text": "Phước cho những kẻ có lòng khó-khăn, vì nước thiên-đàng là của những kẻ ấy!",
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Phi-líp 3:20",
+   "text": "Nhưng chúng ta là công-dân trên trời; ấy là từ nơi đó mà chúng ta trông-đợi Cứu-Chúa mình là Đức Chúa Jêsus-Christ,",
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Ma-thi-ơ 25:34",
+   "text": "Bấy giờ, vua sẽ phán cùng những kẻ ở bên hữu rằng: Hỡi các ngươi được Cha ta ban phước, hãy đến mà nhận lấy nước thiên-đàng đã sắm-sẵn cho các ngươi từ khi dựng nên trời đất.",
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
+   "situations": []
+  },
+  {
+   "reference": "Mác 9:23-24",
+   "text": "Đức Chúa Jêsus đáp rằng: Sao ngươi nói: Nếu thầy làm được?… Kẻ nào tin thì mọi việc đều được cả. Tức thì cha đứa trẻ la lên rằng: Tôi tin; xin Chúa giúp-đỡ trong sự không tin của tôi!",
+   "topics": [],
+   "situations": [
+    "Yếu đức tin"
+   ]
+  },
+  {
+   "reference": "II Cô-rinh-tô 12:9-10",
+   "text": "Nhưng Chúa phán rằng: Ân-điển ta đủ cho ngươi rồi, vì sức-mạnh của ta nên trọn-vẹn trong sự yếu-đuối. Vậy tôi sẽ rất vui lòng khoe mình về sự yếu-đuối tôi, hầu cho sức-mạnh của Đấng Christ ở trong tôi. Cho nên tôi vì Đấng Christ mà đành chịu trong sự yếu-đuối, nhuốc-nhơ, túng-ngặt, bắt-bớ, khốn-khó; vì khi tôi yếu-đuối, ấy là lúc tôi mạnh-mẽ.",
+   "topics": [],
+   "situations": [
+    "Yếu đức tin"
+   ]
+  },
+  {
+   "reference": "Hê-bơ-rơ 10:35",
+   "text": "Vậy chớ bỏ lòng dạn-dĩ mình, vốn có một phần thưởng lớn đã để dành cho.",
+   "topics": [],
+   "situations": [
+    "Yếu đức tin"
+   ]
+  },
+  {
+   "reference": "Ma-thi-ơ 5:10-12",
+   "text": "Phước cho những kẻ chịu bắt-bớ vì sự công-bình, vì nước thiên-đàng là của những kẻ ấy! Khi nào vì cớ ta mà người ta mắng-nhiếc, bắt-bớ, và lấy mọi điều dữ nói vu cho các ngươi, thì các ngươi sẽ được phước. Hãy vui-vẻ, và nức lòng mừng-rỡ, vì phần thưởng các ngươi ở trên trời sẽ lớn lắm; bởi vì người ta cũng từng bắt-bớ các đấng tiên-tri trước các ngươi như vậy.",
+   "topics": [],
+   "situations": [
+    "Bị áp lực, bắt bớ"
+   ]
+  },
+  {
+   "reference": "I Phi-e-rơ 4:14",
+   "text": "Ví bằng anh em vì cớ danh Đấng Christ chịu sỉ-nhục, thì anh em có phước; vì sự vinh-hiển và Thánh-Linh của Đức Chúa Trời đậu trên anh em.",
+   "topics": [],
+   "situations": [
+    "Bị áp lực, bắt bớ"
+   ]
+  },
+  {
+   "reference": "Ê-sai 41:10",
+   "text": "Đừng sợ, vì ta ở với ngươi; chớ kinh-khiếp, vì ta là Đức Chúa Trời ngươi! Ta sẽ bổ sức cho ngươi; phải, ta sẽ giúp-đỡ ngươi, lấy tay hữu công-bình ta mà nâng-đỡ ngươi.",
+   "topics": [],
+   "situations": [
+    "Bị áp lực, bắt bớ",
+    "Lo sợ, bất an"
+   ]
+  },
+  {
+   "reference": "Phi-líp 1:29-30",
+   "text": "Ngài nhân Đấng Christ, ban ơn cho anh em, không những tin Đấng Christ mà thôi, lại phải chịu khổ vì Ngài nữa, là phải chịu cùng một cuộc chiến-tranh như anh em đã thấy ở nơi tôi và hiện nay còn nghe nói có nơi tôi.",
+   "topics": [],
+   "situations": [
+    "Bị áp lực, bắt bớ"
+   ]
+  },
+  {
+   "reference": "Ê-phê-sô 6:12",
+   "text": "Vì chúng ta đánh trận, chẳng phải cùng thịt và huyết, bèn là cùng chủ-quyền, cùng thế-lực, cùng vua-chúa của thế-gian mờ-tối nầy, cùng các thần dữ ở các miền trên trời vậy.",
+   "topics": [],
+   "situations": [
+    "Bị áp lực, bắt bớ"
+   ]
+  },
+  {
+   "reference": "Hê-bơ-rơ 13:6",
+   "text": "Như vậy, chúng ta được lấy lòng tin chắc mà nói rằng: Chúa giúp-đỡ tôi, tôi không sợ chi hết. Người đời làm chi tôi được?",
+   "topics": [],
+   "situations": [
+    "Bị áp lực, bắt bớ"
+   ]
+  },
+  {
+   "reference": "Ê-sai 48:10",
+   "text": "Nầy, ta luyện ngươi, nhưng không phải như luyện bạc; ta đã thử ngươi trong lò hoạn-nạn.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "Thi-thiên 23:4",
+   "text": "Dầu khi tôi đi trong trũng bóng chết, Tôi sẽ chẳng sợ tai-họa nào; vì Chúa ở cùng tôi: Cây trượng và cây gậy của Chúa an-ủi tôi.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "Gia-cơ 1:2-4",
+   "text": "Hỡi anh em, hãy coi sự thử-thách trăm bề thoạt đến cho anh em như là điều vui-mừng trọn-vẹn, vì biết rằng sự thử-thách đức-tin anh em sanh ra sự nhịn-nhục. Nhưng sự nhịn-nhục phải làm trọn việc nó, hầu cho chính mình anh em cũng trọn-lành toàn-vẹn, không thiếu-thốn chút nào.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "Giăng 16:33",
+   "text": "Ta đã bảo các ngươi những điều đó, hầu cho các ngươi có lòng bình-yên trong ta. Các ngươi sẽ có sự hoạn-nạn trong thế-gian, nhưng hãy cứ vững lòng, ta đã thắng thế-gian rồi!",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "Ê-sai 43:2",
+   "text": "Khi ngươi vượt qua các dòng nước, ta sẽ ở cùng; khi ngươi lội qua sông, sẽ chẳng che-lấp. Khi ngươi bước qua lửa, sẽ chẳng bị cháy, ngọn lửa chẳng đốt ngươi.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "II Cô-rinh-tô 4:16-18",
+   "text": "Vậy nên chúng ta chẳng ngã lòng, dầu người bề ngoài hư-nát, nhưng người bề trong cứ đổi mới càng ngày càng hơn. Vì sự hoạn-nạn nhẹ và tạm của chúng ta sanh cho chúng ta sự vinh-hiển cao-trọng đời đời, vô-lượng vô-biên, bởi chúng ta chẳng chăm sự thấy được, nhưng chăm sự không thấy được; vì những sự thấy được chỉ là tạm-thời, mà sự không thấy được là đời đời không cùng vậy.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "Thi-thiên 34:18",
+   "text": "Đức Giê-hô-va ở gần những người có lòng đau-thương, Và cứu kẻ nào có tâm-hồn thống-hối.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Nản lòng, mất hy vọng"
+   ]
+  },
+  {
+   "reference": "II Cô-rinh-tô 4:8-9",
+   "text": "Chúng tôi bị ép đủ cách, nhưng không đến cùng; bị túng thế, nhưng không ngã lòng; bị bắt-bớ, nhưng không đến bỏ; bị đánh-đập, nhưng không đến chết mất.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "Lu-ca 22:32",
+   "text": "Song ta đã cầu-nguyện cho ngươi, hầu cho đức-tin ngươi không thiếu-thốn. Vậy, đến khi ngươi đã hối-cải, hãy làm cho vững chí anh em mình.",
+   "topics": [],
+   "situations": [
+    "Khó khăn, hoạn nạn"
+   ]
+  },
+  {
+   "reference": "Ê-sai 40:31",
+   "text": "Nhưng ai trông-đợi Đức Giê-hô-va thì chắc được sức mới, cất cánh bay cao như chim ưng; chạy mà không mệt-nhọc, đi mà không mòn-mỏi.",
+   "topics": [],
+   "situations": [
+    "Nản lòng, mất hy vọng"
+   ]
+  },
+  {
+   "reference": "Thi-thiên 42:11",
+   "text": "Hỡi linh-hồn ta, cớ sao ngươi sờn-ngã và bồn-chồn trong mình ta? Hãy trông-cậy nơi Đức Chúa Trời; ta sẽ còn khen-ngợi Ngài nữa: Ngài là sự cứu-rỗi của mặt ta, và là Đức Chúa Trời ta.",
+   "topics": [],
+   "situations": [
+    "Nản lòng, mất hy vọng"
+   ]
+  },
+  {
+   "reference": "Thi-thiên 73:26",
+   "text": "Thịt và lòng tôi bị tiêu-hao; Nhưng Đức Chúa Trời là sức-lực của lòng tôi, và là phần tôi đến đời đời.",
+   "topics": [],
+   "situations": [
+    "Nản lòng, mất hy vọng"
+   ]
+  },
+  {
+   "reference": "Phi-líp 4:6-7",
+   "text": "Chớ lo-phiền chi hết, nhưng trong mọi sự hãy dùng lời cầu-nguyện, nài-xin, và sự tạ ơn mà trình các sự cầu-xin của mình cho Đức Chúa Trời. Sự bình-an của Đức Chúa Trời vượt-quá mọi sự hiểu-biết, sẽ giữ-gìn lòng và ý-tưởng anh em trong Đức Chúa Jêsus-Christ.",
+   "topics": [],
+   "situations": [
+    "Lo sợ, bất an"
+   ]
+  },
+  {
+   "reference": "Châm-ngôn 3:24-26",
+   "text": "Khi con nằm, chẳng có điều sợ-hãi; Phải, con sẽ nằm được ngủ ngon giấc. Chớ sợ sự kinh-khiếp xảy đến thình-lình, Cũng đừng kinh-hãi lúc sự tàn-hại giáng trên kẻ ác; Vì Đức Giê-hô-va là nơi nương-cậy của con, Ngài sẽ gìn-giữ chân con khỏi mắc bẫy.",
+   "topics": [],
+   "situations": [
+    "Lo sợ, bất an"
+   ]
+  },
+  {
+   "reference": "Giăng 6:68-69",
+   "text": "Si-môn Phi-e-rơ thưa rằng: Lạy Chúa, chúng tôi đi theo ai? Chúa có những lời của sự sống đời đời; chúng tôi đã tin, và nhận biết rằng Chúa là Đấng Thánh của Đức Chúa Trời.",
+   "topics": [],
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
+  },
+  {
+   "reference": "Hê-bơ-rơ 10:23-25",
+   "text": "Hãy cầm-giữ sự làm chứng về điều trông-cậy chúng ta chẳng chuyển-lay, vì Đấng đã hứa cùng chúng ta là thành-tín. Ai nấy hãy coi-sóc nhau để khuyên-giục về lòng yêu-thương và việc tốt-lành; chớ bỏ sự nhóm lại như mấy kẻ quen làm, nhưng phải khuyên-bảo nhau, và hễ anh em thấy ngày ấy hầu gần chừng nào, thì càng phải làm như vậy chừng nấy.",
+   "topics": [],
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
+  },
+  {
+   "reference": "II Phi-e-rơ 2:20-21",
+   "text": "Vả, chúng nó bởi sự nhận biết Chúa và Cứu-Chúa chúng ta là Đức Chúa Jêsus-Christ, mà đã thoát khỏi sự ô-uế của thế-gian, rồi lại mắc phải và suy-phục những sự đó, thì số-phận sau-cùng của chúng nó trở xấu hơn lúc đầu. Chúng nó đã biết đường công-bình, rồi lại lui đi về lời răn thánh đã truyền cho mình, thế thì thà rằng không biết là hơn.",
+   "topics": [],
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
+  },
+  {
+   "reference": "Ma-thi-ơ 24:10-13",
+   "text": "Khi ấy cũng có nhiều kẻ sẽ sa vào chước cám-dỗ, phản-nghịch nhau, và ghen-ghét nhau. Nhiều tiên-tri giả sẽ nổi lên và dỗ-dành lắm kẻ. Lại vì cớ tội-ác sẽ thêm nhiều, thì lòng yêu-mến của phần nhiều người sẽ nguội lần. Nhưng kẻ nào bền chí cho đến cuối cùng, thì sẽ được cứu.",
+   "topics": [],
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
+  },
+  {
+   "reference": "I Ti-mô-thê 5:8",
+   "text": "Ví bằng có ai không săn-sóc đến bà-con mình, nhứt là không săn-sóc đến người nhà mình, ấy là người chối bỏ đức tin, lại xấu hơn người không tin nữa.",
+   "topics": [],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "I Phi-e-rơ 3:1-4",
+   "text": "Hỡi người làm vợ, hãy phục chồng mình, hầu cho nếu có người chồng nào không vâng theo Đạo, dẫu chẳng lấy lời khuyên-bảo, chỉ bởi cách ăn-ở của vợ, cũng đủ hóa theo, vì thấy cách ăn-ở của chị em là tinh-sạch và cung-kính. Chớ tìm-kiếm sự trang-sức bề ngoài, như gióc tóc, đeo đồ vàng, mặc áo quần lòe-loẹt; nhưng hãy tìm-kiếm sự trang-sức bề trong giấu ở trong lòng, tức là sự tinh-sạch chẳng hư-nát của tâm-thần dịu-dàng im-lặng, ấy là giá quí trước mặt Đức Chúa Trời.",
+   "topics": [],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Tít 2:4-5",
+   "text": "phải dạy đàn-bà trẻ tuổi biết yêu chồng con mình, có nết-na, trinh-chánh, trông-nom việc nhà; lại biết ở lành, vâng-phục chồng mình, hầu cho đạo Đức Chúa Trời khỏi bị một lời chê-bai nào.",
+   "topics": [],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Cô-lô-se 3:18-21",
+   "text": "Hỡi người làm vợ, hãy vâng-phục chồng mình, y như điều đó theo Chúa đáng phải nên vậy. Hỡi kẻ làm chồng, hãy yêu vợ mình, chớ hề ở cay-nghiệt với người. Hỡi kẻ làm con, mọi sự hãy vâng-phục cha mẹ mình, vì điều đó đẹp lòng Chúa. Hỡi kẻ làm cha, chớ hề chọc giận con-cái mình, e chúng nó ngã lòng chăng.",
+   "topics": [],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Ê-phê-sô 6:1-4",
+   "text": "Hỡi kẻ làm con-cái, hãy vâng-phục cha mẹ mình trong Chúa, vì điều đó là phải lắm. Hãy tôn-kính cha mẹ ngươi (ấy là điều-răn thứ nhứt, có một lời hứa nối theo), hầu cho ngươi được phước và sống lâu trên đất. Hỡi các người làm cha, chớ chọc cho con-cái mình giận-dữ, hãy dùng sự sửa-phạt khuyên-bảo của Chúa mà nuôi-nấng chúng nó.",
+   "topics": [],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "I Cô-rinh-tô 13:4-7",
+   "text": "Tình yêu-thương hay nhịn-nhục; tình yêu-thương hay nhân-từ; tình yêu-thương chẳng ghen-tị, chẳng khoe mình, chẳng lên mình kiêu-ngạo, chẳng làm điều trái phép, chẳng kiếm tư-lợi, chẳng nóng-giận, chẳng nghi-ngờ sự dữ, chẳng vui về điều không công-bình, nhưng vui trong lẽ thật. Tình yêu-thương hay dung-thứ mọi sự, tin mọi sự, trông-cậy mọi sự, nín-chịu mọi sự.",
+   "topics": [],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "I Cô-rinh-tô 7:20-24",
+   "text": "Ai nấy khi được gọi ở đấng-bậc nào, thì phải cứ ở theo đấng-bậc ấy. Ngươi đương làm tôi-mọi mà được gọi chăng? Chớ lấy làm lo; song nếu ngươi có thể được tự-do, thì hãy nhân dịp đó là hơn. Vì kẻ tôi-mọi được Chúa gọi, ấy là kẻ Chúa đã buông-tha; cũng một lẽ ấy, ai đương tự-do mà được gọi, thì làm tôi-mọi của Đấng Christ. Anh em đã được chuộc bằng giá cao, chớ trở nên tôi-mọi của người ta làm chi. Hỡi anh em, ai nấy khi được gọi ở đấng-bậc nào, thì phải cứ ở theo đấng-bậc ấy trước mặt Đức Chúa Trời.",
+   "topics": [],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Ma-thi-ơ 7:20",
+   "text": "Ấy vậy, các ngươi nhờ những trái nó mà nhận-biết được.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Phục-truyền Luật-lệ Ký 18:20",
+   "text": "Còn kẻ tiên-tri có lòng kiêu-ngạo, nhân danh ta nói điều chi ta không biểu người nói, hay là nhân danh các thần khác mà nói, thì kẻ tiên-tri ấy phải chết.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Phục-truyền Luật-lệ Ký 18:21-22",
+   "text": "Nếu ngươi nói trong lòng rằng: Làm sao chúng ta nhìn biết được lời nào là lời Đức Giê-hô-va không có phán? Khi kẻ tiên-tri nhân danh Đức Giê-hô-va nói, ví bằng lời người nói không xảy đến và không ứng-nghiệm, ấy là lời mà Đức Giê-hô-va chẳng có phán. Kẻ tiên-tri đó bởi sự kiêu-ngạo mà nói ra: chớ sợ người.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Giu-đe 1:12",
+   "text": "Những kẻ đó là dấu-vít trong đám-tiệc anh em, như người chăn chiên chỉ tưởng nuôi mình cho no-nê, không lo-sợ gì; như đám mây không nước, theo gió đưa đi đây đi đó, như cây tàn mùa thu, không có trái, hai lần chết, trốc lên bựt rễ;",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Châm-ngôn 25:14",
+   "text": "Kẻ nào tự khoe-khoang giả-dối về lễ-vật mình, Tợ như có mây có gió, mà không mưa.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Ma-thi-ơ 7:15",
+   "text": "Hãy coi chừng tiên-tri giả, là những kẻ mang lốt chiên đến cùng các ngươi, song bề trong thật là muông-sói hay cắn-xé.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Ma-thi-ơ 24:24",
+   "text": "Vì nhiều christ giả và tiên-tri giả sẽ dấy lên, làm những dấu lớn, phép lạ, nếu có thể được thì họ cũng đến dỗ-dành chính những người được chọn.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "II Phi-e-rơ 2:1",
+   "text": "Dầu vậy, trong dân-chúng cũng đã có tiên-tri giả, và cũng sẽ có giáo-sư giả trong anh em; họ sẽ truyền những đạo dối làm hại, chối Chúa đã chuộc mình, tự mình chuốc lấy sự hủy-phá thình-lình.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "I Giăng 4:1",
+   "text": "Hỡi kẻ rất yêu-dấu, chớ tin-cậy mọi thần, nhưng hãy thử cho biết các thần có phải đến bởi Đức Chúa Trời chăng; vì có nhiều tiên-tri giả đã hiện ra trong thiên-hạ.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Ga-la-ti 1:8",
+   "text": "Nhưng nếu có ai, hoặc chính chúng tôi, hoặc thiên-sứ trên trời, truyền cho anh em một tin-lành nào khác với Tin-lành chúng tôi đã truyền cho anh em, thì người ấy đáng bị a-na-them!",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Giê-rê-mi 23:16",
+   "text": "Đức Giê-hô-va vạn-quân phán như vầy: Chớ nghe những lời của các tiên-tri nói tiên-tri với các ngươi. Chúng nó dạy cho các ngươi sự hư-không, và nói sự hiện-thấy bởi lòng mình, chẳng phải bởi miệng Đức Giê-hô-va.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Ê-sai 8:20",
+   "text": "Hãy theo luật-pháp và lời chứng! Nếu dân chẳng nói như vậy, chắc sẽ chẳng có rạng-đông cho nó.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "II Ti-mô-thê 4:3-4",
+   "text": "Vì sẽ có một thời kia, người ta không chịu nghe đạo lành; nhưng vì họ ham nghe những lời êm tai, theo tư-dục mà nhóm-họp các giáo-sư xung-quanh mình, bịt tai không nghe lẽ thật, mà xây hướng về chuyện huyễn.",
+   "topics": [],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  }
+ ],
+ "QUOTE_TOPICS": [
+  "Đức tin",
+  "Bình an",
+  "Hy vọng",
+  "Tình yêu thương",
+  "Cầu nguyện",
+  "Ngày Sa-bát",
+  "Lễ Vượt Qua",
+  "Đức Chúa Trời Mẹ",
+  "Sự khôn ngoan",
+  "Nước Thiên Đàng"
+ ],
+ "QUOTE_SITUATIONS": [
+  "Yếu đức tin",
+  "Bị áp lực, bắt bớ",
+  "Khó khăn, hoạn nạn",
+  "Nản lòng, mất hy vọng",
+  "Lo sợ, bất an",
+  "Muốn bỏ nhóm/bỏ Chúa",
+  "Gia đình",
+  "Gặp tiên tri giả, giáo lý sai"
  ],
  "REFLECTIONS": [
   {
-   "title": "Tìm Kiếm Sự Bình An Trong Thế Giới Vội Vã",
-   "date": "Bài suy ngẫm",
-   "excerpt": "Sự bình an thật không đến từ việc hoàn cảnh xung quanh lặng sóng, mà đến từ sự hiện diện của Chúa trong tâm hồn bạn.",
+   "month": 1,
+   "title": "Tháng 1: Đức Chúa Trời Elohim, Ngày Sa-bát & Lễ Vượt Qua",
+   "verseRef": "Sáng-thế Ký 1:26-27",
    "body": [
-    "Mỗi ngày, chúng ta thức dậy giữa vô số tiếng ồn: tin tức, công việc, những lo toan chưa có lời giải. Nhiều người nghĩ rằng bình an là khi mọi việc đều suôn sẻ. Nhưng Kinh Thánh dạy một điều khác: bình an thật không phụ thuộc vào hoàn cảnh, mà đến từ sự hiện diện của Đức Chúa Trời trong lòng người tin.",
-    "Đức Chúa Giê-xu phán: \"Ta để sự bình an lại cho các ngươi; Ta ban sự bình an của Ta cho các ngươi... Lòng các ngươi chớ bối rối và đừng sợ hãi\" (Giăng 14:27). Sự bình an Ngài ban không phải là sự vắng mặt của bão tố, mà là sự chắc chắn rằng Ngài đang ở trong thuyền cùng chúng ta giữa bão tố.",
-    "Hôm nay, hãy dành vài phút tĩnh lặng trước khi bắt đầu ngày mới. Đọc một đoạn Kinh Thánh ngắn, trình dâng những điều làm bạn lo lắng lên cho Đức Chúa Trời, và nhắc lòng mình rằng Ngài vẫn đang cầm quyền. Bình an sẽ đến, không phải vì mọi việc đã xong, mà vì bạn biết Đấng ở cùng mình là ai."
-   ]
+    "Kinh Thánh mở đầu bằng Đức Chúa Trời Elohim — Đấng phán “Chúng ta hãy làm nên loài người như hình ta”. Nhận biết Đức Chúa Trời Cha Mẹ là khởi đầu của mọi lẽ thật: từ đó chúng ta hiểu ngày Sa-bát thánh và Lễ Vượt Qua giao ước mới đều là dấu ấn tình yêu của Elohim dành cho con cái Ngài."
+   ],
+   "question": "Tôi đã thật sự nhận biết và biết ơn Đức Chúa Trời Elohim trong đời sống hằng ngày chưa?",
+   "prayer": "Kính lạy Đức Chúa Trời Elohim, xin mở mắt thuộc linh để con nhận biết Cha Mẹ và giữ trọn các điều răn giao ước mới với lòng biết ơn. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/elohim-gods/",
+   "excerpt": "Kinh Thánh mở đầu bằng Đức Chúa Trời Elohim — Đấng phán “Chúng ta hãy làm nên loài người như hình ta”. Nhận bi…"
   },
   {
-   "title": "Hạt Giống Đức Tin Và Sức Mạnh Của Sự Kiên Trì",
-   "date": "Bài suy ngẫm",
-   "excerpt": "Đức tin không cần phải lớn như ngọn núi, chỉ cần nhỏ như hạt cải nhưng sống động và bám rễ sâu vào Lời Ngài.",
+   "month": 2,
+   "title": "Tháng 2: Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ & Mên-chi-xê-đéc",
+   "verseRef": "Hê-bơ-rơ 7:1-3",
    "body": [
-    "Nhiều người nản lòng vì nghĩ đức tin của mình quá nhỏ. Nhưng Đức Chúa Giê-xu ví đức tin như hạt cải: nhỏ bé nhất trong các hạt giống, nhưng khi được gieo xuống đất tốt, nó lớn lên thành cây lớn. Điều quan trọng không phải là kích thước ban đầu của đức tin, mà là đức tin ấy được đặt nơi ai và có được nuôi dưỡng mỗi ngày hay không.",
-    "Sự kiên trì là cách hạt giống lớn lên: đọc Lời Chúa mỗi ngày một ít, cầu nguyện đều đặn, giữ ngày Sa-bát thánh và không bỏ cuộc khi chưa thấy kết quả ngay. Như người nông dân chờ mùa gặt, người tin cũng chờ đợi trong hy vọng, vì biết Đấng đã hứa là trung tín.",
-    "Nếu hôm nay bạn chỉ có một đức tin nhỏ, đừng khinh thường nó. Hãy gieo nó vào Lời Đức Chúa Trời, tưới bằng sự cầu nguyện, và kiên trì từng ngày. Đức Chúa Trời, Đấng làm cho hạt giống nảy mầm, sẽ làm cho đức tin của bạn lớn lên đúng kỳ."
-   ]
+    "Mên-chi-xê-đéc, vua Sa-lem và thầy tế lễ của Đức Chúa Trời Chí Cao, là hình bóng về Đấng Christ — Thầy Tế Lễ Thượng Phẩm đời đời theo ban Mên-chi-xê-đéc. Qua Lễ Vượt Qua giao ước mới, Đấng Christ ban bánh và rượu nho là thịt và huyết Ngài, mở đường sự sống đời đời cho nhân loại."
+   ],
+   "question": "Tôi có đang trân quý Lễ Vượt Qua và các lễ trọng thể như phước lành sự sống không?",
+   "prayer": "Kính lạy Đấng Christ theo ban Mên-chi-xê-đéc, xin cho con luôn ghi nhớ huyết giao ước mới và giữ trọn 3 kỳ 7 lễ trọng thể. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/melchizedek-and-christ/",
+   "excerpt": "Mên-chi-xê-đéc, vua Sa-lem và thầy tế lễ của Đức Chúa Trời Chí Cao, là hình bóng về Đấng Christ — Thầy Tế Lễ T…"
   },
   {
-   "title": "Bí Quyết Xây Dựng Thói Quen Cầu Nguyện Buổi Sáng",
-   "date": "Bài suy ngẫm",
-   "excerpt": "Dành 15 phút đầu tiên trong ngày để trò chuyện với Chúa sẽ thay đổi toàn bộ thái độ và góc nhìn của bạn trong cả ngày.",
+   "month": 3,
+   "title": "Tháng 3: Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
+   "verseRef": "Xuất Ê-díp-tô Ký 16:4-5",
    "body": [
-    "Buổi sáng quyết định hướng đi của cả ngày. Nếu điều đầu tiên chúng ta chạm vào là điện thoại với tin tức và mạng xã hội, tâm trí sẽ đầy lo âu trước khi ngày mới bắt đầu. Ngược lại, nếu 15 phút đầu tiên được dành cho Đức Chúa Trời, cả ngày sẽ được đặt dưới sự dẫn dắt của Ngài.",
-    "Hãy bắt đầu đơn giản: thức dậy sớm hơn một chút, đọc phần Kinh Thánh của ngày hôm nay trong lộ trình, rồi cầu nguyện theo ba bước: cảm tạ Đức Chúa Trời vì một ngày mới, xưng nhận những yếu đuối của mình, và trình dâng kế hoạch trong ngày lên cho Ngài. Không cần lời lẽ hoa mỹ, chỉ cần tấm lòng chân thật.",
-    "Thói quen không hình thành trong một ngày, nhưng mỗi buổi sáng kiên trì là một viên gạch xây nên đời sống thuộc linh vững chắc. Hãy thử trong bảy ngày liên tiếp và ghi lại điều thay đổi trong lòng bạn. Bạn sẽ thấy ngày mới không còn là gánh nặng, mà là món quà."
-   ]
+    "Trong đồng vắng, Đức Chúa Trời ban ma-na mỗi ngày và gấp đôi vào ngày thứ sáu, dạy dân sự tin cậy và nghỉ ngơi trong ngày Sa-bát. Đức tin không lớn lên trong một ngày, mà được luyện rèn qua thói quen vâng lời đều đặn mỗi tuần."
+   ],
+   "question": "Thói quen giữ ngày Sa-bát của tôi có đang nuôi dưỡng đức tin, hay chỉ còn là hình thức?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin dạy con tin cậy sự chu cấp của Ngài và giữ ngày Sa-bát thánh với lòng vui mừng. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/manna-sabbath/",
+   "excerpt": "Trong đồng vắng, Đức Chúa Trời ban ma-na mỗi ngày và gấp đôi vào ngày thứ sáu, dạy dân sự tin cậy và nghỉ ngơi…"
+  },
+  {
+   "month": 4,
+   "title": "Tháng 4: Lễ Vượt Qua Chiếm Đất Hứa, Lễ Ngũ Tuần & Sự Sống Lại",
+   "verseRef": "Công-vụ 2:1-4",
+   "body": [
+    "Sau khi giữ Lễ Vượt Qua và vào đất hứa, dân Y-sơ-ra-ên dâng lễ vật đầu mùa; đến thời Tân Ước, Đức Thánh Linh giáng xuống vào ngày Lễ Ngũ Tuần, ban quyền năng rao truyền Tin Lành. Lễ trọng thể luôn đi cùng lời hứa và sự ứng nghiệm của Đức Chúa Trời."
+   ],
+   "question": "Tôi có đang cầu xin và chờ đợi quyền năng Đức Thánh Linh để làm chứng cho lẽ thật không?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin đổ đầy Đức Thánh Linh của Lễ Ngũ Tuần trên con để con dạn dĩ rao truyền giao ước mới. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/the-pentecost/",
+   "excerpt": "Sau khi giữ Lễ Vượt Qua và vào đất hứa, dân Y-sơ-ra-ên dâng lễ vật đầu mùa; đến thời Tân Ước, Đức Thánh Linh g…"
+  },
+  {
+   "month": 5,
+   "title": "Tháng 5: Đức Chúa Trời Mẹ Giê-ru-sa-lem, Luật Khăn Trùm Đầu & Lễ Vượt Qua",
+   "verseRef": "Ga-la-ti 4:26",
+   "body": [
+    "“Thành Giê-ru-sa-lem ở trên cao là tự-do, và ấy là mẹ chúng ta.” Kinh Thánh làm chứng về Đức Chúa Trời Mẹ, Đấng ban sự sống đời đời cho con cái. Luật khăn trùm đầu nhắc chúng ta về trật tự và sự khiêm nhường trước mặt Đức Chúa Trời khi cầu nguyện và thờ phượng."
+   ],
+   "question": "Tôi có đang sống xứng đáng là con cái của Giê-ru-sa-lem Mẹ trên trời không?",
+   "prayer": "Kính lạy Đức Chúa Trời Mẹ, xin ôm ấp và dẫn dắt con trong tình yêu của Mẹ, để con luôn ở trong Si-ôn giao ước mới. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/holy-city-jerusalem/",
+   "excerpt": "“Thành Giê-ru-sa-lem ở trên cao là tự-do, và ấy là mẹ chúng ta.” Kinh Thánh làm chứng về Đức Chúa Trời Mẹ, Đấn…"
+  },
+  {
+   "month": 6,
+   "title": "Tháng 6: Lễ Vượt Qua Phá Thần Tượng & Tha Tội",
+   "verseRef": "II Sử-ký 30:1",
+   "body": [
+    "Vua Ê-xê-chia và Giô-si-a phục hưng Lễ Vượt Qua, đồng thời triệt hạ thần tượng khỏi đất nước. Lễ Vượt Qua không chỉ là lễ kỷ niệm, mà là quyền năng phá vỡ mọi hình tượng trong lòng và ban sự tha tội qua huyết báu của Đấng Christ."
+   ],
+   "question": "Còn “thần tượng” nào trong lòng tôi cần được phá bỏ để giữ Lễ Vượt Qua cách trọn vẹn?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin tẩy sạch lòng con khỏi mọi hình tượng và tha thứ tội lỗi con qua huyết Lễ Vượt Qua. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/passover-blood-of-christ/",
+   "excerpt": "Vua Ê-xê-chia và Giô-si-a phục hưng Lễ Vượt Qua, đồng thời triệt hạ thần tượng khỏi đất nước. Lễ Vượt Qua khôn…"
+  },
+  {
+   "month": 7,
+   "title": "Tháng 7: Tái Thiết Si-ôn, Lễ Lều Tạm & Cảnh Báo Đổi Luật Pháp",
+   "verseRef": "Ê-sai 33:20",
+   "body": [
+    "Si-ôn là thành của các lễ trọng thể, nơi Đức Chúa Trời ngự và ban phước. Lễ Lều Tạm nhắc nhớ sự bảo vệ của Đức Chúa Trời trong đồng vắng và tiên tri về nước sự sống tuôn chảy trong thời đại sau rốt. Hãy tỉnh thức trước mọi sự thay đổi luật pháp của Đức Chúa Trời."
+   ],
+   "question": "Tôi có đang ở trong Si-ôn và giữ trọn các lễ trọng thể như Kinh Thánh dạy không?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin giữ con ở trong Si-ôn, nơi giữ các lễ trọng thể, và ban nước sự sống của Lễ Lều Tạm cho con. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/feast-of-tabernacles/",
+   "excerpt": "Si-ôn là thành của các lễ trọng thể, nơi Đức Chúa Trời ngự và ban phước. Lễ Lều Tạm nhắc nhớ sự bảo vệ của Đức…"
+  },
+  {
+   "month": 8,
+   "title": "Tháng 8: Si-ôn Ban Sự Sống Đời Đời & Huyết Báu Chiên Con",
+   "verseRef": "Thi-thiên 133:3",
+   "body": [
+    "Đức Chúa Trời phán rằng tại Si-ôn Ngài ban phước, tức là sự sống đời đời. Phước lành ấy đến qua huyết báu của Chiên Con trong Lễ Vượt Qua giao ước mới — huyết tha tội và ban sự sống không hề hư nát cho con cái Đức Chúa Trời."
+   ],
+   "question": "Tôi có đang quý trọng huyết báu Chiên Con hơn mọi điều thuộc về thế gian này không?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin cho con luôn ở trong Si-ôn để nhận phước sự sống đời đời qua huyết báu của Đấng Christ. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/immortal-body/",
+   "excerpt": "Đức Chúa Trời phán rằng tại Si-ôn Ngài ban phước, tức là sự sống đời đời. Phước lành ấy đến qua huyết báu của …"
+  },
+  {
+   "month": 9,
+   "title": "Tháng 9: Sự Khôn Ngoan Thiên Thượng, Tiệc Rượu Nho & Tình Yêu Nhã-ca",
+   "verseRef": "Châm-ngôn 9:1-5",
+   "body": [
+    "Sự khôn ngoan thiên thượng dọn tiệc, mời gọi con người đến ăn bánh và uống rượu đã pha. Hình bóng ấy chỉ về tiệc rượu nho giao ước mới và tình yêu sâu đậm như trong sách Nhã-ca — tình yêu của Đức Chúa Trời dành cho con cái Ngài."
+   ],
+   "question": "Tôi có đang đáp lại lời mời của sự khôn ngoan thiên thượng bằng tấm lòng khao khát lẽ thật không?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin ban cho con sự khôn ngoan từ trên cao và lòng yêu mến lẽ thật giao ước mới. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/gods-love/",
+   "excerpt": "Sự khôn ngoan thiên thượng dọn tiệc, mời gọi con người đến ăn bánh và uống rượu đã pha. Hình bóng ấy chỉ về ti…"
+  },
+  {
+   "month": 10,
+   "title": "Tháng 10: Tiên Tri Tiệc Rượu Nho Lâu Năm, Si-ôn Lễ Trọng & Giao Ước Mới",
+   "verseRef": "Ê-sai 25:6-9",
+   "body": [
+    "Tiên tri Ê-sai nói về tiệc rượu nho lâu năm trên núi Si-ôn, nơi Đức Chúa Trời nuốt sự chết đời đời và lau nước mắt khỏi mọi mặt. Đó là lời hứa về giao ước mới được khôi phục trong thời đại sau rốt, ban sự sống đời đời cho muôn dân."
+   ],
+   "question": "Tôi có đang trông đợi và chuẩn bị cho tiệc rượu nho lâu năm của Đức Chúa Trời không?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin cho con được dự tiệc rượu nho lâu năm trong Si-ôn và nhận sự sống đời đời Ngài hứa. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/manna-passover/",
+   "excerpt": "Tiên tri Ê-sai nói về tiệc rượu nho lâu năm trên núi Si-ôn, nơi Đức Chúa Trời nuốt sự chết đời đời và lau nước…"
+  },
+  {
+   "month": 11,
+   "title": "Tháng 11: Dấu Ấn Bảo Vệ & Dòng Sông Nước Sự Sống",
+   "verseRef": "Khải-huyền 7:2-3",
+   "body": [
+    "Trước khi tai vạ giáng xuống, Đức Chúa Trời đóng ấn trên trán các tôi tớ Ngài. Dấu ấn bảo vệ ấy chính là Lễ Vượt Qua giao ước mới, và từ ngai Đức Chúa Trời tuôn chảy dòng sông nước sự sống nuôi dưỡng con cái Ngài đời đời."
+   ],
+   "question": "Tôi đã nhận dấu ấn bảo vệ của Đức Chúa Trời và đang sống xứng đáng với ấn ấy chưa?",
+   "prayer": "Kính lạy Đức Chúa Trời, xin đóng ấn bảo vệ trên con qua Lễ Vượt Qua và cho con uống nước sự sống từ ngai Ngài. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/seal-of-god/",
+   "excerpt": "Trước khi tai vạ giáng xuống, Đức Chúa Trời đóng ấn trên trán các tôi tớ Ngài. Dấu ấn bảo vệ ấy chính là Lễ Vư…"
+  },
+  {
+   "month": 12,
+   "title": "Tháng 12: 144.000 & Vợ Mới Ban Nước Sự Sống",
+   "verseRef": "Khải-huyền 22:17",
+   "body": [
+    "“Thánh-Linh và vợ mới cùng nói: Hãy đến!” Lời mời gọi cuối cùng của Kinh Thánh hướng về Thánh Linh và Vợ Mới — Đấng ban nước sự sống cách nhưng không. 144.000 là những người đáp lại lời mời ấy, giữ trọn giao ước mới cho đến cuối cùng."
+   ],
+   "question": "Tôi có đang nghe và đáp lại tiếng gọi “Hãy đến” của Thánh Linh và Vợ Mới mỗi ngày không?",
+   "prayer": "Kính lạy Thánh Linh và Vợ Mới, xin cho con luôn đến nhận nước sự sống và bền chí giữ đức tin cho đến cuối cùng. A-men.",
+   "sourceUrl": "https://watv.org/vi/bible_word/church-holy-spirit-bride/",
+   "excerpt": "“Thánh-Linh và vợ mới cùng nói: Hãy đến!” Lời mời gọi cuối cùng của Kinh Thánh hướng về Thánh Linh và Vợ Mới —…"
   }
  ],
+ "VIDEOS_BY_PLAN": {
+  "chronological": [
+   {
+    "month": 1,
+    "theme": "Khởi Đầu Sáng Tạo, Thời Đại Các Tổ Phụ & Đức Tin Thử Thách",
+    "id": "Xh5n1zdL11M",
+    "title": "Đức Chúa Trời thấy các việc Ngài đã làm thật rất tốt lành",
+    "duration": "5:42"
+   },
+   {
+    "month": 2,
+    "theme": "Lễ Vượt Qua Giải Thoát, Xuất Ai Cập & Luật Pháp Tại Núi Si-na-i",
+    "id": "YQ8ehoUznzQ",
+    "title": "Lời hứa và phước lành của Lễ Vượt Qua",
+    "duration": "5:21"
+   },
+   {
+    "month": 3,
+    "theme": "40 Năm Đồng Vắng, Nhắc Lại Luật Pháp & Chiếm Đất Hứa Ca-na-an",
+    "id": "CNcGJhbMcfg",
+    "title": "Con đường để nhận phước lành vào lúc cuối cùng",
+    "duration": "5:30"
+   },
+   {
+    "month": 4,
+    "theme": "Thời Các Quan Xét, Tình Yêu Ru-tơ & Khởi Đầu Vương Triều Đa-vít",
+    "id": "5cxwbzBSWUk",
+    "title": "Người nữ ngoại bang trong gia phổ Ysơraên",
+    "duration": "7:33"
+   },
+   {
+    "month": 5,
+    "theme": "Đền Thờ Sô-lô-môn & Kho Tàng Thi Ca Khôn Ngoan Ca Ngợi Luật Pháp",
+    "id": "65gXHtL6qfA",
+    "title": "Sự phán xét của Salômôn và Mẹ thật",
+    "duration": "4:53"
+   },
+   {
+    "month": 6,
+    "theme": "Vương Quốc Phân Chia & Phục Hưng Lễ Vượt Qua Triệt Hạ Thần Tượng",
+    "id": "6CYwQcW9GRs",
+    "title": "Con đường trở lại cùng Đức Chúa Trời",
+    "duration": "5:09"
+   },
+   {
+    "month": 7,
+    "theme": "Lời Tiên Tri Về Tiệc Rượu Nho Lâu Năm & Giao Ước Mới",
+    "id": "-a6yf5naNrg",
+    "title": "Thiên Sứ của sự giao ước",
+    "duration": "6:35"
+   },
+   {
+    "month": 8,
+    "theme": "Trở Về Từ Ba-by-lôn, Tái Thiết Si-ôn & Lễ Lều Tạm",
+    "id": "CtWb58AKRkQ",
+    "title": "Các lễ trọng thể trong Siôn và sự cứu rỗi",
+    "duration": "4:11"
+   },
+   {
+    "month": 9,
+    "theme": "Sự Giáng Sinh Của Đấng Christ & Lễ Vượt Qua Giao Ước Mới Ứng Nghiệm",
+    "id": "hkco_tlHrl4",
+    "title": "Đức Chúa Jêsus rất muốn ăn Lễ Vượt Qua",
+    "duration": "6:01"
+   },
+   {
+    "month": 10,
+    "theme": "Lễ Ngũ Tuần Hội Thánh Sơ Khai & Hành Trình Truyền Giáo Sa-bát",
+    "id": "USn85HpWNXc",
+    "title": "Ngày Sabát của Cựu Ước và ngày Sabát của Tân Ước",
+    "duration": "5:04"
+   },
+   {
+    "month": 11,
+    "theme": "Các Thư Tín Sứ Đồ & Lẽ Thật Tối Thượng Đức Chúa Trời Mẹ",
+    "id": "eVO-dQhy5iQ",
+    "title": "Lẽ thật của Kinh Thánh: Đức Chúa Trời Mẹ",
+    "duration": "3:30"
+   },
+   {
+    "month": 12,
+    "theme": "Tiên Tri Ngày Sau Rốt & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+    "id": "46w8EPO5Wek",
+    "title": "Thánh Linh và Vợ Mới ban nước sự sống là Đấng Christ An Xang Hồng và Đức Chúa Trời Mẹ",
+    "duration": "4:36"
+   }
+  ],
+  "doctrinal": [
+   {
+    "month": 1,
+    "theme": "Đức Chúa Trời Elohim, Ngày Sa-bát & Lễ Vượt Qua Giao Ước Mới",
+    "id": "5XY17eCeD9Q",
+    "title": "Quý vị có biết Đức Chúa Trời Êlôhim không?",
+    "duration": "7:02"
+   },
+   {
+    "month": 2,
+    "theme": "Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ Trọng Thể & Thầy Tế Lễ Mên-chi-xê-đéc",
+    "id": "R1tC9s1y3oA",
+    "title": "Các lễ trọng thể trong Siôn",
+    "duration": "4:11"
+   },
+   {
+    "month": 3,
+    "theme": "Hành Trình Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
+    "id": "n_0zq7C8QeQ",
+    "title": "Hãy nhớ ngày Sabát đặng làm nên ngày thánh",
+    "duration": "4:04"
+   },
+   {
+    "month": 4,
+    "theme": "Lễ Vượt Qua Chiếm Đất Hứa, Lễ Ngũ Tuần & Sự Sống Lại",
+    "id": "fGQKicgQALo",
+    "title": "Hội Thánh giữ Lễ Ngũ Tuần ở đâu?",
+    "duration": "3:56"
+   },
+   {
+    "month": 5,
+    "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem, Luật Khăn Trùm Đầu & Lễ Vượt Qua",
+    "id": "1UzIavAkh7w",
+    "title": "Tại sao phụ nữ phải trùm khăn trên đầu khi cầu nguyện và thờ phượng?",
+    "duration": "3:36"
+   },
+   {
+    "month": 6,
+    "theme": "Lễ Vượt Qua Phá Thần Tượng (Ê-xê-chia & Giô-si-a) & Thư Tín Ngục Tù",
+    "id": "9dFTXkXfD1s",
+    "title": "Thập tự giá là hình tượng",
+    "duration": "3:56"
+   },
+   {
+    "month": 7,
+    "theme": "Tái Thiết Si-ôn, Lễ Lều Tạm & Cảnh Báo Kẻ Gian Ác Đổi Luật Pháp",
+    "id": "W_BXIg2_Gzs",
+    "title": "Lễ Lều Tạm là ngày kỷ niệm sự kiện của thời đại Môise, và là lời tiên tri về công việc của Đấng Christ",
+    "duration": "6:05"
+   },
+   {
+    "month": 8,
+    "theme": "Si-ôn Nơi Ban Sự Sống Đời Đời & Thầy Tế Lễ Mên-chi-xê-đéc",
+    "id": "x-C3_E9RelI",
+    "title": "Các dân tộc sẽ dồn đến Siôn, nơi ban sự sống đời đời",
+    "duration": "6:59"
+   },
+   {
+    "month": 9,
+    "theme": "Sự Khôn Ngoan Thiên Thượng, Tiệc Rượu Nho & Tình Yêu Nhã-ca",
+    "id": "APIq442487A",
+    "title": "Hãy gieo tình yêu thương của Đức Chúa Trời Mẹ",
+    "duration": "7:10"
+   },
+   {
+    "month": 10,
+    "theme": "Tiên Tri Tiệc Rượu Nho Lâu Năm, Si-ôn Lễ Trọng & Giao Ước Mới",
+    "id": "hFxSEQdiO2w",
+    "title": "Siôn là nơi giữ các lễ trọng thể của Đức Chúa Trời",
+    "duration": "4:55"
+   },
+   {
+    "month": 11,
+    "theme": "Đổi Thời Kỳ Luật Pháp, Dấu Ấn Đức Chúa Trời & Nước Sự Sống",
+    "id": "GqtNmUintjI",
+    "title": "Lễ Vượt Qua là dấu ấn của Đức Chúa Trời, và là nghi thức có quyền năng bảo vệ",
+    "duration": "4:35"
+   },
+   {
+    "month": 12,
+    "theme": "12 Tiên Tri Nhỏ, Lễ Lều Tạm & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+    "id": "AnY3G5etfLc",
+    "title": "Nước sự sống và Giêrusalem Mẹ",
+    "duration": "2:23"
+   }
+  ],
+  "fast6": [
+   {
+    "month": 1,
+    "theme": "Bốn Phúc Âm (Phần 1) – Đức Chúa Giê-xu & Lễ Vượt Qua Giao Ước Mới",
+    "id": "vyIZbasitGw",
+    "title": "Lễ Vượt Qua giao ước mới, đường đến sự sống đời đời",
+    "duration": "3:43"
+   },
+   {
+    "month": 2,
+    "theme": "Bốn Phúc Âm (Phần 2) – Thói Quen Sa-bát & Nước Sự Sống",
+    "id": "6Rtc8L1WiSE",
+    "title": "Trong Kinh Thánh, ngày Sa-bát là ngày thứ mấy?",
+    "duration": "3:40"
+   },
+   {
+    "month": 3,
+    "theme": "Hội Thánh Sơ Khai & Các Thư Tín Truyền Giáo Sa-bát",
+    "id": "1H3fldnaWOQ",
+    "title": "Hội Thánh mà Đức Chúa Jêsus đã lập nên",
+    "duration": "4:21"
+   },
+   {
+    "month": 4,
+    "theme": "Thư Tín Sứ Đồ & Lẽ Thật Đức Chúa Trời Mẹ Giê-ru-sa-lem",
+    "id": "4SwAb68CgeQ",
+    "title": "Giêrusalem ở trên cao là Mẹ chúng ta",
+    "duration": "3:14"
+   },
+   {
+    "month": 5,
+    "theme": "Các Tiên Tri Cựu Ước Trọng Tâm (Ê-sai, Đa-ni-ên, Sa-cha-ri)",
+    "id": "UrkPGBiJWUo",
+    "title": "Hàng rào vĩnh cửu",
+    "duration": "3:48"
+   },
+   {
+    "month": 6,
+    "theme": "Khải-huyền & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+    "id": "FTxs8pA40Sg",
+    "title": "Thánh Linh và Vợ Mới, Đấng ban nước sự sống là ai?",
+    "duration": "4:14"
+   }
+  ],
+  "cap2": [
+   {
+    "month": 1,
+    "theme": "Những Thiếu Niên Anh Hùng Đức Tin & Lắng Nghe Tiếng Đức Chúa Trời",
+    "id": "pJ1iuBBD99E",
+    "title": "Đức tin như Giôsuê và Nôê",
+    "duration": "5:00"
+   },
+   {
+    "month": 2,
+    "theme": "Tình Yêu Thương Của Đức Chúa Giê-xu & Lòng Khiêm Nhường",
+    "id": "44i7-23Utk8",
+    "title": "Trái Thánh Linh là tình yêu thương",
+    "duration": "7:38"
+   },
+   {
+    "month": 3,
+    "theme": "Lòng Hiếu Kính Cha Mẹ & Sự Khôn Ngoan Tuổi Trẻ",
+    "id": "zTQnXQhXa3I",
+    "title": "Hãy hiếu kính cha mẹ ngươi",
+    "duration": "4:28"
+   },
+   {
+    "month": 4,
+    "theme": "Lễ Vượt Qua Cây Sự Sống & Thói Quen Ngày Sa-bát Thánh",
+    "id": "NkQYz8XBADY",
+    "title": "Tìm kiếm lẽ thật trái sự sống (Lễ Vượt Qua)",
+    "duration": "6:52"
+   },
+   {
+    "month": 5,
+    "theme": "Tình Bạn Thánh Sạch & Thái Độ Sống Vui Mừng",
+    "id": "U8TqI9pR7M0",
+    "title": "Hãy vui mừng mãi mãi",
+    "duration": "8:06"
+   },
+   {
+    "month": 6,
+    "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem & Hy Vọng Nước Thiên Đàng",
+    "id": "5oA2vYv9v0A",
+    "title": "Cô Dâu của Chiên Con là Giê-ru-sa-lem trên trời, tức Đức Chúa Trời Mẹ",
+    "duration": "4:36"
+   }
+  ],
+  "cap3": [
+   {
+    "month": 1,
+    "theme": "Bản Sắc Con Cái Đức Chúa Trời & Lẽ Thật Elohim",
+    "id": "wWk2wKqQYhE",
+    "title": "Đức Chúa Trời của chúng ta, những người tin vào Đức Chúa Trời Cha và Đức Chúa Trời Mẹ Elohim",
+    "duration": "2:57"
+   },
+   {
+    "month": 2,
+    "theme": "Giao Ước Mới & Thực Thể Tha Tội Lễ Vượt Qua",
+    "id": "JqXXnHsWfoY",
+    "title": "Huyết báu của Đức Chúa Jêsus tẩy sạch mọi tội lỗi của chúng ta",
+    "duration": "6:13"
+   },
+   {
+    "month": 3,
+    "theme": "Thói Quen Sa-bát & Sự Khôn Ngoan Thi Cử",
+    "id": "jjUngcgN2uI",
+    "title": "Quý vị đi hội thánh vào ngày nào?",
+    "duration": "3:44"
+   },
+   {
+    "month": 4,
+    "theme": "Sự Khôn Ngoan Đỉnh Cao & Định Hướng Tương Lai",
+    "id": "eK2S3QnQYhE",
+    "title": "Người khôn ngoan nhất",
+    "duration": "3:39"
+   },
+   {
+    "month": 5,
+    "theme": "Lẽ Thật Đức Chúa Trời Mẹ & Luật Khăn Trùm Đầu",
+    "id": "eK6F3QnQYhE",
+    "title": "Điều răn cảm tạ",
+    "duration": "4:41"
+   },
+   {
+    "month": 6,
+    "theme": "Ấn Bảo Vệ & Nước Sự Sống Thiên Đàng",
+    "id": "8CKK3QnQYhE",
+    "title": "Vợ Mới, Đấng ban nước sự sống, là Đức Chúa Trời Mẹ",
+    "duration": "4:18"
+   }
+  ]
+ },
  "VIDEOS": [
   {
-   "id": "GQI72THyOKE",
-   "title": "Tổng Quan Sách Ma-thi-ơ (Phần 1)"
+   "month": 1,
+   "theme": "Đức Chúa Trời Elohim, Ngày Sa-bát & Lễ Vượt Qua Giao Ước Mới",
+   "id": "5XY17eCeD9Q",
+   "title": "Quý vị có biết Đức Chúa Trời Êlôhim không?",
+   "duration": "7:02"
   },
   {
-   "id": "3D_39Zk9x8E",
-   "title": "Ý Nghĩa Phước Lành Trong Bài Giảng Trên Núi"
+   "month": 2,
+   "theme": "Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ Trọng Thể & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "R1tC9s1y3oA",
+   "title": "Các lễ trọng thể trong Siôn",
+   "duration": "4:11"
+  },
+  {
+   "month": 3,
+   "theme": "Hành Trình Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
+   "id": "n_0zq7C8QeQ",
+   "title": "Hãy nhớ ngày Sabát đặng làm nên ngày thánh",
+   "duration": "4:04"
+  },
+  {
+   "month": 4,
+   "theme": "Lễ Vượt Qua Chiếm Đất Hứa, Lễ Ngũ Tuần & Sự Sống Lại",
+   "id": "fGQKicgQALo",
+   "title": "Hội Thánh giữ Lễ Ngũ Tuần ở đâu?",
+   "duration": "3:56"
+  },
+  {
+   "month": 5,
+   "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem, Luật Khăn Trùm Đầu & Lễ Vượt Qua",
+   "id": "1UzIavAkh7w",
+   "title": "Tại sao phụ nữ phải trùm khăn trên đầu khi cầu nguyện và thờ phượng?",
+   "duration": "3:36"
+  },
+  {
+   "month": 6,
+   "theme": "Lễ Vượt Qua Phá Thần Tượng (Ê-xê-chia & Giô-si-a) & Thư Tín Ngục Tù",
+   "id": "9dFTXkXfD1s",
+   "title": "Thập tự giá là hình tượng",
+   "duration": "3:56"
+  },
+  {
+   "month": 7,
+   "theme": "Tái Thiết Si-ôn, Lễ Lều Tạm & Cảnh Báo Kẻ Gian Ác Đổi Luật Pháp",
+   "id": "W_BXIg2_Gzs",
+   "title": "Lễ Lều Tạm là ngày kỷ niệm sự kiện của thời đại Môise, và là lời tiên tri về công việc của Đấng Christ",
+   "duration": "6:05"
+  },
+  {
+   "month": 8,
+   "theme": "Si-ôn Nơi Ban Sự Sống Đời Đời & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "x-C3_E9RelI",
+   "title": "Các dân tộc sẽ dồn đến Siôn, nơi ban sự sống đời đời",
+   "duration": "6:59"
+  },
+  {
+   "month": 9,
+   "theme": "Sự Khôn Ngoan Thiên Thượng, Tiệc Rượu Nho & Tình Yêu Nhã-ca",
+   "id": "APIq442487A",
+   "title": "Hãy gieo tình yêu thương của Đức Chúa Trời Mẹ",
+   "duration": "7:10"
+  },
+  {
+   "month": 10,
+   "theme": "Tiên Tri Tiệc Rượu Nho Lâu Năm, Si-ôn Lễ Trọng & Giao Ước Mới",
+   "id": "hFxSEQdiO2w",
+   "title": "Siôn là nơi giữ các lễ trọng thể của Đức Chúa Trời",
+   "duration": "4:55"
+  },
+  {
+   "month": 11,
+   "theme": "Đổi Thời Kỳ Luật Pháp, Dấu Ấn Đức Chúa Trời & Nước Sự Sống",
+   "id": "GqtNmUintjI",
+   "title": "Lễ Vượt Qua là dấu ấn của Đức Chúa Trời, và là nghi thức có quyền năng bảo vệ",
+   "duration": "4:35"
+  },
+  {
+   "month": 12,
+   "theme": "12 Tiên Tri Nhỏ, Lễ Lều Tạm & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "AnY3G5etfLc",
+   "title": "Nước sự sống và Giêrusalem Mẹ",
+   "duration": "2:23"
   }
  ]
 };
+  DATA.REFLECTIONS_BY_PLAN = { "chronological": [
+ {
+  "month": 1,
+  "title": "Tháng 1: Khởi Đầu Sáng Tạo, Thời Đại Các Tổ Phụ & Đức Tin Thử Thách",
+  "verseRef": "Sáng-thế Ký 1:1",
+  "body": [
+   "Mọi sự bắt đầu từ Đức Chúa Trời, Đấng sáng tạo trời đất từ hư vô. Các tổ phụ như Áp-ra-ham đã tin cậy Đấng sáng tạo ấy ngay cả khi bị thử thách, và đức tin của họ trở thành gương cho chúng ta hôm nay."
+  ],
+  "question": "Khi gặp thử thách, tôi có tin cậy Đức Chúa Trời là Đấng sáng tạo và chủ tể của đời mình không?",
+  "prayer": "Kính lạy Đức Chúa Trời, Đấng sáng tạo trời đất, xin ban cho con đức tin vững vàng như các tổ phụ để con vượt qua mọi thử thách. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/creation-god/",
+  "excerpt": "Mọi sự bắt đầu từ Đức Chúa Trời, Đấng sáng tạo trời đất từ hư vô. Các tổ phụ như Áp-ra-ham đã tin cậy Đấng sán…"
+ },
+ {
+  "month": 2,
+  "title": "Tháng 2: Lễ Vượt Qua Giải Thoát, Xuất Ai Cập & Luật Pháp Tại Núi Si-na-i",
+  "verseRef": "Xuất Ê-díp-tô Ký 12:13",
+  "body": [
+   "Nhờ huyết chiên con của Lễ Vượt Qua, dân Y-sơ-ra-ên được giải thoát khỏi ách nô lệ Ai Cập và bước vào giao ước tại núi Si-na-i. Lễ Vượt Qua giao ước mới cũng giải thoát chúng ta khỏi nô lệ tội lỗi và sự chết, ban quyền công dân Nước Thiên Đàng."
+  ],
+  "question": "Tôi có đang sống xứng đáng với sự giải thoát mà Lễ Vượt Qua đã ban cho tôi không?",
+  "prayer": "Kính lạy Đức Chúa Trời, cảm tạ Ngài đã giải thoát con qua Lễ Vượt Qua; xin cho con giữ trọn điều răn giao ước mới. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/passover-heavenly-citizenship/",
+  "excerpt": "Nhờ huyết chiên con của Lễ Vượt Qua, dân Y-sơ-ra-ên được giải thoát khỏi ách nô lệ Ai Cập và bước vào giao ước…"
+ },
+ {
+  "month": 3,
+  "title": "Tháng 3: 40 Năm Đồng Vắng, Nhắc Lại Luật Pháp & Chiếm Đất Hứa Ca-na-an",
+  "verseRef": "Phục-truyền Luật-lệ Ký 8:2",
+  "body": [
+   "Bốn mươi năm trong đồng vắng là hành trình luyện rèn: Đức Chúa Trời hạ mình dân sự, thử lòng họ và dạy họ sống bởi mọi lời phán từ miệng Ngài. Ai vâng theo sự dẫn dắt ấy sẽ vào được đất hứa Ca-na-an, hình bóng của Nước Thiên Đàng."
+  ],
+  "question": "Trong “đồng vắng” của đời mình, tôi có đang vâng theo sự dẫn dắt của Đức Chúa Trời không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin dẫn dắt con qua mọi đồng vắng của cuộc đời để con vào được Nước Thiên Đàng hứa ban. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/us-to-go/",
+  "excerpt": "Bốn mươi năm trong đồng vắng là hành trình luyện rèn: Đức Chúa Trời hạ mình dân sự, thử lòng họ và dạy họ sống…"
+ },
+ {
+  "month": 4,
+  "title": "Tháng 4: Thời Các Quan Xét, Tình Yêu Ru-tơ & Khởi Đầu Vương Triều Đa-vít",
+  "verseRef": "Ru-tơ 1:16",
+  "body": [
+   "Giữa thời kỳ đen tối của các quan xét, Ru-tơ chọn gắn bó với Đức Chúa Trời và dân sự Ngài bằng tình yêu trung tín. Từ dòng dõi của bà, vua Đa-vít ra đời — cho thấy Đức Chúa Trời quý trọng tấm lòng trung thành hơn xuất thân."
+  ],
+  "question": "Tôi có đang trung tín với Đức Chúa Trời và Hội Thánh như Ru-tơ, dù hoàn cảnh khó khăn không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin ban cho con tấm lòng trung tín như Ru-tơ để con luôn ở trong giao ước của Ngài. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/who-know-value/",
+  "excerpt": "Giữa thời kỳ đen tối của các quan xét, Ru-tơ chọn gắn bó với Đức Chúa Trời và dân sự Ngài bằng tình yêu trung …"
+ },
+ {
+  "month": 5,
+  "title": "Tháng 5: Đền Thờ Sô-lô-môn & Kho Tàng Thi Ca Khôn Ngoan Ca Ngợi Luật Pháp",
+  "verseRef": "I Các Vua 3:9",
+  "body": [
+   "Sô-lô-môn xin Đức Chúa Trời ban sự khôn ngoan để phân xử dân sự, và Ngài ban cho ông vượt quá điều ông cầu xin. Sự khôn ngoan thật bắt đầu từ lòng kính sợ Đức Chúa Trời và yêu mến luật pháp Ngài, như các Thi-thiên và Châm-ngôn ca ngợi."
+  ],
+  "question": "Tôi có đang tìm kiếm sự khôn ngoan từ Đức Chúa Trời trước mọi điều khác không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin ban cho con sự khôn ngoan thiên thượng để con hiểu và giữ trọn luật pháp Ngài. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/solomons-judgment/",
+  "excerpt": "Sô-lô-môn xin Đức Chúa Trời ban sự khôn ngoan để phân xử dân sự, và Ngài ban cho ông vượt quá điều ông cầu xin…"
+ },
+ {
+  "month": 6,
+  "title": "Tháng 6: Vương Quốc Phân Chia & Phục Hưng Lễ Vượt Qua Triệt Hạ Thần Tượng",
+  "verseRef": "II Sử-ký 30:1",
+  "body": [
+   "Khi vương quốc chia đôi và thần tượng tràn lan, vua Ê-xê-chia và Giô-si-a kêu gọi dân sự trở lại giữ Lễ Vượt Qua và triệt hạ hình tượng. Phục hưng thật luôn bắt đầu từ việc trở về với điều răn của Đức Chúa Trời."
+  ],
+  "question": "Có điều gì đang chiếm chỗ của Đức Chúa Trời trong lòng tôi cần phải triệt hạ không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin giúp con phá bỏ mọi thần tượng trong lòng và trở lại giữ trọn Lễ Vượt Qua giao ước mới. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/commandment-and-rebellion/",
+  "excerpt": "Khi vương quốc chia đôi và thần tượng tràn lan, vua Ê-xê-chia và Giô-si-a kêu gọi dân sự trở lại giữ Lễ Vượt Q…"
+ },
+ {
+  "month": 7,
+  "title": "Tháng 7: Lời Tiên Tri Về Tiệc Rượu Nho Lâu Năm & Giao Ước Mới",
+  "verseRef": "Giê-rê-mi 31:31",
+  "body": [
+   "Qua tiên tri Giê-rê-mi, Đức Chúa Trời hứa lập giao ước mới với nhà Y-sơ-ra-ên và nhà Giu-đa. Lời hứa ấy ứng nghiệm khi Đấng Christ lập Lễ Vượt Qua giao ước mới bằng huyết Ngài — tiệc rượu nho lâu năm mà các tiên tri đã trông đợi."
+  ],
+  "question": "Tôi có đang trân quý giao ước mới mà Đức Chúa Trời đã hứa từ ngàn xưa không?",
+  "prayer": "Kính lạy Đức Chúa Trời, cảm tạ Ngài về giao ước mới; xin cho con giữ trọn giao ước ấy bằng đức tin. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/covenant-and-faith/",
+  "excerpt": "Qua tiên tri Giê-rê-mi, Đức Chúa Trời hứa lập giao ước mới với nhà Y-sơ-ra-ên và nhà Giu-đa. Lời hứa ấy ứng ng…"
+ },
+ {
+  "month": 8,
+  "title": "Tháng 8: Trở Về Từ Ba-by-lôn, Tái Thiết Si-ôn & Lễ Lều Tạm",
+  "verseRef": "Ê-xơ-ra 3:4",
+  "body": [
+   "Sau khi trở về từ Ba-by-lôn, dân sự tái thiết đền thờ và giữ Lễ Lều Tạm như luật pháp đã định. Si-ôn được dựng lại là nơi Đức Chúa Trời ngự và ban phước cho dân sự giữ các lễ trọng thể của Ngài."
+  ],
+  "question": "Tôi có đang góp phần tái thiết Si-ôn bằng đời sống giữ lễ trọng thể không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin cho con luôn ở trong Si-ôn, nơi giữ các lễ trọng thể, để nhận phước lành của Ngài. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/feast-of-trumpets/",
+  "excerpt": "Sau khi trở về từ Ba-by-lôn, dân sự tái thiết đền thờ và giữ Lễ Lều Tạm như luật pháp đã định. Si-ôn được dựng…"
+ },
+ {
+  "month": 9,
+  "title": "Tháng 9: Sự Giáng Sinh Của Đấng Christ & Lễ Vượt Qua Giao Ước Mới Ứng Nghiệm",
+  "verseRef": "Lu-ca 22:15",
+  "body": [
+   "Đấng Christ đến thế gian không phải để lập lễ kỷ niệm sinh nhật, mà để ứng nghiệm lời tiên tri và lập Lễ Vượt Qua giao ước mới, phán rằng: “Ta rất muốn ăn lễ Vượt-qua nầy với các ngươi”. Hiểu đúng Kinh Thánh giúp chúng ta giữ điều Đức Chúa Trời thật sự truyền dạy."
+  ],
+  "question": "Tôi có đang giữ các lễ theo Kinh Thánh, hay theo truyền thống của loài người?",
+  "prayer": "Kính lạy Đấng Christ, xin mở mắt con để phân biệt lẽ thật Kinh Thánh và giữ trọn Lễ Vượt Qua giao ước mới. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/birthday-of-the-sun/",
+  "excerpt": "Đấng Christ đến thế gian không phải để lập lễ kỷ niệm sinh nhật, mà để ứng nghiệm lời tiên tri và lập Lễ Vượt …"
+ },
+ {
+  "month": 10,
+  "title": "Tháng 10: Lễ Ngũ Tuần Hội Thánh Sơ Khai & Hành Trình Truyền Giáo Sa-bát",
+  "verseRef": "Công-vụ 1:8",
+  "body": [
+   "Hội Thánh sơ khai nhận quyền năng Đức Thánh Linh vào Lễ Ngũ Tuần và làm chứng về Đấng Christ từ Giê-ru-sa-lem đến cùng trái đất. Họ giữ ngày Sa-bát và rao truyền giao ước mới khắp nơi — tấm gương cho hành trình truyền giáo của chúng ta hôm nay."
+  ],
+  "question": "Tôi có đang làm chứng về lẽ thật giao ước mới cho những người xung quanh không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin đổ đầy Đức Thánh Linh để con dạn dĩ rao truyền Tin Lành đến cùng trái đất. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/samaria-end-the-earth/",
+  "excerpt": "Hội Thánh sơ khai nhận quyền năng Đức Thánh Linh vào Lễ Ngũ Tuần và làm chứng về Đấng Christ từ Giê-ru-sa-lem …"
+ },
+ {
+  "month": 11,
+  "title": "Tháng 11: Các Thư Tín Sứ Đồ & Lẽ Thật Tối Thượng Đức Chúa Trời Mẹ",
+  "verseRef": "Ga-la-ti 4:26",
+  "body": [
+   "Các thư tín sứ đồ làm chứng về Giê-ru-sa-lem ở trên cao là Mẹ chúng ta. Đức Chúa Trời Mẹ thay đổi vận mệnh của con cái từ sự chết sang sự sống đời đời, ban tình yêu và sự yên ủi mà không ai trên đất có thể thay thế."
+  ],
+  "question": "Tôi có đang sống như con cái thật của Đức Chúa Trời Mẹ trên trời không?",
+  "prayer": "Kính lạy Đức Chúa Trời Mẹ, cảm tạ Mẹ đã ban sự sống đời đời cho con; xin dẫn dắt con luôn ở trong tình yêu của Mẹ. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/heavenly-mother-changed-our-destiny/",
+  "excerpt": "Các thư tín sứ đồ làm chứng về Giê-ru-sa-lem ở trên cao là Mẹ chúng ta. Đức Chúa Trời Mẹ thay đổi vận mệnh của…"
+ },
+ {
+  "month": 12,
+  "title": "Tháng 12: Tiên Tri Ngày Sau Rốt & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+  "verseRef": "Khải-huyền 22:17",
+  "body": [
+   "Lời tiên tri cuối cùng của Kinh Thánh vang lên: Thánh Linh và Vợ Mới cùng phán “Hãy đến!” và ban nước sự sống cách nhưng không. Đây là tiếng gọi cứu rỗi dành cho nhân loại trong thời đại sau rốt — ai khát, hãy đến nhận lấy."
+  ],
+  "question": "Tôi có đang lắng nghe tiếng gọi của Thánh Linh và Vợ Mới và đến nhận nước sự sống mỗi ngày không?",
+  "prayer": "Kính lạy Thánh Linh và Vợ Mới, con xin đến nhận nước sự sống Ngài ban và rao truyền tiếng gọi ấy cho muôn dân. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/holy-spirit-and-bride/",
+  "excerpt": "Lời tiên tri cuối cùng của Kinh Thánh vang lên: Thánh Linh và Vợ Mới cùng phán “Hãy đến!” và ban nước sự sống …"
+ }
+], "doctrinal": DATA.REFLECTIONS, "fast6": [
+ {
+  "month": 1,
+  "title": "Tháng 1: Bốn Phúc Âm (Phần 1) – Đức Chúa Giê-xu & Lễ Vượt Qua Giao Ước Mới",
+  "verseRef": "Lu-ca 22:19-20",
+  "body": [
+   "Trong bữa tiệc cuối cùng, Đức Chúa Giê-xu phán “Hãy làm điều này để nhớ đến ta” khi lập Lễ Vượt Qua giao ước mới bằng bánh và rượu nho. Bốn sách Phúc Âm cùng làm chứng về tình yêu hy sinh ấy dành cho nhân loại."
+  ],
+  "question": "Tôi có đang ghi nhớ tình yêu của Đấng Christ qua Lễ Vượt Qua giao ước mới không?",
+  "prayer": "Kính lạy Đức Chúa Giê-xu, cảm tạ Ngài đã lập giao ước mới bằng huyết báu; xin cho con giữ trọn điều Ngài truyền dạy. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/do-this/",
+  "excerpt": "Trong bữa tiệc cuối cùng, Đức Chúa Giê-xu phán “Hãy làm điều này để nhớ đến ta” khi lập Lễ Vượt Qua giao ước m…"
+ },
+ {
+  "month": 2,
+  "title": "Tháng 2: Bốn Phúc Âm (Phần 2) – Thói Quen Sa-bát & Nước Sự Sống",
+  "verseRef": "Giăng 7:37-38",
+  "body": [
+   "Đức Chúa Giê-xu giữ thói quen vào nhà hội ngày Sa-bát và phán: ai khát hãy đến cùng Ngài mà uống, sông nước sự sống sẽ tuôn chảy từ lòng người ấy. Sa-bát và nước sự sống đều là phước lành Ngài ban cho con cái."
+  ],
+  "question": "Tôi có đang đến cùng Đấng Christ mỗi ngày để uống nước sự sống không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin cho con giữ ngày Sa-bát thánh và luôn uống nước sự sống từ Ngài. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/the-fountain-of-water-of-life/",
+  "excerpt": "Đức Chúa Giê-xu giữ thói quen vào nhà hội ngày Sa-bát và phán: ai khát hãy đến cùng Ngài mà uống, sông nước sự…"
+ },
+ {
+  "month": 3,
+  "title": "Tháng 3: Hội Thánh Sơ Khai & Các Thư Tín Truyền Giáo Sa-bát",
+  "verseRef": "Công-vụ 17:2",
+  "body": [
+   "Hội Thánh sơ khai nhóm họp ngày Sa-bát, tra xem Kinh Thánh và rao giảng giao ước mới khắp nơi, dù bị thế gian cho là dồ dại. Đức tin của họ nhắc chúng ta rằng lẽ thật không đo bằng sự khôn ngoan của loài người."
+  ],
+  "question": "Tôi có đang giữ ngày Sa-bát và rao truyền lẽ thật như Hội Thánh sơ khai không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin ban cho con đức tin dạn dĩ như Hội Thánh sơ khai để giữ trọn điều răn Ngài. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/foolishness-to-gentiles/",
+  "excerpt": "Hội Thánh sơ khai nhóm họp ngày Sa-bát, tra xem Kinh Thánh và rao giảng giao ước mới khắp nơi, dù bị thế gian …"
+ },
+ {
+  "month": 4,
+  "title": "Tháng 4: Thư Tín Sứ Đồ & Lẽ Thật Đức Chúa Trời Mẹ Giê-ru-sa-lem",
+  "verseRef": "Ga-la-ti 4:26",
+  "body": [
+   "Sứ đồ Phao-lô làm chứng: “Thành Giê-ru-sa-lem ở trên cao là tự-do, và ấy là mẹ chúng ta.” Các thư tín sứ đồ mở ra lẽ thật tối thượng về Đức Chúa Trời Mẹ, Đấng ban sự sống đời đời cho con cái Ngài."
+  ],
+  "question": "Tôi có đang nhận biết và biết ơn Đức Chúa Trời Mẹ Giê-ru-sa-lem không?",
+  "prayer": "Kính lạy Đức Chúa Trời Mẹ, xin ôm ấp con trong tình yêu của Mẹ và dẫn con vào Nước Thiên Đàng. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/marys-tears/",
+  "excerpt": "Sứ đồ Phao-lô làm chứng: “Thành Giê-ru-sa-lem ở trên cao là tự-do, và ấy là mẹ chúng ta.” Các thư tín sứ đồ mở…"
+ },
+ {
+  "month": 5,
+  "title": "Tháng 5: Các Tiên Tri Cựu Ước Trọng Tâm (Ê-sai, Đa-ni-ên, Sa-cha-ri)",
+  "verseRef": "Ê-sai 52:11",
+  "body": [
+   "Các tiên tri Ê-sai, Đa-ni-ên và Sa-cha-ri cùng hướng về thời đại cứu rỗi sau rốt, kêu gọi dân sự ra khỏi Ba-by-lôn thuộc linh và chớ cầm bằng dơ dáy. Lời tiên tri giúp chúng ta nhận biết thời đại và chuẩn bị cho sự trở lại của Đấng Christ."
+  ],
+  "question": "Tôi có đang sống thánh sạch, tách khỏi mọi điều dơ dáy của thế gian không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin giúp con hiểu lời tiên tri và sống thánh sạch để đón Đấng Christ trở lại. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/do-not-touch-unclean-things/",
+  "excerpt": "Các tiên tri Ê-sai, Đa-ni-ên và Sa-cha-ri cùng hướng về thời đại cứu rỗi sau rốt, kêu gọi dân sự ra khỏi Ba-by…"
+ },
+ {
+  "month": 6,
+  "title": "Tháng 6: Khải-huyền & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+  "verseRef": "Khải-huyền 22:17",
+  "body": [
+   "Sách Khải-huyền kết thúc bằng tiếng gọi của Thánh Linh và Vợ Mới: “Hãy đến!” Ai khát, khá đến nhận lấy nước sự sống cách nhưng không. Đây là phước lành cuối cùng và lớn nhất Đức Chúa Trời ban cho nhân loại."
+  ],
+  "question": "Tôi có đang đáp lại tiếng gọi “Hãy đến!” của Thánh Linh và Vợ Mới không?",
+  "prayer": "Kính lạy Thánh Linh và Vợ Mới, con xin đến nhận nước sự sống và rao truyền phước lành ấy cho mọi người. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/holy-spirit-and-bride/",
+  "excerpt": "Sách Khải-huyền kết thúc bằng tiếng gọi của Thánh Linh và Vợ Mới: “Hãy đến!” Ai khát, khá đến nhận lấy nước sự…"
+ }
+], "cap2": [
+ {
+  "month": 1,
+  "title": "Tháng 1: Những Thiếu Niên Anh Hùng Đức Tin & Lắng Nghe Tiếng Đức Chúa Trời",
+  "verseRef": "I Sa-mu-ên 3:10",
+  "body": [
+   "Thiếu niên Sa-mu-ên lắng nghe tiếng Đức Chúa Trời gọi trong đêm và thưa: “Xin hãy phán, kẻ tôi tớ Ngài đương nghe.” Tuổi trẻ là thời gian quý giá để học lắng nghe Lời Đức Chúa Trời và vâng theo."
+  ],
+  "question": "Tôi có đang lắng nghe tiếng Đức Chúa Trời qua Kinh Thánh mỗi ngày không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin mở tai con để nghe tiếng Ngài và ban cho con đức tin mạnh mẽ từ tuổi thiếu niên. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/sarah-tells/",
+  "excerpt": "Thiếu niên Sa-mu-ên lắng nghe tiếng Đức Chúa Trời gọi trong đêm và thưa: “Xin hãy phán, kẻ tôi tớ Ngài đương n…"
+ },
+ {
+  "month": 2,
+  "title": "Tháng 2: Tình Yêu Thương Của Đức Chúa Giê-xu & Lòng Khiêm Nhường",
+  "verseRef": "Phi-líp 2:5-8",
+  "body": [
+   "Đức Chúa Giê-xu yêu thương nhân loại đến nỗi hạ mình, vâng phục cho đến chết trên thập tự giá. Lòng khiêm nhường của Ngài là bài học lớn nhất cho tuổi trẻ: biết nghĩ đến người khác trước mình."
+  ],
+  "question": "Tôi có đang sống khiêm nhường và yêu thương bạn bè như Đức Chúa Giê-xu không?",
+  "prayer": "Kính lạy Đức Chúa Giê-xu, xin dạy con lòng khiêm nhường và tình yêu thương như Ngài đã làm gương. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/humility/",
+  "excerpt": "Đức Chúa Giê-xu yêu thương nhân loại đến nỗi hạ mình, vâng phục cho đến chết trên thập tự giá. Lòng khiêm nhườ…"
+ },
+ {
+  "month": 3,
+  "title": "Tháng 3: Lòng Hiếu Kính Cha Mẹ & Sự Khôn Ngoan Tuổi Trẻ",
+  "verseRef": "Xuất Ê-díp-tô Ký 20:12",
+  "body": [
+   "Điều răn thứ năm dạy: “Hãy hiếu kính cha mẹ ngươi, hầu cho ngươi được sống lâu trên đất.” Kinh Thánh là ngự lệnh của Đức Chúa Trời, ban sự khôn ngoan cho tuổi trẻ biết hiếu kính cha mẹ và sống đúng đắn."
+  ],
+  "question": "Tôi có đang hiếu kính cha mẹ bằng lời nói và việc làm mỗi ngày không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin giúp con hiếu kính cha mẹ và sống khôn ngoan theo Lời Ngài dạy. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/the-bible-is-gods-oracle/",
+  "excerpt": "Điều răn thứ năm dạy: “Hãy hiếu kính cha mẹ ngươi, hầu cho ngươi được sống lâu trên đất.” Kinh Thánh là ngự lệ…"
+ },
+ {
+  "month": 4,
+  "title": "Tháng 4: Lễ Vượt Qua Cây Sự Sống & Thói Quen Ngày Sa-bát Thánh",
+  "verseRef": "Sáng-thế Ký 3:22-24",
+  "body": [
+   "Cây sự sống trong vườn Ê-đen bị canh giữ sau khi loài người phạm tội, nhưng qua Lễ Vượt Qua giao ước mới, Đấng Christ mang trái sự sống trở lại cho nhân loại. Giữ ngày Sa-bát thánh cũng là thói quen tốt đẹp nuôi dưỡng đức tin tuổi trẻ."
+  ],
+  "question": "Tôi có đang trân quý Lễ Vượt Qua và giữ ngày Sa-bát thánh đều đặn không?",
+  "prayer": "Kính lạy Đức Chúa Trời, cảm tạ Ngài ban trái sự sống qua Lễ Vượt Qua; xin cho con giữ trọn ngày Sa-bát thánh. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/tree-of-life/",
+  "excerpt": "Cây sự sống trong vườn Ê-đen bị canh giữ sau khi loài người phạm tội, nhưng qua Lễ Vượt Qua giao ước mới, Đấng…"
+ },
+ {
+  "month": 5,
+  "title": "Tháng 5: Tình Bạn Thánh Sạch & Thái Độ Sống Vui Mừng",
+  "verseRef": "I Tê-sa-lô-ni-ca 5:16",
+  "body": [
+   "Kinh Thánh dạy: “Hãy vui mừng mãi mãi.” Người trẻ có Đức Chúa Trời ở cùng sẽ có niềm vui thật, và biết chọn bạn thánh sạch để cùng nhau lớn lên trong đức tin."
+  ],
+  "question": "Tình bạn của tôi có đang giúp tôi đến gần Đức Chúa Trời hơn không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin ban cho con niềm vui mãi mãi và những người bạn thánh sạch trong đức tin. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/be-joyful-always/",
+  "excerpt": "Kinh Thánh dạy: “Hãy vui mừng mãi mãi.” Người trẻ có Đức Chúa Trời ở cùng sẽ có niềm vui thật, và biết chọn bạ…"
+ },
+ {
+  "month": 6,
+  "title": "Tháng 6: Đức Chúa Trời Mẹ Giê-ru-sa-lem & Hy Vọng Nước Thiên Đàng",
+  "verseRef": "Ga-la-ti 4:26",
+  "body": [
+   "Kinh Thánh làm chứng về gia đình Nước Thiên Đàng và Đức Chúa Trời Mẹ trên trời, Đấng ban sự sống đời đời cho con cái. Hy vọng về Nước Thiên Đàng giúp tuổi trẻ sống có mục tiêu và không bị cuốn theo thế gian."
+  ],
+  "question": "Tôi có đang sống với hy vọng Nước Thiên Đàng và tình yêu của Đức Chúa Trời Mẹ không?",
+  "prayer": "Kính lạy Đức Chúa Trời Mẹ, xin dẫn dắt con vào gia đình Nước Thiên Đàng và giữ con trong tình yêu của Mẹ. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/heavenly-family-heavenly-mother/",
+  "excerpt": "Kinh Thánh làm chứng về gia đình Nước Thiên Đàng và Đức Chúa Trời Mẹ trên trời, Đấng ban sự sống đời đời cho c…"
+ }
+], "cap3": [
+ {
+  "month": 1,
+  "title": "Tháng 1: Bản Sắc Con Cái Đức Chúa Trời & Lẽ Thật Elohim",
+  "verseRef": "Sáng-thế Ký 1:26-27",
+  "body": [
+   "Đức Chúa Trời Elohim phán: “Chúng ta hãy làm nên loài người như hình ta.” Nhận biết Đức Chúa Trời Cha và Đức Chúa Trời Mẹ giúp người trẻ hiểu rõ bản sắc thật của mình: con cái của Đức Chúa Trời, được dựng nên theo hình ảnh Ngài."
+  ],
+  "question": "Tôi có đang sống xứng đáng với bản sắc con cái Đức Chúa Trời Elohim không?",
+  "prayer": "Kính lạy Đức Chúa Trời Elohim, xin giúp con nhận biết Cha Mẹ và sống xứng đáng là con cái Ngài. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/god-father-god-mother/",
+  "excerpt": "Đức Chúa Trời Elohim phán: “Chúng ta hãy làm nên loài người như hình ta.” Nhận biết Đức Chúa Trời Cha và Đức C…"
+ },
+ {
+  "month": 2,
+  "title": "Tháng 2: Giao Ước Mới & Thực Thể Tha Tội Lễ Vượt Qua",
+  "verseRef": "Ma-thi-ơ 26:28",
+  "body": [
+   "Đức Chúa Giê-xu phán về chén rượu nho Lễ Vượt Qua: “Nầy là huyết ta, huyết của sự giao-ước đã đổ ra cho nhiều người được tha tội.” Lễ Vượt Qua là lẽ thật làm cho sống, thực thể tha tội mà giao ước mới ban cho nhân loại."
+  ],
+  "question": "Tôi có đang trân quý huyết tha tội của Lễ Vượt Qua giao ước mới không?",
+  "prayer": "Kính lạy Đấng Christ, cảm tạ Ngài đã tha tội cho con qua huyết Lễ Vượt Qua; xin cho con giữ trọn giao ước mới. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/passover-truth-saves/",
+  "excerpt": "Đức Chúa Giê-xu phán về chén rượu nho Lễ Vượt Qua: “Nầy là huyết ta, huyết của sự giao-ước đã đổ ra cho nhiều …"
+ },
+ {
+  "month": 3,
+  "title": "Tháng 3: Thói Quen Sa-bát & Sự Khôn Ngoan Thi Cử",
+  "verseRef": "Xuất Ê-díp-tô Ký 20:8",
+  "body": [
+   "“Hãy nhớ ngày nghỉ đặng làm nên ngày thánh.” Ngày Sa-bát của giao ước mới là ngày Đức Chúa Trời ban phước và làm nên thánh. Người trẻ giữ Sa-bát đều đặn sẽ nhận sự khôn ngoan và bình an trong học tập, thi cử."
+  ],
+  "question": "Thói quen giữ ngày Sa-bát của tôi có đang giúp tôi học tập khôn ngoan hơn không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin ban phước ngày Sa-bát thánh cho con và sự khôn ngoan trong học tập, thi cử. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/the-new-covenant/",
+  "excerpt": "“Hãy nhớ ngày nghỉ đặng làm nên ngày thánh.” Ngày Sa-bát của giao ước mới là ngày Đức Chúa Trời ban phước và l…"
+ },
+ {
+  "month": 4,
+  "title": "Tháng 4: Sự Khôn Ngoan Đỉnh Cao & Định Hướng Tương Lai",
+  "verseRef": "Châm-ngôn 16:3",
+  "body": [
+   "“Hãy phó các việc mình cho Đức Giê-hô-va, thì những mưu ý mình sẽ được thành công.” Tuổi trẻ cần một cuộc sống có mục tiêu rõ ràng, đặt tương lai trong tay Đức Chúa Trời và bước đi theo sự khôn ngoan thiên thượng."
+  ],
+  "question": "Mục tiêu tương lai của tôi có đang đặt trong tay Đức Chúa Trời không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin dẫn dắt tương lai con theo ý muốn Ngài và ban cho con sự khôn ngoan đỉnh cao. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/a-life-with-goals/",
+  "excerpt": "“Hãy phó các việc mình cho Đức Giê-hô-va, thì những mưu ý mình sẽ được thành công.” Tuổi trẻ cần một cuộc sống…"
+ },
+ {
+  "month": 5,
+  "title": "Tháng 5: Lẽ Thật Đức Chúa Trời Mẹ & Luật Khăn Trùm Đầu",
+  "verseRef": "I Cô-rinh-tô 11:5",
+  "body": [
+   "Kinh Thánh dạy luật khăn trùm đầu khi phụ nữ cầu nguyện và thờ phượng, thể hiện trật tự và sự khiêm nhường trước mặt Đức Chúa Trời. Cùng với lẽ thật Đức Chúa Trời Mẹ, đây là điều răn giao ước mới cần được giữ theo đúng Lời phán."
+  ],
+  "question": "Tôi có đang vâng theo mọi điều răn của Đức Chúa Trời, kể cả những điều nhỏ nhất không?",
+  "prayer": "Kính lạy Đức Chúa Trời Mẹ, xin dạy con vâng phục trọn vẹn mọi Lời phán của Đức Chúa Trời. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/according-to-word/",
+  "excerpt": "Kinh Thánh dạy luật khăn trùm đầu khi phụ nữ cầu nguyện và thờ phượng, thể hiện trật tự và sự khiêm nhường trư…"
+ },
+ {
+  "month": 6,
+  "title": "Tháng 6: Ấn Bảo Vệ & Nước Sự Sống Thiên Đàng",
+  "verseRef": "Ê-xê-chi-ên 9:4-6",
+  "body": [
+   "Đức Chúa Trời phán sẽ ghi dấu trên trán những người thuộc về Ngài để bảo vệ họ trong ngày tai họa. Lễ Vượt Qua giao ước mới chính là dấu ấn cứu rỗi ấy, và Thánh Linh cùng Vợ Mới ban nước sự sống cho những người được đóng ấn."
+  ],
+  "question": "Tôi có đang giữ Lễ Vượt Qua để nhận dấu ấn bảo vệ của Đức Chúa Trời không?",
+  "prayer": "Kính lạy Đức Chúa Trời, xin đóng ấn bảo vệ trên con qua Lễ Vượt Qua và ban nước sự sống Thiên Đàng cho con. A-men.",
+  "sourceUrl": "https://watv.org/vi/bible_word/sign-of-promise/",
+  "excerpt": "Đức Chúa Trời phán sẽ ghi dấu trên trán những người thuộc về Ngài để bảo vệ họ trong ngày tai họa. Lễ Vượt Qua…"
+ }
+] };
   DATA.DEFAULT_PLAN = "doctrinal";
   DATA.progressPercent = function (completed, total) {
     if (!total) return 0;
@@ -5077,7 +7022,7 @@
     if (planCode === "chronological") return b.chronological[month] || b.watv[month] || null;
     if (planCode === "cap2") return b.cap2[month] || null;
     if (planCode === "cap3") return b.cap3[month] || null;
-    return b.watv[month] || null; // doctrinal + fast6 dùng ngân hàng WATV như bản gốc
+    return b.watv[month] || null;
   };
   global.BIBLE_DATA = DATA;
   if (typeof module !== "undefined" && module.exports) module.exports = DATA;

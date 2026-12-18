@@ -36,7 +36,7 @@
           <p id="verse-text">Đang tải câu gốc…</p>
           <cite id="verse-reference"></cite>
         </blockquote>
-        <p class="hero-lead">Năm lộ trình đọc Kinh Thánh cho mọi lứa tuổi, kèm bài kiểm tra từng tháng, suy ngẫm, video và trích dẫn câu gốc mỗi ngày.</p>
+        <p class="hero-lead">Năm lộ trình đọc Kinh Thánh cho mọi lứa tuổi, kèm bài kiểm tra từng tháng, 42 bài suy ngẫm theo từng lộ trình, video theo từng lộ trình và trích dẫn Phan Khôi 1925 theo chủ đề &amp; tình trạng.</p>
         <div class="hero-actions">
           <button type="button" class="btn btn-primary" id="continue-btn">Tiếp tục đọc</button>
           <button type="button" class="btn btn-ghost" id="today-btn">Bài đọc hôm nay</button>
@@ -106,21 +106,27 @@
 
   <section class="container section" id="suy-ngam" aria-labelledby="reflection-heading">
     <h2 class="section-title" id="reflection-heading">Bài suy ngẫm</h2>
-    <p class="section-lead">Những bài tĩnh nguyện ngắn giúp áp dụng lời Chúa vào đời sống.</p>
+    <p class="section-lead" id="reflection-lead">Bài suy ngẫm đổi theo lộ trình bạn đang chọn, theo từng tháng, kèm link đọc bài gốc trên WATV. Bài của tháng hiện tại được làm nổi bật.</p>
     <div class="reflection-grid" id="reflection-grid"></div>
   </section>
 
   <section class="section section-alt" id="video" aria-labelledby="video-heading">
     <div class="container">
       <h2 class="section-title" id="video-heading">Video học Kinh Thánh</h2>
-      <p class="section-lead">Nhấn nút phát để tải video (video chỉ tải khi bạn nhấn, giúp trang mở nhanh hơn).</p>
+      <p class="section-lead" id="video-lead">Video đổi theo lộ trình bạn đang chọn. Nhấn vào hình để phát (video chỉ tải khi bạn nhấn, giúp trang mở nhanh hơn).</p>
       <div class="video-grid" id="video-grid"></div>
     </div>
   </section>
 
   <section class="container section" id="trich-dan" aria-labelledby="quotes-heading">
     <h2 class="section-title" id="quotes-heading">Trích dẫn Kinh Thánh</h2>
-    <p class="section-lead">Bộ sưu tập câu gốc theo chủ đề. Bạn có thể thêm câu trích dẫn của riêng mình; chúng được lưu trên trình duyệt này và có thể xóa bất cứ lúc nào.</p>
+    <p class="section-lead">Câu Kinh Thánh theo <strong>bản dịch Phan Khôi 1925</strong>, lọc theo chủ đề hoặc theo tình trạng người cần giúp, có tìm kiếm, sao chép và chia sẻ. Bạn cũng có thể thêm trích dẫn của riêng mình.</p>
+    <div class="quote-tools">
+      <div class="field"><label for="quote-topic-filter">Lọc theo chủ đề</label><select id="quote-topic-filter"></select></div>
+      <div class="field"><label for="quote-situation-filter">Lọc theo tình trạng</label><select id="quote-situation-filter"></select></div>
+      <div class="field"><label for="quote-search">Tìm trích dẫn</label><input type="search" id="quote-search" placeholder="Ví dụ: bình an, Sa-bát, Thi-thiên…" autocomplete="off"></div>
+    </div>
+    <p class="result-count" id="quote-count" aria-live="polite"></p>
     <div class="quote-grid" id="quote-grid"></div>
     <form class="quote-form" id="quote-form">
       <h3>Thêm trích dẫn Kinh Thánh mới</h3>
