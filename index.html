@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Đọc Kinh Thánh Mỗi Ngày | Nền Tảng Học &amp; Suy Ngẫm Lời Chúa</title>
-<meta name="description" content="Lộ trình đọc trọn 66 sách Kinh Thánh trong 365 ngày, ôn tập kiến thức, bài suy ngẫm, video và trích dẫn câu gốc mỗi ngày.">
+<meta name="description" content="5 lộ trình đọc Kinh Thánh kèm bài kiểm tra từng tháng: Lịch Sử &amp; Tiên Tri, Chuyên Đề Giao Ước Mới, 6 Tháng Nhanh, Học Sinh Cấp 2 và Cấp 3.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231d6fb8'/%3E%3Cpath d='M50 28c-7-6-16-8-26-8v52c10 0 19 2 26 8 7-6 16-8 26-8V20c-10 0-19 2-26 8z' fill='%23fff'/%3E%3Cpath d='M50 28v52' stroke='%23c99a2c' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -18,8 +18,8 @@
       <span>Đọc Kinh Thánh Mỗi Ngày</span>
     </a>
     <nav class="site-nav" aria-label="Điều hướng chính">
-      <a href="#lo-trinh">Lộ trình 365 ngày</a>
-      <a href="#on-tap">Ôn tập</a>
+      <a href="#lo-trinh">5 lộ trình</a>
+      <a href="#on-tap">Bài kiểm tra</a>
       <a href="#suy-ngam">Suy ngẫm</a>
       <a href="#video">Video</a>
       <a href="#trich-dan">Trích dẫn</a>
@@ -28,7 +28,6 @@
 </header>
 
 <main id="dau-trang">
-  <!-- Câu gốc trong ngày + tiến độ -->
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-text">
@@ -37,60 +36,42 @@
           <p id="verse-text">Đang tải câu gốc…</p>
           <cite id="verse-reference"></cite>
         </blockquote>
-        <p class="hero-lead">Đọc trọn vẹn 66 sách Kinh Thánh (Cựu Ước &amp; Tân Ước) trong 365 ngày, mỗi ngày một phân đoạn nhỏ, kèm ôn tập và suy ngẫm.</p>
+        <p class="hero-lead">Năm lộ trình đọc Kinh Thánh cho mọi lứa tuổi, kèm bài kiểm tra từng tháng, suy ngẫm, video và trích dẫn câu gốc mỗi ngày.</p>
         <div class="hero-actions">
           <button type="button" class="btn btn-primary" id="continue-btn">Tiếp tục đọc</button>
           <button type="button" class="btn btn-ghost" id="today-btn">Bài đọc hôm nay</button>
         </div>
       </div>
       <div class="progress-card" aria-labelledby="progress-heading">
-        <h2 id="progress-heading">Tiến độ 365 ngày</h2>
+        <h2 id="progress-heading">Tiến độ lộ trình đang chọn</h2>
+        <p class="progress-plan" id="progress-plan"></p>
         <p class="progress-numbers">
-          <strong id="progress-count">0 / 365</strong> ngày đã hoàn thành
+          <strong id="progress-count">0 / 0</strong> ngày đã hoàn thành
           <span class="progress-percent" id="progress-percent">0%</span>
         </p>
-        <div class="progress-bar" role="progressbar" id="progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Phần trăm hoàn thành lộ trình">
+        <div class="progress-bar" role="progressbar" id="progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Phần trăm hoàn thành lộ trình đang chọn">
           <div class="progress-fill" id="progress-fill"></div>
         </div>
-        <p class="progress-note" id="progress-note">Tiến độ được lưu tự động trên trình duyệt này.</p>
-        <button type="button" class="btn btn-small btn-danger-ghost" id="reset-btn">Đặt lại tiến độ</button>
+        <p class="progress-note" id="progress-note">Tiến độ từng lộ trình được lưu tự động trên trình duyệt này.</p>
+        <button type="button" class="btn btn-small btn-danger-ghost" id="reset-btn">Đặt lại tiến độ lộ trình này</button>
       </div>
     </div>
   </section>
 
-  <!-- Ba mục chính -->
-  <section class="container section" aria-label="Các mục chính">
-    <div class="feature-grid">
-      <article class="feature-card">
-        <h2>Lộ Trình Đọc Kinh Thánh Trong 1 Năm</h2>
-        <p>Đọc trọn vẹn 66 sách Kinh Thánh (Cựu Ước &amp; Tân Ước) trong 365 ngày với phân đoạn nhỏ mỗi ngày.</p>
-        <a class="btn btn-outline" href="#lo-trinh">Xem lộ trình</a>
-      </article>
-      <article class="feature-card">
-        <h2>Ôn Tập Kiến Thức</h2>
-        <p>Củng cố bài học qua các câu hỏi trắc nghiệm theo từng tháng, có đáp án và giải thích ngay.</p>
-        <a class="btn btn-outline" href="#on-tap">Làm bài kiểm tra</a>
-      </article>
-      <article class="feature-card">
-        <h2>Bài Suy Ngẫm</h2>
-        <p>Đọc các bài tĩnh nguyện ngắn giúp áp dụng lời Chúa vào đời sống hằng ngày.</p>
-        <a class="btn btn-outline" href="#suy-ngam">Đọc bài suy ngẫm</a>
-      </article>
-    </div>
-  </section>
-
-  <!-- Lộ trình -->
   <section class="container section" id="lo-trinh" aria-labelledby="plan-heading">
-    <h2 class="section-title" id="plan-heading">Lộ trình đọc 365 ngày</h2>
-    <p class="section-lead">Chọn tháng, tìm theo tên sách hoặc số ngày, đánh dấu những ngày đã đọc xong. Nhấn vào một ngày để xem chi tiết và ghi chú cá nhân.</p>
+    <h2 class="section-title" id="plan-heading">Chọn lộ trình đọc</h2>
+    <p class="section-lead">Năm lộ trình gốc được giữ nguyên nội dung. Chọn lộ trình phù hợp với bạn; tiến độ của mỗi lộ trình được lưu riêng.</p>
+    <div class="plan-grid" id="plan-grid" role="radiogroup" aria-label="Chọn một trong năm lộ trình đọc"></div>
+
+    <h3 class="plan-current-title" id="plan-current-title"></h3>
+    <p class="section-lead" id="plan-current-subtitle"></p>
 
     <div class="month-tabs" id="month-tabs" role="tablist" aria-label="Chọn tháng đọc"></div>
-
     <div class="month-info" id="month-info" aria-live="polite"></div>
 
     <div class="plan-tools">
       <div class="field">
-        <label for="search-input">Tìm theo tên sách hoặc số ngày</label>
+        <label for="search-input">Tìm trong lộ trình (tên sách, số ngày, chủ đề)</label>
         <input type="search" id="search-input" placeholder="Ví dụ: Ma-thi-ơ, Thi-thiên, 25…" autocomplete="off">
       </div>
       <div class="field">
@@ -107,31 +88,28 @@
     <p class="empty-state" id="day-empty" hidden>Không tìm thấy ngày đọc nào phù hợp. Hãy thử từ khóa khác hoặc đổi bộ lọc.</p>
   </section>
 
-  <!-- Ôn tập -->
   <section class="section section-alt" id="on-tap" aria-labelledby="quiz-heading">
     <div class="container">
-      <h2 class="section-title" id="quiz-heading">Ôn tập kiến thức</h2>
-      <p class="section-lead">Mỗi tháng có 2 câu hỏi trắc nghiệm. Chọn đáp án để xem ngay đúng/sai kèm giải thích và câu Kinh Thánh tham chiếu.</p>
+      <h2 class="section-title" id="quiz-heading">Bài kiểm tra theo lộ trình</h2>
+      <p class="section-lead">Ôn tập và củng cố các Lẽ Thật Giao Ước Mới &amp; phân đoạn Kinh Thánh đã đọc theo từng tháng. Mỗi bài gồm 3 câu: trắc nghiệm, Đúng/Sai và tự luận ngắn. Bài kiểm tra đổi theo lộ trình bạn đang chọn.</p>
       <div class="quiz-tools">
         <div class="field">
-          <label for="quiz-month-select">Chọn tháng ôn tập</label>
+          <label for="quiz-month-select">Chọn tháng kiểm tra</label>
           <select id="quiz-month-select"></select>
         </div>
-        <button type="button" class="btn btn-outline" id="quiz-restart">Làm lại từ đầu</button>
-        <p class="quiz-score" id="quiz-score" aria-live="polite"></p>
+        <button type="button" class="btn btn-outline" id="quiz-restart">Làm lại bài này</button>
+        <p class="quiz-score" id="quiz-status" aria-live="polite"></p>
       </div>
       <div id="quiz-list"></div>
     </div>
   </section>
 
-  <!-- Suy ngẫm -->
   <section class="container section" id="suy-ngam" aria-labelledby="reflection-heading">
     <h2 class="section-title" id="reflection-heading">Bài suy ngẫm</h2>
     <p class="section-lead">Những bài tĩnh nguyện ngắn giúp áp dụng lời Chúa vào đời sống.</p>
     <div class="reflection-grid" id="reflection-grid"></div>
   </section>
 
-  <!-- Video -->
   <section class="section section-alt" id="video" aria-labelledby="video-heading">
     <div class="container">
       <h2 class="section-title" id="video-heading">Video học Kinh Thánh</h2>
@@ -140,12 +118,10 @@
     </div>
   </section>
 
-  <!-- Trích dẫn -->
   <section class="container section" id="trich-dan" aria-labelledby="quotes-heading">
     <h2 class="section-title" id="quotes-heading">Trích dẫn Kinh Thánh</h2>
     <p class="section-lead">Bộ sưu tập câu gốc theo chủ đề. Bạn có thể thêm câu trích dẫn của riêng mình; chúng được lưu trên trình duyệt này và có thể xóa bất cứ lúc nào.</p>
     <div class="quote-grid" id="quote-grid"></div>
-
     <form class="quote-form" id="quote-form">
       <h3>Thêm trích dẫn Kinh Thánh mới</h3>
       <div class="field">
@@ -170,12 +146,11 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p><strong>Đọc Kinh Thánh Mỗi Ngày</strong> — lộ trình 365 ngày đọc trọn 66 sách Kinh Thánh.</p>
-    <p class="footer-note">Câu Kinh Thánh trích theo bản Phan Khôi 1925. Tiến độ, ghi chú và trích dẫn cá nhân được lưu trên trình duyệt của bạn (localStorage), chưa đồng bộ giữa các thiết bị.</p>
+    <p><strong>Đọc Kinh Thánh Mỗi Ngày</strong> — 5 lộ trình đọc Kinh Thánh kèm bài kiểm tra từng tháng.</p>
+    <p class="footer-note">Câu Kinh Thánh trích theo bản Phan Khôi 1925. Tiến độ, ghi chú, kết quả kiểm tra và trích dẫn cá nhân được lưu trên trình duyệt của bạn (localStorage), chưa đồng bộ giữa các thiết bị.</p>
   </div>
 </footer>
 
-<!-- Hộp thoại chi tiết ngày / bài suy ngẫm -->
 <div class="modal-overlay" id="modal-overlay" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal">
     <button type="button" class="modal-close" id="modal-close" aria-label="Đóng hộp thoại">×</button>

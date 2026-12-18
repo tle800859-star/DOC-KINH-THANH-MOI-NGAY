@@ -291,3 +291,35 @@ body {
   html { scroll-behavior: auto; }
   .progress-fill { transition: none; }
 }
+
+/* --- v3: 5 lộ trình + bài kiểm tra gốc --- */
+.plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.plan-card { text-align: left; background: #fff; border: 2px solid var(--border); border-radius: var(--radius); padding: 1rem; cursor: pointer; display: flex; flex-direction: column; gap: .4rem; font: inherit; color: var(--ink); }
+.plan-card:hover { border-color: var(--sky-600); }
+.plan-card.active { border-color: var(--sky-600); background: var(--sky-50); box-shadow: var(--shadow); }
+.plan-card-title { font-weight: 700; color: var(--sky-900); }
+.plan-card-sub { color: var(--muted); font-size: .92rem; }
+.plan-card-meta { font-size: .88rem; color: var(--gold-600); font-weight: 600; }
+.plan-current-title { color: var(--sky-900); margin-bottom: .25rem; }
+.progress-plan { font-weight: 600; color: var(--sky-700); margin: .25rem 0; }
+.day-check { display: flex; align-items: center; gap: .45rem; font-size: .9rem; color: var(--muted); cursor: pointer; }
+.day-check input { width: 1.1rem; height: 1.1rem; accent-color: var(--sky-600); }
+.day-main { background: none; border: 0; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; display: flex; flex-direction: column; gap: .2rem; }
+.day-passage { font-weight: 600; }
+.day-card.done { background: var(--success-bg); }
+.day-card.highlight { outline: 3px solid var(--gold-500); }
+.day-passage-big { font-size: 1.2rem; font-weight: 700; color: var(--sky-900); }
+.quiz-q { border: 1px solid var(--border); border-radius: var(--radius); background: #fff; padding: 1rem; margin: 0 0 1rem; }
+.quiz-q legend { font-weight: 600; padding: 0 .4rem; }
+.quiz-option { display: block; padding: .45rem .6rem; border-radius: 8px; cursor: pointer; }
+.quiz-option:hover { background: var(--sky-50); }
+.quiz-q textarea { width: 100%; font: inherit; padding: .6rem; border: 1px solid var(--border); border-radius: 8px; margin-top: .5rem; }
+.quiz-guide { color: var(--muted); }
+.quiz-note { color: var(--gold-600); font-size: .92rem; }
+.quiz-result .ok { color: var(--success); font-weight: 600; }
+.quiz-result .wrong { color: var(--danger); font-weight: 600; }
+.reflection-grid, .video-grid, .quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.reflection-card, .video-card, .quote-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; }
+.quote-ref { color: var(--muted); font-weight: 600; }
+.video-frame iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 10px; margin-top: .6rem; }
+@media (max-width: 640px) { .plan-grid { grid-template-columns: 1fr; } }

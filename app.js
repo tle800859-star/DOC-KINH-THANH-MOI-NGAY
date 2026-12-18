@@ -1,507 +1,389 @@
-/* Đọc Kinh Thánh Mỗi Ngày v2 — logic giao diện.
-   Tiến độ / ghi chú / trích dẫn cá nhân lưu trong localStorage của trình duyệt. */
+/* Đọc Kinh Thánh Mỗi Ngày v3 — 5 lộ trình gốc + bài kiểm tra từng tháng. */
 (function () {
   "use strict";
-
   var DATA = window.BIBLE_DATA;
-  var PLAN = DATA.buildReadingPlan();
-  var TOTAL_DAYS = PLAN.length; // 365
-
-  var KEYS = {
-    progress: "docKinhThanh.v2.progress",
-    notes: "docKinhThanh.v2.notes",
-    quotes: "docKinhThanh.v2.quotes"
-  };
-
-  function loadJSON(key, fallback) {
-    try {
-      var raw = window.localStorage.getItem(key);
-      return raw ? JSON.parse(raw) : fallback;
-    } catch (e) { return fallback; }
-  }
-  function saveJSON(key, value) {
-    try { window.localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* bỏ qua nếu trình duyệt chặn */ }
-  }
-
-  // Trạng thái: không ngày nào được đánh dấu sẵn.
-  var doneDays = loadJSON(KEYS.progress, []);          // mảng số ngày đã đọc
-  var notes = loadJSON(KEYS.notes, {});                // { "12": "ghi chú..." }
-  var userQuotes = loadJSON(KEYS.quotes, []);          // [{text, reference, topic}]
-  var currentMonth = 1;
-  var quizAnswered = {};                               // { chỉ số câu hỏi: true/false }
-
-  function isDone(day) { return doneDays.indexOf(day) !== -1; }
+  if (!DATA) return;
 
   function $(id) { return document.getElementById(id); }
-  function el(tag, className, text) {
-    var node = document.createElement(tag);
-    if (className) node.className = className;
-    if (text != null) node.textContent = text;
-    return node;
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
   }
-  function normalize(text) {
-    return String(text || "").toLowerCase()
-      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/đ/g, "d").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+  function norm(s) {
+    return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+  }
+  function storeGet(key, fallback) {
+    try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+    catch (e) { return fallback; }
+  }
+  function storeSet(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* bỏ qua */ }
   }
 
-  /* ---------- Câu gốc trong ngày (xoay vòng theo ngày) ---------- */
-  function renderVerseOfDay() {
+  var planByCode = {};
+  DATA.PLANS.forEach(function (p) { planByCode[p.code] = p; });
+  var savedPlan = null;
+  try { savedPlan = localStorage.getItem("saved_reading_plan_mode"); } catch (e) {}
+  var state = {
+    planCode: planByCode[savedPlan] ? savedPlan : DATA.DEFAULT_PLAN,
+    month: 1,
+    search: "",
+    filter: "all",
+    quizMonth: 1,
+    highlightId: null
+  };
+  function plan() { return planByCode[state.planCode]; }
+  function dayId(month, day) { return "m" + month + "d" + day; }
+  function completedSet() {
+    return new Set(storeGet("completed_days_" + state.planCode, []));
+  }
+  function saveCompleted(set) {
+    storeSet("completed_days_" + state.planCode, Array.from(set));
+  }
+  function notesMap() { return storeGet("notes_" + state.planCode, {}); }
+
+  /* ---------- Câu gốc trong ngày ---------- */
+  function renderVerse() {
     var now = new Date();
     var start = new Date(now.getFullYear(), 0, 0);
-    var dayOfYear = Math.floor((now - start) / 86400000);
-    var verse = DATA.VERSES[dayOfYear % DATA.VERSES.length];
-    $("verse-text").textContent = "“" + verse.text + "”";
-    $("verse-reference").textContent = "— " + verse.reference;
+    var doy = Math.floor((now - start) / 86400000);
+    var v = DATA.VERSES[doy % DATA.VERSES.length];
+    $("verse-text").textContent = "“" + v.text + "”";
+    $("verse-reference").textContent = v.reference;
+  }
+
+  /* ---------- Bộ chọn 5 lộ trình ---------- */
+  function renderPlanCards() {
+    $("plan-grid").innerHTML = DATA.PLANS.map(function (p) {
+      var total = DATA.planTotalDays(p);
+      var done = storeGet("completed_days_" + p.code, []).length;
+      var active = p.code === state.planCode;
+      return '<button type="button" class="plan-card' + (active ? " active" : "") + '" role="radio" aria-checked="' + active + '" data-plan="' + p.code + '">' +
+        '<span class="plan-card-title">' + esc(p.title) + "</span>" +
+        '<span class="plan-card-sub">' + esc(p.subtitle) + "</span>" +
+        '<span class="plan-card-meta">' + p.months.length + " tháng · " + total + " ngày đọc · đã đọc " + done + "/" + total + "</span>" +
+        "</button>";
+    }).join("");
+    Array.prototype.forEach.call($("plan-grid").querySelectorAll("[data-plan]"), function (btn) {
+      btn.addEventListener("click", function () { switchPlan(btn.getAttribute("data-plan")); });
+    });
+  }
+
+  function switchPlan(code) {
+    if (!planByCode[code]) return;
+    state.planCode = code;
+    state.month = 1;
+    state.quizMonth = 1;
+    state.search = "";
+    $("search-input").value = "";
+    try { localStorage.setItem("saved_reading_plan_mode", code); } catch (e) {}
+    renderAll();
   }
 
   /* ---------- Tiến độ ---------- */
   function renderProgress() {
-    var completed = doneDays.length;
-    var percent = DATA.progressPercent(completed, TOTAL_DAYS);
-    $("progress-count").textContent = completed + " / " + TOTAL_DAYS;
-    $("progress-percent").textContent = percent.toLocaleString("vi-VN") + "%";
-    $("progress-fill").style.width = percent + "%";
-    $("progress-bar").setAttribute("aria-valuenow", String(percent));
-    var note = $("progress-note");
-    if (completed === 0) note.textContent = "Chưa có ngày nào được đánh dấu. Hãy bắt đầu với Ngày 1!";
-    else if (completed >= TOTAL_DAYS) note.textContent = "Chúc mừng! Bạn đã đọc trọn 66 sách Kinh Thánh trong 365 ngày.";
-    else note.textContent = "Còn " + (TOTAL_DAYS - completed) + " ngày nữa. Tiến độ được lưu tự động trên trình duyệt này.";
+    var p = plan();
+    var total = DATA.planTotalDays(p);
+    var done = completedSet().size;
+    var pct = DATA.progressPercent(done, total);
+    $("progress-plan").textContent = p.title;
+    $("progress-count").textContent = done + " / " + total;
+    $("progress-percent").textContent = String(pct).replace(".", ",") + "%";
+    $("progress-fill").style.width = pct + "%";
+    $("progress-bar").setAttribute("aria-valuenow", pct);
+    $("progress-note").textContent = done === 0
+      ? "Chưa có ngày nào được đánh dấu. Hãy bắt đầu với Tháng 1, Ngày 1!"
+      : "Tiến độ của lộ trình này được lưu tự động trên trình duyệt này.";
   }
 
-  function setDone(day, done) {
-    if (done && !isDone(day)) doneDays.push(day);
-    if (!done) doneDays = doneDays.filter(function (d) { return d !== day; });
-    doneDays.sort(function (a, b) { return a - b; });
-    saveJSON(KEYS.progress, doneDays);
-    renderProgress();
-    renderDays();
-  }
-
-  /* ---------- Lộ trình: tab tháng, thông tin tháng, thẻ ngày ---------- */
+  /* ---------- Tháng + lịch đọc ---------- */
   function renderMonthTabs() {
-    var wrap = $("month-tabs");
-    wrap.innerHTML = "";
-    DATA.MONTHS.forEach(function (month, i) {
-      var btn = el("button", "month-tab", "Tháng " + (i + 1));
-      btn.type = "button";
-      btn.setAttribute("role", "tab");
-      btn.setAttribute("aria-selected", String(currentMonth === i + 1));
+    $("month-tabs").innerHTML = plan().months.map(function (m) {
+      var active = m.month === state.month && !state.search;
+      return '<button type="button" role="tab" aria-selected="' + active + '" class="month-tab' + (active ? " active" : "") + '" data-month="' + m.month + '">Tháng ' + m.month + "</button>";
+    }).join("");
+    Array.prototype.forEach.call($("month-tabs").querySelectorAll("[data-month]"), function (btn) {
       btn.addEventListener("click", function () {
-        currentMonth = i + 1;
-        $("search-input").value = "";
-        renderMonthTabs();
-        renderMonthInfo();
-        renderDays();
+        state.month = Number(btn.getAttribute("data-month"));
+        state.search = ""; $("search-input").value = "";
+        renderSchedule();
       });
-      wrap.appendChild(btn);
     });
   }
 
   function renderMonthInfo() {
-    var month = DATA.MONTHS[currentMonth - 1];
-    var daysInMonth = PLAN.filter(function (d) { return d.month === currentMonth; });
-    var doneInMonth = daysInMonth.filter(function (d) { return isDone(d.day); }).length;
-    var box = $("month-info");
-    box.innerHTML = "";
-    box.appendChild(el("h3", null, "Tháng " + currentMonth + ": " + month.title));
-    box.appendChild(el("p", null, month.summary));
-    var core = el("p", "core-verse", "“" + month.coreVerse.text + "” — " + month.coreVerse.reference);
-    box.appendChild(core);
-    box.appendChild(el("p", null,
-      "Phạm vi đọc: Ngày " + daysInMonth[0].day + "–" + daysInMonth[daysInMonth.length - 1].day +
-      " (" + daysInMonth[0].label.split(",")[0] + " → " +
-      daysInMonth[daysInMonth.length - 1].label.split(",").pop().trim() + "). " +
-      "Đã đọc " + doneInMonth + "/" + daysInMonth.length + " ngày của tháng này."));
-    if (month.corePoints) {
-      var details = el("details");
-      details.appendChild(el("summary", null, "Bản chất cốt lõi & câu gốc nền tảng (Phan Khôi 1925)"));
-      var ul = el("ul");
-      month.corePoints.forEach(function (point) { ul.appendChild(el("li", null, point)); });
-      details.appendChild(ul);
-      (month.foundationVerses || []).forEach(function (v) {
-        var p = el("p");
-        var strong = el("strong", null, v.reference + ": ");
-        p.appendChild(strong);
-        p.appendChild(document.createTextNode("“" + v.text + "”"));
-        details.appendChild(p);
+    var m = plan().months.filter(function (x) { return x.month === state.month; })[0];
+    if (!m || state.search) { $("month-info").innerHTML = state.search ? "<p>Đang tìm trong toàn bộ lộ trình.</p>" : ""; return; }
+    var core = (m.coreDoc || []).map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("");
+    var verses = (m.foundationVerses || []).map(function (v) {
+      return "<li><strong>" + esc(v.ref) + ":</strong> “" + esc(v.text) + "”</li>";
+    }).join("");
+    $("month-info").innerHTML =
+      "<h3>" + esc(m.title) + "</h3>" +
+      "<p><strong>Sách bao phủ:</strong> " + esc(m.books) + " · <strong>" + m.schedule.length + " ngày đọc</strong> · " + m.totalChapters + " chương</p>" +
+      (m.overview ? "<p>" + esc(m.overview) + "</p>" : "") +
+      (core ? "<h4>Bản chất cốt lõi</h4><ul>" + core + "</ul>" : "") +
+      (verses ? "<h4>Câu gốc nền tảng</h4><ul>" + verses + "</ul>" : "");
+  }
+
+  function collectDays() {
+    var q = norm(state.search.trim());
+    var done = completedSet();
+    var out = [];
+    plan().months.forEach(function (m) {
+      if (!q && m.month !== state.month) return;
+      m.schedule.forEach(function (s) {
+        var id = dayId(m.month, s.day);
+        var isDone = done.has(id);
+        if (state.filter === "done" && !isDone) return;
+        if (state.filter === "todo" && isDone) return;
+        if (q) {
+          var hay = norm(s.passage + " " + m.title + " " + m.books + " ngay " + s.day + " thang " + m.month);
+          if (hay.indexOf(q) === -1 && String(s.day) !== state.search.trim()) return;
+        }
+        out.push({ month: m.month, monthTitle: m.title, day: s.day, passage: s.passage, id: id, done: isDone });
       });
-      box.appendChild(details);
-    }
-  }
-
-  function visibleDays() {
-    var query = normalize($("search-input").value);
-    var filter = $("filter-select").value;
-    return PLAN.filter(function (d) {
-      if (query) {
-        var haystack = normalize("ngay " + d.day + " " + d.label + " " + d.books.join(" "));
-        var isNumber = /^\d+$/.test(query);
-        if (isNumber ? d.day !== Number(query) : haystack.indexOf(query) === -1) return false;
-      } else if (d.month !== currentMonth) {
-        return false;
-      }
-      if (filter === "done" && !isDone(d.day)) return false;
-      if (filter === "todo" && isDone(d.day)) return false;
-      return true;
     });
+    return out;
   }
 
-  function renderDays() {
-    var days = visibleDays();
-    var grid = $("day-grid");
-    grid.innerHTML = "";
-    $("day-empty").hidden = days.length > 0;
-    var query = $("search-input").value.trim();
-    $("result-count").textContent = query
-      ? "Tìm thấy " + days.length + " ngày đọc phù hợp với “" + query + "” (trên toàn bộ 365 ngày)."
-      : "Hiển thị " + days.length + " ngày của Tháng " + currentMonth + ".";
-
-    days.forEach(function (d) {
-      var done = isDone(d.day);
-      var card = el("article", "day-card" + (done ? " is-done" : ""));
-      card.id = "day-card-" + d.day;
-
-      var top = el("div", "day-card-top");
-      top.appendChild(el("span", "day-badge", "Ngày " + d.day));
-      top.appendChild(el("span", "day-status", done ? "✓ Đã đọc xong" : "Chưa đọc"));
-      card.appendChild(top);
-
-      card.appendChild(el("p", "day-label", d.label));
-      card.appendChild(el("p", "day-meta",
-        "Tháng " + d.month + " · " + d.chapters.length + " chương" +
-        (notes[d.day] ? " · Có ghi chú" : "")));
-
-      var actions = el("div", "day-actions");
-      var toggle = el("button", "btn btn-small " + (done ? "btn-outline" : "btn-primary"),
-        done ? "Bỏ đánh dấu" : "Đánh dấu đã đọc");
-      toggle.type = "button";
-      toggle.setAttribute("aria-pressed", String(done));
-      toggle.setAttribute("aria-label", (done ? "Bỏ đánh dấu đã đọc" : "Đánh dấu đã đọc") + " Ngày " + d.day + ": " + d.label);
-      toggle.addEventListener("click", function () { setDone(d.day, !done); renderMonthInfo(); });
-      actions.appendChild(toggle);
-
-      var detail = el("button", "btn btn-small btn-outline", "Chi tiết & ghi chú");
-      detail.type = "button";
-      detail.addEventListener("click", function () { openDayModal(d); });
-      actions.appendChild(detail);
-
-      card.appendChild(actions);
-      grid.appendChild(card);
-    });
-  }
-
-  function goToDay(dayNumber, openDetail) {
-    var entry = PLAN[dayNumber - 1];
-    if (!entry) return;
-    currentMonth = entry.month;
-    $("search-input").value = "";
-    $("filter-select").value = "all";
+  function renderSchedule() {
+    $("plan-current-title").textContent = plan().title;
+    $("plan-current-subtitle").textContent = plan().subtitle;
     renderMonthTabs();
     renderMonthInfo();
-    renderDays();
-    var card = $("day-card-" + dayNumber);
-    if (card) {
-      card.classList.add("is-highlight");
-      card.scrollIntoView({ behavior: "smooth", block: "center" });
-      var btn = card.querySelector("button");
-      if (btn) btn.focus({ preventScroll: true });
-      window.setTimeout(function () { card.classList.remove("is-highlight"); }, 3000);
-    }
-    if (openDetail) openDayModal(entry);
+    var days = collectDays();
+    $("result-count").textContent = days.length + " ngày đọc" + (state.search ? " khớp tìm kiếm trong lộ trình này" : " trong Tháng " + state.month) + ".";
+    $("day-empty").hidden = days.length > 0;
+    $("day-grid").innerHTML = days.map(function (d) {
+      return '<article class="day-card' + (d.done ? " done" : "") + (state.highlightId === d.id ? " highlight" : "") + '" id="card-' + d.id + '">' +
+        '<label class="day-check"><input type="checkbox" data-day="' + d.id + '"' + (d.done ? " checked" : "") +
+        ' aria-label="Đánh dấu đã đọc Tháng ' + d.month + " Ngày " + d.day + ": " + esc(d.passage) + '"> Đã đọc xong</label>' +
+        '<button type="button" class="day-main" data-detail="' + d.id + '" data-month="' + d.month + '" data-daynum="' + d.day + '">' +
+        '<span class="day-label">Tháng ' + d.month + " · Ngày " + d.day + "</span>" +
+        '<span class="day-passage">' + esc(d.passage) + "</span></button></article>";
+    }).join("");
+    Array.prototype.forEach.call($("day-grid").querySelectorAll("[data-day]"), function (cb) {
+      cb.addEventListener("change", function () {
+        var set = completedSet();
+        if (cb.checked) set.add(cb.getAttribute("data-day")); else set.delete(cb.getAttribute("data-day"));
+        saveCompleted(set);
+        renderProgress(); renderPlanCards(); renderSchedule();
+      });
+    });
+    Array.prototype.forEach.call($("day-grid").querySelectorAll("[data-detail]"), function (btn) {
+      btn.addEventListener("click", function () {
+        openDayDetail(Number(btn.getAttribute("data-month")), Number(btn.getAttribute("data-daynum")));
+      });
+    });
   }
 
-  /* ---------- Hộp thoại (modal) dùng chung ---------- */
-  var lastFocused = null;
-  function openModal(title, buildBody) {
-    lastFocused = document.activeElement;
+  function gotoDay(month, day) {
+    state.month = month; state.search = ""; $("search-input").value = "";
+    state.filter = "all"; $("filter-select").value = "all";
+    state.highlightId = dayId(month, day);
+    renderSchedule();
+    var el = $("card-" + state.highlightId);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  /* ---------- Hộp thoại ---------- */
+  function openModal(title, bodyHtml) {
     $("modal-title").textContent = title;
-    var body = $("modal-body");
-    body.innerHTML = "";
-    buildBody(body);
+    $("modal-body").innerHTML = bodyHtml;
     $("modal-overlay").hidden = false;
     $("modal-close").focus();
   }
-  function closeModal() {
-    $("modal-overlay").hidden = true;
-    if (lastFocused && lastFocused.focus) lastFocused.focus();
-  }
+  function closeModal() { $("modal-overlay").hidden = true; }
   $("modal-close").addEventListener("click", closeModal);
-  $("modal-overlay").addEventListener("click", function (e) {
-    if (e.target === e.currentTarget) closeModal();
-  });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !$("modal-overlay").hidden) closeModal();
-    if (e.key === "Tab" && !$("modal-overlay").hidden) {
-      // Giữ tiêu điểm (focus) bên trong hộp thoại.
-      var focusables = $("modal").querySelectorAll("button, textarea, input, select, a[href], [tabindex]");
-      var list = Array.prototype.filter.call(focusables, function (n) { return !n.disabled; });
-      if (!list.length) return;
-      var first = list[0], last = list[list.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
-  });
+  $("modal-overlay").addEventListener("click", function (e) { if (e.target === this) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
 
-  function openDayModal(entry) {
-    var month = DATA.MONTHS[entry.month - 1];
-    openModal("Ngày " + entry.day + " — " + entry.label, function (body) {
-      body.appendChild(el("p", "day-chapters", "Phần đọc hôm nay: " + entry.label +
-        " (" + entry.chapters.length + " chương)"));
-      body.appendChild(el("p", null, "Chủ đề Tháng " + entry.month + ": " + month.title));
-      var core = el("p", null, "Câu gốc của tháng: “" + month.coreVerse.text + "” — " + month.coreVerse.reference);
-      core.style.fontStyle = "italic";
-      body.appendChild(core);
-
-      var field = el("div", "field note-field");
-      var label = el("label", null, "Ghi chú cá nhân cho Ngày " + entry.day);
-      label.setAttribute("for", "day-note");
-      var textarea = el("textarea");
-      textarea.id = "day-note";
-      textarea.rows = 4;
-      textarea.maxLength = 2000;
-      textarea.placeholder = "Điều Chúa nhắc bạn qua phần đọc hôm nay…";
-      textarea.value = notes[entry.day] || "";
-      field.appendChild(label);
-      field.appendChild(textarea);
-      body.appendChild(field);
-
-      var actions = el("div", "modal-actions");
-      var done = isDone(entry.day);
-      var toggle = el("button", "btn " + (done ? "btn-outline" : "btn-primary"),
-        done ? "Bỏ đánh dấu đã đọc" : "Đánh dấu đã đọc xong");
-      toggle.type = "button";
-      toggle.addEventListener("click", function () {
-        setDone(entry.day, !isDone(entry.day));
-        renderMonthInfo();
-        closeModal();
-      });
-      actions.appendChild(toggle);
-
-      var save = el("button", "btn btn-outline", "Lưu ghi chú");
-      save.type = "button";
-      save.addEventListener("click", function () {
-        var value = textarea.value.trim();
-        if (value) notes[entry.day] = value; else delete notes[entry.day];
-        saveJSON(KEYS.notes, notes);
-        renderDays();
-        save.textContent = "Đã lưu ✓";
-        window.setTimeout(closeModal, 500);
-      });
-      actions.appendChild(save);
-      body.appendChild(actions);
+  function openDayDetail(month, day) {
+    var m = plan().months.filter(function (x) { return x.month === month; })[0];
+    var s = m.schedule.filter(function (x) { return x.day === day; })[0];
+    var id = dayId(month, day);
+    var notes = notesMap();
+    openModal("Tháng " + month + " · Ngày " + day,
+      "<p class='day-passage-big'>" + esc(s.passage) + "</p>" +
+      "<p><strong>Chủ đề tháng:</strong> " + esc(m.title) + "</p>" +
+      (m.overview ? "<p>" + esc(m.overview) + "</p>" : "") +
+      '<div class="field"><label for="note-input">Ghi chú cá nhân của bạn</label>' +
+      '<textarea id="note-input" rows="4" placeholder="Viết điều bạn học được hôm nay…">' + esc(notes[id] || "") + "</textarea></div>" +
+      '<button type="button" class="btn btn-primary" id="note-save">Lưu ghi chú</button> ' +
+      '<span class="form-note" id="note-status" aria-live="polite"></span>');
+    $("note-save").addEventListener("click", function () {
+      var n = notesMap();
+      n[id] = $("note-input").value;
+      storeSet("notes_" + state.planCode, n);
+      $("note-status").textContent = "Đã lưu ghi chú trên trình duyệt này.";
     });
   }
 
-  /* ---------- Ôn tập ---------- */
+  /* ---------- Bài kiểm tra ---------- */
+  function quizFallbackNote() {
+    if (state.planCode === "chronological" && state.quizMonth > 3)
+      return "Tháng này dùng ngân hàng câu hỏi chung như bản gốc (lộ trình Lịch Sử có bộ riêng cho Tháng 1–3).";
+    if (state.planCode === "fast6")
+      return "Lộ trình 6 Tháng Nhanh dùng ngân hàng câu hỏi chung như bản gốc.";
+    return "";
+  }
+  function renderQuizMonths() {
+    $("quiz-month-select").innerHTML = plan().months.map(function (m) {
+      return '<option value="' + m.month + '"' + (m.month === state.quizMonth ? " selected" : "") + ">Tháng " + m.month + "</option>";
+    }).join("");
+  }
+  function optionRadios(name, options) {
+    return options.map(function (o, i) {
+      return '<label class="quiz-option"><input type="radio" name="' + name + '" value="' + esc(o.value) + '"> ' + esc(o.label) + "</label>";
+    }).join("");
+  }
   function renderQuiz() {
-    var select = $("quiz-month-select");
-    var value = select.value;
-    var questions = DATA.QUIZ.map(function (q, i) { return { q: q, index: i }; })
-      .filter(function (item) { return value === "all" || item.q.month === Number(value); });
-
-    var list = $("quiz-list");
-    list.innerHTML = "";
-    questions.forEach(function (item, position) {
-      var q = item.q;
-      var card = el("article", "quiz-card");
-      card.appendChild(el("h3", null,
-        "Câu " + (position + 1) + " (Tháng " + q.month + "): " + q.question));
-      var options = el("div", "quiz-options");
-      var feedback = el("div", "quiz-feedback");
-      feedback.hidden = true;
-
-      q.options.forEach(function (optionText, optionIndex) {
-        var btn = el("button", "quiz-option", String.fromCharCode(65 + optionIndex) + ". " + optionText);
-        btn.type = "button";
-        btn.addEventListener("click", function () {
-          if (item.index in quizAnswered) return;
-          var correct = optionIndex === q.answer;
-          quizAnswered[item.index] = correct;
-          Array.prototype.forEach.call(options.children, function (child, i) {
-            child.disabled = true;
-            if (i === q.answer) child.classList.add("is-correct");
-            else if (i === optionIndex) child.classList.add("is-wrong");
-          });
-          feedback.hidden = false;
-          feedback.className = "quiz-feedback " + (correct ? "correct" : "wrong");
-          feedback.innerHTML = "";
-          feedback.appendChild(el("p", null, correct ? "✓ Chính xác!" : "✗ Chưa đúng. Đáp án đúng đã được tô xanh."));
-          feedback.appendChild(el("p", null, q.explanation));
-          feedback.appendChild(el("p", null, "Tham chiếu: " + q.reference));
-          renderQuizScore();
-        });
-        options.appendChild(btn);
-      });
-      card.appendChild(options);
-      card.appendChild(feedback);
-      list.appendChild(card);
-    });
-    renderQuizScore();
+    renderQuizMonths();
+    var quiz = DATA.resolveQuiz(state.planCode, state.quizMonth);
+    $("quiz-status").textContent = "";
+    if (!quiz) { $("quiz-list").innerHTML = "<p>Chưa có bài kiểm tra cho tháng này.</p>"; return; }
+    var note = quizFallbackNote();
+    $("quiz-list").innerHTML =
+      "<h3>" + esc(quiz.title) + "</h3>" +
+      (note ? '<p class="quiz-note">' + esc(note) + "</p>" : "") +
+      '<fieldset class="quiz-q" id="quiz-q1"><legend>Câu 1 (Trắc nghiệm): ' + esc(quiz.q1.question) + "</legend>" +
+      optionRadios("q1", quiz.q1.options) + '<div class="quiz-result" id="result-q1" aria-live="polite"></div></fieldset>' +
+      '<fieldset class="quiz-q" id="quiz-q2"><legend>Câu 2 (Đúng/Sai): ' + esc(quiz.q2.question) + "</legend>" +
+      optionRadios("q2", quiz.q2.options) + '<div class="quiz-result" id="result-q2" aria-live="polite"></div></fieldset>' +
+      '<div class="quiz-q" id="quiz-q3"><label for="q3-input"><strong>Câu 3 (Tự luận ngắn):</strong> ' + esc(quiz.q3.prompt) + "</label>" +
+      (quiz.q3.guide ? '<p class="quiz-guide">' + esc(quiz.q3.guide) + "</p>" : "") +
+      '<textarea id="q3-input" rows="4" placeholder="Viết câu trả lời của bạn…"></textarea>' +
+      '<div class="quiz-result" id="result-q3" aria-live="polite"></div></div>' +
+      '<button type="button" class="btn btn-primary" id="quiz-submit">Nộp Bài &amp; Xem Đáp Án</button>';
+    $("quiz-submit").addEventListener("click", submitQuiz);
+  }
+  function picked(name) {
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : null;
+  }
+  function correctLabel(q) {
+    var o = q.options.filter(function (x) { return x.value === q.correct; })[0];
+    return o ? o.label : q.correct;
+  }
+  function submitQuiz() {
+    var quiz = DATA.resolveQuiz(state.planCode, state.quizMonth);
+    var a1 = picked("q1"), a2 = picked("q2"), a3 = $("q3-input").value.trim();
+    if (!a1 || !a2 || !a3) {
+      $("quiz-status").textContent = "Vui lòng trả lời đầy đủ cả 3 câu hỏi trước khi nộp bài!";
+      return;
+    }
+    function verdict(elId, ok, q) {
+      $(elId).innerHTML = '<p class="' + (ok ? "ok" : "wrong") + '">' + (ok ? "✅ Chính xác!" : "❌ Chưa đúng.") +
+        " Đáp án đúng: <strong>" + esc(correctLabel(q)) + "</strong></p><p>" + esc(q.exp || "") + "</p>";
+    }
+    verdict("result-q1", a1 === quiz.q1.correct, quiz.q1);
+    verdict("result-q2", a2 === quiz.q2.correct, quiz.q2);
+    $("result-q3").innerHTML = "<p>📝 Đáp án mẫu / gợi ý đối chiếu:</p><p>" + esc(quiz.q3.guide || "") + "</p>";
+    var correctCount = (a1 === quiz.q1.correct ? 1 : 0) + (a2 === quiz.q2.correct ? 1 : 0);
+    $("quiz-status").textContent = "Đã nộp bài. Câu khách quan đúng " + correctCount + "/2; câu tự luận hãy đối chiếu đáp án mẫu bên dưới.";
+    var results = storeGet("quiz_results", []);
+    results.push({ plan: state.planCode, month: state.quizMonth, q1: a1, q2: a2, q3: a3, correct: correctCount, at: new Date().toISOString() });
+    storeSet("quiz_results", results);
   }
 
-  function renderQuizScore() {
-    var answered = Object.keys(quizAnswered).length;
-    var correct = Object.keys(quizAnswered).filter(function (k) { return quizAnswered[k]; }).length;
-    $("quiz-score").textContent = answered === 0
-      ? "Chưa trả lời câu nào."
-      : "Điểm hiện tại: " + correct + "/" + answered + " câu đúng (tổng " + DATA.QUIZ.length + " câu).";
-  }
-
-  function initQuiz() {
-    var select = $("quiz-month-select");
-    var all = el("option", null, "Tất cả 12 tháng (24 câu)");
-    all.value = "all";
-    select.appendChild(all);
-    DATA.MONTHS.forEach(function (month, i) {
-      var opt = el("option", null, "Tháng " + (i + 1) + ": " + month.title);
-      opt.value = String(i + 1);
-      select.appendChild(opt);
-    });
-    select.value = "1";
-    select.addEventListener("change", renderQuiz);
-    $("quiz-restart").addEventListener("click", function () {
-      quizAnswered = {};
-      renderQuiz();
-    });
-    renderQuiz();
-  }
-
-  /* ---------- Suy ngẫm ---------- */
+  /* ---------- Suy ngẫm / Video / Trích dẫn ---------- */
   function renderReflections() {
-    var grid = $("reflection-grid");
-    grid.innerHTML = "";
-    DATA.REFLECTIONS.forEach(function (article) {
-      var card = el("article", "reflection-card");
-      card.appendChild(el("h3", null, article.title));
-      card.appendChild(el("p", null, article.excerpt));
-      var btn = el("button", "btn btn-outline btn-small", "Đọc bài suy ngẫm");
-      btn.type = "button";
+    $("reflection-grid").innerHTML = DATA.REFLECTIONS.map(function (r, i) {
+      return '<article class="reflection-card"><h3>' + esc(r.title) + "</h3><p>" + esc(r.excerpt) + "</p>" +
+        '<button type="button" class="btn btn-outline" data-reflection="' + i + '">Đọc bài suy ngẫm</button></article>';
+    }).join("");
+    Array.prototype.forEach.call($("reflection-grid").querySelectorAll("[data-reflection]"), function (btn) {
       btn.addEventListener("click", function () {
-        openModal(article.title, function (body) {
-          article.body.forEach(function (paragraph) { body.appendChild(el("p", null, paragraph)); });
-        });
+        var r = DATA.REFLECTIONS[Number(btn.getAttribute("data-reflection"))];
+        openModal(r.title, r.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join(""));
       });
-      card.appendChild(btn);
-      grid.appendChild(card);
     });
   }
-
-  /* ---------- Video (chỉ tải khi nhấn phát) ---------- */
   function renderVideos() {
-    var grid = $("video-grid");
-    grid.innerHTML = "";
-    DATA.VIDEOS.forEach(function (video) {
-      var card = el("article", "video-card");
-      var facade = el("button", "video-facade");
-      facade.type = "button";
-      facade.setAttribute("aria-label", "Phát video: " + video.title);
-      facade.appendChild(el("span", "play-icon", "▶"));
-      facade.appendChild(el("span", null, "Nhấn để xem video"));
-      facade.addEventListener("click", function () {
-        var iframe = document.createElement("iframe");
-        iframe.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?autoplay=1&rel=0";
-        iframe.title = video.title;
-        iframe.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture";
-        iframe.allowFullscreen = true;
-        card.replaceChild(iframe, facade);
+    $("video-grid").innerHTML = DATA.VIDEOS.map(function (v) {
+      return '<article class="video-card"><h3>' + esc(v.title) + "</h3>" +
+        '<button type="button" class="btn btn-primary" data-video="' + esc(v.id) + '" aria-label="Phát video ' + esc(v.title) + '">▶ Phát video</button>' +
+        '<div class="video-frame" id="frame-' + esc(v.id) + '"></div></article>';
+    }).join("");
+    Array.prototype.forEach.call($("video-grid").querySelectorAll("[data-video]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-video");
+        $("frame-" + id).innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1" title="Video YouTube" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+        btn.hidden = true;
       });
-      card.appendChild(facade);
-      card.appendChild(el("h3", null, video.title));
-      grid.appendChild(card);
     });
   }
-
-  /* ---------- Trích dẫn ---------- */
   function renderQuotes() {
-    var grid = $("quote-grid");
-    grid.innerHTML = "";
-    DATA.VERSES.forEach(function (verse) {
-      grid.appendChild(quoteCard(verse, false));
-    });
-    userQuotes.forEach(function (verse, i) {
-      grid.appendChild(quoteCard(verse, true, i));
-    });
-  }
-
-  function quoteCard(verse, isUserQuote, index) {
-    var card = el("article", "quote-card");
-    if (verse.topic) card.appendChild(el("span", "quote-topic", verse.topic));
-    var block = el("blockquote", null, "“" + verse.text + "”");
-    card.appendChild(block);
-    card.appendChild(el("cite", null, verse.reference));
-    if (isUserQuote) {
-      var del = el("button", "btn btn-small btn-danger-ghost quote-delete", "Xóa trích dẫn này");
-      del.type = "button";
-      del.addEventListener("click", function () {
-        if (!window.confirm("Bạn chắc chắn muốn xóa trích dẫn này?")) return;
-        userQuotes.splice(index, 1);
-        saveJSON(KEYS.quotes, userQuotes);
+    var personal = storeGet("personal_quotes", []);
+    var built = DATA.VERSES.map(function (v) {
+      return '<article class="quote-card"><p>“' + esc(v.text) + '”</p><p class="quote-ref">' + esc(v.reference) +
+        (v.topic ? ' · <span class="quote-topic">' + esc(v.topic) + "</span>" : "") + "</p></article>";
+    }).join("");
+    var mine = personal.map(function (v, i) {
+      return '<article class="quote-card personal"><p>“' + esc(v.text) + '”</p><p class="quote-ref">' + esc(v.reference) +
+        (v.topic ? ' · <span class="quote-topic">' + esc(v.topic) + "</span>" : "") + "</p>" +
+        '<button type="button" class="btn btn-small btn-danger-ghost" data-del-quote="' + i + '">Xóa trích dẫn này</button></article>';
+    }).join("");
+    $("quote-grid").innerHTML = built + mine;
+    Array.prototype.forEach.call($("quote-grid").querySelectorAll("[data-del-quote]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var arr = storeGet("personal_quotes", []);
+        arr.splice(Number(btn.getAttribute("data-del-quote")), 1);
+        storeSet("personal_quotes", arr);
         renderQuotes();
       });
-      card.appendChild(del);
+    });
+  }
+
+  /* ---------- Sự kiện chung ---------- */
+  $("search-input").addEventListener("input", function () { state.search = this.value; renderSchedule(); });
+  $("filter-select").addEventListener("change", function () { state.filter = this.value; renderSchedule(); });
+  $("quiz-month-select").addEventListener("change", function () { state.quizMonth = Number(this.value); renderQuiz(); });
+  $("quiz-restart").addEventListener("click", renderQuiz);
+  $("reset-btn").addEventListener("click", function () {
+    if (window.confirm("Đặt lại toàn bộ tiến độ của lộ trình đang chọn? Các lộ trình khác không bị ảnh hưởng.")) {
+      saveCompleted(new Set());
+      renderProgress(); renderPlanCards(); renderSchedule();
     }
-    return card;
-  }
-
-  function initQuoteForm() {
-    $("quote-form").addEventListener("submit", function (e) {
-      e.preventDefault();
-      var text = $("quote-text").value.trim();
-      var reference = $("quote-reference").value.trim();
-      var topic = $("quote-topic").value.trim() || "Của tôi";
-      if (!text || !reference) return;
-      userQuotes.unshift({ text: text, reference: reference, topic: topic });
-      saveJSON(KEYS.quotes, userQuotes);
-      renderQuotes();
-      e.target.reset();
-      $("quote-form-note").textContent = "Đã thêm trích dẫn của bạn vào cuối bộ sưu tập (lưu trên trình duyệt này).";
-    });
-  }
-
-  /* ---------- Nút điều hướng nhanh & đặt lại ---------- */
-  function initActions() {
-    $("continue-btn").addEventListener("click", function () {
-      var next = PLAN.filter(function (d) { return !isDone(d.day); })[0];
-      if (!next) {
-        window.alert("Bạn đã hoàn thành toàn bộ 365 ngày. Chúc mừng!");
-        return;
+  });
+  $("continue-btn").addEventListener("click", function () {
+    var done = completedSet();
+    for (var i = 0; i < plan().months.length; i++) {
+      var m = plan().months[i];
+      for (var j = 0; j < m.schedule.length; j++) {
+        if (!done.has(dayId(m.month, m.schedule[j].day))) { gotoDay(m.month, m.schedule[j].day); return; }
       }
-      goToDay(next.day, false);
-    });
-    $("today-btn").addEventListener("click", function () {
-      var now = new Date();
-      var start = new Date(now.getFullYear(), 0, 0);
-      var dayOfYear = Math.min(365, Math.floor((now - start) / 86400000));
-      goToDay(Math.max(1, dayOfYear), false);
-    });
-    $("reset-btn").addEventListener("click", function () {
-      if (!doneDays.length) {
-        window.alert("Tiến độ đang trống, chưa có ngày nào để đặt lại.");
-        return;
-      }
-      if (!window.confirm("Đặt lại toàn bộ tiến độ? " + doneDays.length +
-          " ngày đã đánh dấu sẽ bị xóa (ghi chú vẫn được giữ). Hành động này không thể hoàn tác.")) return;
-      doneDays = [];
-      saveJSON(KEYS.progress, doneDays);
-      renderProgress();
-      renderMonthInfo();
-      renderDays();
-    });
-    $("search-input").addEventListener("input", renderDays);
-    $("filter-select").addEventListener("change", renderDays);
-  }
+    }
+    $("progress-note").textContent = "Bạn đã hoàn thành toàn bộ lộ trình này. Chúc mừng!";
+  });
+  $("today-btn").addEventListener("click", function () {
+    var now = new Date();
+    var month = Math.min(now.getMonth() + 1, plan().months.length);
+    var m = plan().months[month - 1];
+    var day = m.schedule[Math.min(now.getDate(), m.schedule.length) - 1].day;
+    gotoDay(month, day);
+  });
+  $("quote-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var arr = storeGet("personal_quotes", []);
+    arr.push({ text: $("quote-text").value.trim(), reference: $("quote-reference").value.trim(), topic: $("quote-topic").value.trim() });
+    storeSet("personal_quotes", arr);
+    this.reset();
+    $("quote-form-note").textContent = "Đã thêm trích dẫn của bạn.";
+    renderQuotes();
+  });
 
-  /* ---------- Khởi tạo ---------- */
-  renderVerseOfDay();
-  renderProgress();
-  renderMonthTabs();
-  renderMonthInfo();
-  renderDays();
-  initQuiz();
+  function renderAll() {
+    renderPlanCards();
+    renderProgress();
+    renderSchedule();
+    renderQuiz();
+  }
+  renderVerse();
+  renderAll();
   renderReflections();
   renderVideos();
   renderQuotes();
-  initQuoteForm();
-  initActions();
 })();

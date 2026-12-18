@@ -1,61 +1,41 @@
-# Đọc Kinh Thánh Mỗi Ngày — Bản nâng cấp v2
+# Đọc Kinh Thánh Mỗi Ngày — Bản v3 (khôi phục 5 lộ trình)
 
-Trang web tĩnh (static) giúp đọc trọn 66 sách Kinh Thánh trong 365 ngày, kèm ôn tập trắc nghiệm, bài suy ngẫm, video và bộ sưu tập trích dẫn câu gốc. Không cần cài đặt, không cần khóa API, không cần máy chủ riêng.
+Bản v3 khôi phục **đủ 5 lộ trình gốc và bài kiểm tra của từng lộ trình** (giữ nguyên nội dung), đồng thời giữ các sửa lỗi và tiện ích của bản v2.
 
-## Cấu trúc thư mục
+## 5 lộ trình
 
-| File | Vai trò |
-| --- | --- |
-| `index.html` | Cấu trúc trang |
-| `styles.css` | Giao diện (xanh trời / trắng / vàng kim, dùng tốt trên điện thoại và máy tính) |
-| `data.js` | Toàn bộ dữ liệu: 66 sách, chủ đề 12 tháng, câu gốc, 24 câu trắc nghiệm, bài suy ngẫm, video |
-| `app.js` | Logic: lộ trình, tiến độ, tìm kiếm, ôn tập, hộp thoại, trích dẫn |
+1. 📜 **Lộ Trình 1:** Theo Tiến Trình Lịch Sử & Lời Tiên Tri (Cựu Ước ➔ Tân Ước) — 12 tháng, 150 ngày đọc.
+2. 🕊️ **Lộ Trình 2:** Theo Chuyên Đề Lẽ Thật Giao Ước Mới (Song Song 2 Ước - WATV.ORG) — 12 tháng, 264 ngày đọc, 1.189 chương. Đây là lộ trình mặc định như bản gốc.
+3. ⚡ **Lộ Trình 3:** Lộ Trình 6 Tháng Nhanh (Tân Ước & Tiên Tri Trọng Tâm - 2 Chương/Ngày) — 6 tháng, 144 ngày đọc.
+4. 🎒 **Lộ Trình 4:** Lộ Trình Học Sinh Cấp 2 (THCS: 11-14 Tuổi - Thiếu Niên Đức Tin) — 6 tháng, 67 ngày đọc.
+5. 🎓 **Lộ Trình 5:** Lộ Trình Học Sinh Cấp 3 (THPT: 15-18 Tuổi - Định Hướng & Lẽ Thật) — 6 tháng, 66 ngày đọc.
 
-## Những gì đã nâng cấp so với bản v1.0.3
+Mỗi tháng có bài kiểm tra 3 câu như bản gốc: trắc nghiệm, Đúng/Sai và tự luận ngắn (có đáp án mẫu/gợi ý). Đổi lộ trình thì bài kiểm tra đổi theo. Riêng Lộ Trình 1 có bộ câu hỏi riêng cho Tháng 1–3, Tháng 4–12 dùng ngân hàng câu hỏi chung như bản gốc; Lộ Trình 3 cũng dùng ngân hàng chung như bản gốc.
 
-- **Lộ trình đủ và đúng**: tự động sinh 365 ngày đọc bao phủ đủ **66 sách, 1189 chương**, mỗi chương xuất hiện đúng một lần theo thứ tự sách (3–4 chương/ngày). Mỗi ngày hiển thị rõ phần đọc, ví dụ “Sáng-thế-ký 1–3”.
-- **Tiến độ chính xác**: phần trăm = số ngày đã đọc ÷ 365 (làm tròn 1 chữ số thập phân). Ví dụ đọc 2 ngày hiển thị **0,5%**. Không còn ngày nào bị đánh dấu sẵn; chỉ những ngày bạn tự đánh dấu mới được tính.
-- **Lưu tiến độ thật**: đánh dấu “đã đọc xong” từng ngày, nút “Tiếp tục đọc” nhảy đến ngày chưa đọc đầu tiên, nút “Bài đọc hôm nay” theo ngày trong năm, và đặt lại tiến độ có hỏi xác nhận.
-- **Tìm kiếm & lọc**: tìm theo tên sách (gõ có dấu hoặc không dấu đều được) hoặc số ngày; lọc tất cả / đã đọc / chưa đọc; tab chọn 12 tháng kèm chủ đề và câu gốc của tháng. Tháng 1 giữ nguyên chủ đề Đức Chúa Trời Elohim, Ngày Sa-bát và Lễ Vượt Qua Giao Ước Mới cùng các câu gốc nền tảng.
-- **Chi tiết từng ngày**: nhấn vào một ngày để xem phần đọc, chủ đề tháng, câu gốc của tháng và viết ghi chú cá nhân.
-- **Câu gốc trong ngày** tự xoay vòng theo ngày, lấy từ danh sách đã loại trùng và sửa lỗi chính tả.
-- **Ôn tập**: 24 câu trắc nghiệm (2 câu/tháng), chọn ôn theo tháng hoặc tất cả, chấm đúng/sai ngay kèm giải thích và câu Kinh Thánh tham chiếu, có điểm và nút làm lại.
-- **Bài suy ngẫm**: 3 bài đọc trọn vẹn ngay trên trang (đã sửa lỗi chính tả ở tiêu đề bài về thói quen cầu nguyện buổi sáng).
-- **Video tải nhanh hơn**: 2 video hiện có chỉ tải khi bạn nhấn nút phát.
-- **Trích dẫn**: bộ sưu tập câu gốc đã loại trùng, sửa lỗi chữ; thêm trích dẫn của riêng bạn và xóa được trích dẫn đã thêm.
-- **Dễ dùng hơn**: giao diện đáp ứng mọi kích thước màn hình, có nhãn cho trình đọc màn hình, trạng thái tập trung (focus) rõ ràng, hộp thoại đóng bằng phím Esc và giữ tiêu điểm bên trong.
+## Tính năng
 
-## Cách đưa lên Vercel
+- Tiến độ lưu **riêng cho từng lộ trình** trên trình duyệt (localStorage), phần trăm tính đúng (ví dụ 2/264 ngày = 0,8%), không đánh dấu sẵn ngày nào.
+- Lộ trình đang chọn được ghi nhớ cho lần mở sau.
+- Tìm kiếm trong lộ trình theo tên sách, số ngày hoặc chủ đề; lọc đã đọc/chưa đọc.
+- Nút "Tiếp tục đọc" và "Bài đọc hôm nay"; ghi chú cá nhân cho từng ngày.
+- Câu gốc trong ngày xoay vòng, bài suy ngẫm đọc ngay trong trang, 2 video nhấn mới phát, trích dẫn câu gốc và thêm/xóa trích dẫn cá nhân.
+- Đã sửa các lỗi chữ của bản cũ (ví dụ tiêu đề bài suy ngẫm về thói quen cầu nguyện buổi sáng), loại câu gốc trùng lặp.
 
-Trang này không cần bước build. Có hai cách:
+## Cách đưa lên Vercel (qua GitHub)
 
-**Cách 1 — Thay file trong repo hiện tại (khuyến nghị nếu trang đang nối với Git):**
-1. Giải nén file zip.
-2. Sao chép 5 file (`index.html`, `styles.css`, `app.js`, `data.js`, `README.md`) vào thư mục gốc của repo, ghi đè các file cũ.
-3. Commit và push; Vercel sẽ tự triển khai bản mới. Giữ nguyên tên miền hiện tại.
+Trang là trang tĩnh, không cần build, không cần API key.
 
-**Cách 2 — Tạo project mới từ thư mục:**
-1. Vào Vercel → **Add New… → Project**.
-2. Chọn import repo chứa các file trên, hoặc kéo-thả thư mục đã giải nén nếu tài khoản của bạn hỗ trợ.
-3. Ở phần cấu hình: **Framework Preset: Other**, để trống **Build Command** và **Output Directory** (hoặc để mặc định thư mục gốc).
-4. Nhấn **Deploy**.
+1. Giải nén file zip, bạn sẽ có đúng 5 file: `index.html`, `styles.css`, `app.js`, `data.js`, `README.md`.
+2. Vào kho GitHub hiện tại của trang, nhánh `main`, chọn **Add file → Upload files**.
+3. Chọn cả 5 file trên (không tải file zip, không tải cả thư mục), giữ **Commit directly to the main branch**, nhấn **Commit changes**. GitHub sẽ hỏi ghi đè các file trùng tên — cứ xác nhận.
+4. Vercel tự triển khai bản mới (Framework Preset: Other, các ô Build/Output/Install để trống như đã cài). Vào Vercel → **Deployments**, chờ bản mới nhất hiện **Ready**.
+5. Mở lại địa chỉ trang, nhấn **Ctrl + F5** nếu vẫn thấy bản cũ.
 
-Sau khi triển khai, nếu trình duyệt vẫn hiện bản cũ, hãy tải lại trang bằng tổ hợp phím Ctrl+F5 (hoặc thêm `?v=2` vào cuối địa chỉ).
+## Cách sửa nội dung
+
+- Toàn bộ dữ liệu (5 lộ trình, bài kiểm tra, câu gốc, suy ngẫm, video) nằm trong `data.js`. Sửa chữ trong file này rồi tải lại file đó lên GitHub.
+- Giao diện nằm ở `index.html` và `styles.css`; logic nằm ở `app.js`. Không nên sửa tên các mã lộ trình (`chronological`, `doctrinal`, `fast6`, `cap2`, `cap3`) vì tiến độ đã lưu gắn với các mã này.
 
 ## Lưu ý về dữ liệu cá nhân
 
-- Tiến độ đọc, ghi chú từng ngày và trích dẫn bạn tự thêm được lưu trong **localStorage của trình duyệt** trên thiết bị đang dùng. Không cần tài khoản, không gửi dữ liệu đi đâu.
-- Vì lưu theo trình duyệt nên **chưa đồng bộ giữa điện thoại và máy tính**; xóa dữ liệu trình duyệt sẽ xóa tiến độ. Nếu sau này muốn đồng bộ tài khoản, cần bổ sung backend và đăng nhập.
-- Đặt lại tiến độ chỉ xóa dấu “đã đọc”, ghi chú cá nhân vẫn được giữ.
-
-## Cách chỉnh sửa nội dung
-
-Mở `data.js` bằng bất kỳ trình soạn thảo văn bản nào:
-
-- **Chủ đề tháng**: sửa `title`, `summary`, `coreVerse` trong mảng `MONTHS` (tháng 1 có thêm `corePoints` và `foundationVerses`).
-- **Câu trắc nghiệm**: sửa hoặc thêm phần tử trong mảng `QUIZ`. Mỗi câu gồm `month` (1–12), `question`, `options` (4 lựa chọn), `answer` (chỉ số đáp án đúng, đếm từ 0), `explanation`, `reference`.
-- **Câu gốc / trích dẫn**: sửa mảng `VERSES` (mỗi mục gồm `text`, `reference`, `topic`).
-- **Bài suy ngẫm**: sửa mảng `REFLECTIONS` (`title`, `excerpt`, `body` là các đoạn văn).
-- **Video**: sửa mảng `VIDEOS` (`id` là mã video YouTube, `title` là tiêu đề hiển thị).
-
-Không nên sửa bảng `BOOKS` (tên sách và số chương) trừ khi bạn chắc chắn, vì lộ trình 365 ngày được sinh tự động từ bảng này.
+Tiến độ đọc, ghi chú, kết quả bài kiểm tra và trích dẫn cá nhân chỉ lưu trong trình duyệt/thiết bị đang dùng (localStorage), chưa đồng bộ giữa điện thoại và máy tính. Xóa dữ liệu trình duyệt sẽ mất các thông tin này.
