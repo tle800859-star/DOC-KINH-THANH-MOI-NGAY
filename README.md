@@ -1,10 +1,10 @@
-# Đọc Kinh Thánh Mỗi Ngày — Bản v4 (video, suy ngẫm, trích dẫn)
+# Đọc Kinh Thánh Mỗi Ngày — Bản v5 (thêm video bài giảng dài)
 
-Bản v4 **giữ nguyên 5 lộ trình gốc và bài kiểm tra của từng lộ trình** như v3, đồng thời hoàn thiện ba mục Video, Suy ngẫm và Trích dẫn Kinh Thánh.
+Bản v5 **giữ nguyên toàn bộ v4**: 5 lộ trình gốc, bài kiểm tra của từng lộ trình, 42 bài suy ngẫm, 107 trích dẫn Phan Khôi 1925 và 42 video ngắn. Điểm mới duy nhất là thêm **42 video bài giảng dài**.
 
-## Điểm mới của v4
+## Điểm mới của v5
 
-- **Video theo lộ trình (42 video):** mục Video tự đổi theo lộ trình đang chọn — Lộ Trình 1 và 2 mỗi lộ trình 12 video, Lộ Trình 3, 4, 5 mỗi lộ trình 6 video, đều từ kênh chính thức @wmscog_vi. Mỗi video ghi rõ tháng, chủ đề tháng, tiêu đề và thời lượng; hiện hình thu nhỏ, nhấn mới phát.
+- **Video bài giảng dài (thêm 42 video, tổng 84 video):** mỗi tháng của mỗi lộ trình nay có một video ngắn như v4 và một video bài giảng dài khoảng 19–36 phút bên cạnh, đều từ kênh chính thức @wmscog_vi — Lộ Trình 1 và 2 mỗi lộ trình 12 video ngắn + 12 video dài, Lộ Trình 3, 4, 5 mỗi lộ trình 6 video ngắn + 6 video dài. Mục Video có nút lọc **Tất cả / Ngắn / Dài**; mỗi video có nhãn **Ngắn** hoặc **Dài** kèm thời lượng, ghi rõ tháng, chủ đề tháng và tiêu đề; hiện hình thu nhỏ, nhấn mới phát, và tự đổi theo lộ trình đang chọn.
 - **Suy ngẫm theo lộ trình (42 bài):** mục Suy ngẫm tự đổi theo lộ trình đang chọn — Lộ Trình 1 và 2 mỗi lộ trình 12 bài, Lộ Trình 3, 4, 5 mỗi lộ trình 6 bài, theo chủ đề từng tháng của lộ trình đó. Mỗi bài có câu gốc chính, nội dung ngắn, câu hỏi tự xét và lời cầu nguyện kết thúc, kèm nút “Đọc bài gốc trên WATV” dẫn tới bài giảng chính thức trên watv.org. Bài của tháng hiện tại được làm nổi bật.
 - **Trích dẫn Kinh Thánh bản dịch Phan Khôi 1925:** 60 câu theo 10 chủ đề (Đức tin, Bình an, Hy vọng, Tình yêu thương, Cầu nguyện, Ngày Sa-bát, Lễ Vượt Qua, Đức Chúa Trời Mẹ, Sự khôn ngoan, Nước Thiên Đàng) gộp với các nhóm theo tình trạng người cần giúp (Yếu đức tin; Bị áp lực, bắt bớ; Khó khăn, hoạn nạn; Nản lòng, mất hy vọng; Lo sợ, bất an; Muốn bỏ nhóm/bỏ Chúa; Gia đình; Gặp tiên tri giả, giáo lý sai). Có lọc theo chủ đề, lọc theo tình trạng, tìm kiếm, nút Sao chép và Chia sẻ. Câu gốc trong ngày xoay vòng qua 60 câu theo chủ đề. Vẫn thêm/xóa được trích dẫn cá nhân như trước.
 

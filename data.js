@@ -1,7 +1,6 @@
-/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v4.
-   5 lộ trình và ngân hàng bài kiểm tra giữ nguyên văn từ v3/bản gốc.
-   v4 thêm: video và suy ngẫm theo từng lộ trình (42 video, 42 bài suy ngẫm),
-   trích dẫn Phan Khôi 1925 theo chủ đề và theo tình trạng. */
+/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.
+   5 lộ trình, ngân hàng bài kiểm tra, suy ngẫm, trích dẫn và 42 video ngắn giữ nguyên văn từ v4.
+   v5 thêm: 42 video bài giảng dài (mỗi lộ trình/tháng một video dài bên cạnh video ngắn). */
 (function (global) {
   "use strict";
   var DATA = {
@@ -7009,6 +7008,354 @@
   "excerpt": "Đức Chúa Trời phán sẽ ghi dấu trên trán những người thuộc về Ngài để bảo vệ họ trong ngày tai họa. Lễ Vượt Qua…"
  }
 ] };
+  DATA.LONG_VIDEOS_BY_PLAN = {
+ "doctrinal": [
+  {
+   "month": 1,
+   "theme": "Đức Chúa Trời Elohim, Ngày Sa-bát & Lễ Vượt Qua Giao Ước Mới",
+   "id": "dWiX5WqF3AE",
+   "title": "Đức Chúa Trời Êlôhim: Đặc trưng riêng của Đấng Sáng Tạo",
+   "duration": "19:05",
+   "kind": "long"
+  },
+  {
+   "month": 2,
+   "theme": "Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ Trọng Thể & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "IPtD0jF72vw",
+   "title": "Ban Mênchixêđéc và thầy tế lễ thượng phẩm",
+   "duration": "30:35",
+   "kind": "long"
+  },
+  {
+   "month": 3,
+   "theme": "Hành Trình Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
+   "id": "dB5nuxtd2Xk",
+   "title": "Hầu về sau làm ơn cho ngươi",
+   "duration": "34:03",
+   "kind": "long"
+  },
+  {
+   "month": 4,
+   "theme": "Lễ Vượt Qua Chiếm Đất Hứa, Lễ Ngũ Tuần & Sự Sống Lại",
+   "id": "R07qYUOe3ug",
+   "title": "Tiếng kêu của Giôsuê",
+   "duration": "33:00",
+   "kind": "long"
+  },
+  {
+   "month": 5,
+   "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem, Luật Khăn Trùm Đầu & Lễ Vượt Qua",
+   "id": "jeBSLmnuk2A",
+   "title": "Sự sống và Mẹ Giêrusalem",
+   "duration": "32:00",
+   "kind": "long"
+  },
+  {
+   "month": 6,
+   "theme": "Lễ Vượt Qua Phá Thần Tượng (Ê-xê-chia & Giô-si-a) & Thư Tín Ngục Tù",
+   "id": "L0jWmQ_7kNk",
+   "title": "Đức Chúa Trời ban sự tha tội cho loài người",
+   "duration": "35:00",
+   "kind": "long"
+  },
+  {
+   "month": 7,
+   "theme": "Tái Thiết Si-ôn, Lễ Lều Tạm & Cảnh Báo Kẻ Gian Ác Đổi Luật Pháp",
+   "id": "eXplORY9uT8",
+   "title": "Đức Chúa Trời An Xang Hồng, Đấng dựng nên Siôn",
+   "duration": "28:12",
+   "kind": "long"
+  },
+  {
+   "month": 8,
+   "theme": "Si-ôn Nơi Ban Sự Sống Đời Đời & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "wnpdC1C_4so",
+   "title": "Vinh hiển của Siôn",
+   "duration": "29:00",
+   "kind": "long"
+  },
+  {
+   "month": 9,
+   "theme": "Sự Khôn Ngoan Thiên Thượng, Tiệc Rượu Nho & Tình Yêu Nhã-ca",
+   "id": "Vd9wCcrAHAg",
+   "title": "Gia đình Nước Thiên Đàng và sự khôn ngoan",
+   "duration": "29:08",
+   "kind": "long"
+  },
+  {
+   "month": 10,
+   "theme": "Tiên Tri Tiệc Rượu Nho Lâu Năm, Si-ôn Lễ Trọng & Giao Ước Mới",
+   "id": "kP_giN0OMvE",
+   "title": "Giao ước mới, lời được gieo trồng",
+   "duration": "29:53",
+   "kind": "long"
+  },
+  {
+   "month": 11,
+   "theme": "Đổi Thời Kỳ Luật Pháp, Dấu Ấn Đức Chúa Trời & Nước Sự Sống",
+   "id": "7Uw3Gc2R6AU",
+   "title": "Dấu để thoát khỏi tai vạ",
+   "duration": "30:30",
+   "kind": "long"
+  },
+  {
+   "month": 12,
+   "theme": "12 Tiên Tri Nhỏ, Lễ Lều Tạm & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "eP1vteH3MOo",
+   "title": "Người giúp việc của giao ước mới, Thánh Linh và Vợ Mới",
+   "duration": "28:00",
+   "kind": "long"
+  }
+ ],
+ "chronological": [
+  {
+   "month": 1,
+   "theme": "Khởi Đầu Sáng Tạo, Thời Đại Các Tổ Phụ & Đức Tin Thử Thách",
+   "id": "zDGRFdZTTjk",
+   "title": "Đức Chúa Trời là bửu vật của tôi",
+   "duration": "32:00",
+   "kind": "long"
+  },
+  {
+   "month": 2,
+   "theme": "Lễ Vượt Qua Giải Thoát, Xuất Ai Cập & Luật Pháp Tại Núi Si-na-i",
+   "id": "Cqn8V5QG-5A",
+   "title": "Lời hứa vĩ đại của Lễ Vượt Qua",
+   "duration": "36:00",
+   "kind": "long"
+  },
+  {
+   "month": 3,
+   "theme": "40 Năm Đồng Vắng, Nhắc Lại Luật Pháp & Chiếm Đất Hứa Ca-na-an",
+   "id": "0xinxEc3OnM",
+   "title": "Giôna và Giôsuê",
+   "duration": "27:41",
+   "kind": "long"
+  },
+  {
+   "month": 4,
+   "theme": "Thời Các Quan Xét, Tình Yêu Ru-tơ & Khởi Đầu Vương Triều Đa-vít",
+   "id": "T174fx-wFss",
+   "title": "Đấng Christ An Xang Hồng, Đấng đến đất này lần thứ hai",
+   "duration": "31:00",
+   "kind": "long"
+  },
+  {
+   "month": 5,
+   "theme": "Đền Thờ Sô-lô-môn & Kho Tàng Thi Ca Khôn Ngoan Ca Ngợi Luật Pháp",
+   "id": "ndAYCJcFKRU",
+   "title": "Lựa chọn vì sự tạm thời hay sự đời đời?",
+   "duration": "30:00",
+   "kind": "long"
+  },
+  {
+   "month": 6,
+   "theme": "Vương Quốc Phân Chia & Phục Hưng Lễ Vượt Qua Triệt Hạ Thần Tượng",
+   "id": "Wvkvg91eqpQ",
+   "title": "Điều răn thứ nhất và Lễ Vượt Qua",
+   "duration": "24:00",
+   "kind": "long"
+  },
+  {
+   "month": 7,
+   "theme": "Lời Tiên Tri Về Tiệc Rượu Nho Lâu Năm & Giao Ước Mới",
+   "id": "8w_1NQHTBg0",
+   "title": "Bửu vật của Nước Thiên Đàng",
+   "duration": "26:00",
+   "kind": "long"
+  },
+  {
+   "month": 8,
+   "theme": "Trở Về Từ Ba-by-lôn, Tái Thiết Si-ôn & Lễ Lều Tạm",
+   "id": "bxLPLHGflX8",
+   "title": "Mọi sự đều được ứng nghiệm như lời tiên tri",
+   "duration": "29:00",
+   "kind": "long"
+  },
+  {
+   "month": 9,
+   "theme": "Sự Giáng Sinh Của Đấng Christ & Lễ Vượt Qua Giao Ước Mới Ứng Nghiệm",
+   "id": "6z7O9AlMuVM",
+   "title": "Lễ giáng sinh là ngày sinh của ai?",
+   "duration": "24:00",
+   "kind": "long"
+  },
+  {
+   "month": 10,
+   "theme": "Lễ Ngũ Tuần Hội Thánh Sơ Khai & Hành Trình Truyền Giáo Sa-bát",
+   "id": "9vohVImszXY",
+   "title": "Hội Thánh của Đức Chúa Trời được dựng lên trên nền của các sứ đồ",
+   "duration": "32:00",
+   "kind": "long"
+  },
+  {
+   "month": 11,
+   "theme": "Các Thư Tín Sứ Đồ & Lẽ Thật Tối Thượng Đức Chúa Trời Mẹ",
+   "id": "TdhwK4L6a_I",
+   "title": "Đức Chúa Trời Mẹ và sự sống đời đời",
+   "duration": "30:00",
+   "kind": "long"
+  },
+  {
+   "month": 12,
+   "theme": "Tiên Tri Ngày Sau Rốt & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "V66peJ9P-uU",
+   "title": "Hãy đến với Thánh Linh và Vợ Mới",
+   "duration": "31:00",
+   "kind": "long"
+  }
+ ],
+ "fast6": [
+  {
+   "month": 1,
+   "theme": "Bốn Phúc Âm (Phần 1) – Đức Chúa Giê-xu & Lễ Vượt Qua Giao Ước Mới",
+   "id": "Cqn8V5QG-5A",
+   "title": "Lời hứa vĩ đại được ban cho những người giữ Lễ Vượt Qua",
+   "duration": "36:00",
+   "kind": "long"
+  },
+  {
+   "month": 2,
+   "theme": "Bốn Phúc Âm (Phần 2) – Thói Quen Sa-bát & Nước Sự Sống",
+   "id": "Dg_ZxiVJOa8",
+   "title": "Ngày Sabát và các điều răn",
+   "duration": "31:07",
+   "kind": "long"
+  },
+  {
+   "month": 3,
+   "theme": "Hội Thánh Sơ Khai & Các Thư Tín Truyền Giáo Sa-bát",
+   "id": "-p1uK7x1E9U",
+   "title": "Hội Thánh của Đức Chúa Trời được lập trên nền các sứ đồ và các đấng tiên tri",
+   "duration": "32:53",
+   "kind": "long"
+  },
+  {
+   "month": 4,
+   "theme": "Thư Tín Sứ Đồ & Lẽ Thật Đức Chúa Trời Mẹ Giê-ru-sa-lem",
+   "id": "wcZDzGEgT4s",
+   "title": "Kinh Thánh và Đức Chúa Trời Mẹ 1",
+   "duration": "29:00",
+   "kind": "long"
+  },
+  {
+   "month": 5,
+   "theme": "Các Tiên Tri Cựu Ước Trọng Tâm (Ê-sai, Đa-ni-ên, Sa-cha-ri)",
+   "id": "uadg2wMbWiw",
+   "title": "Chúng ta là ngọn đèn của thế gian này",
+   "duration": "28:52",
+   "kind": "long"
+  },
+  {
+   "month": 6,
+   "theme": "Khải-huyền & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "Tkug8GrVm58",
+   "title": "Tìm kiếm Đức Chúa Trời Mẹ",
+   "duration": "30:34",
+   "kind": "long"
+  }
+ ],
+ "cap2": [
+  {
+   "month": 1,
+   "theme": "Những Thiếu Niên Anh Hùng Đức Tin & Lắng Nghe Tiếng Đức Chúa Trời",
+   "id": "mkZNfMtOoTY",
+   "title": "Đức tin và ý muốn của Đức Chúa Trời",
+   "duration": "34:51",
+   "kind": "long"
+  },
+  {
+   "month": 2,
+   "theme": "Tình Yêu Thương Của Đức Chúa Giê-xu & Lòng Khiêm Nhường",
+   "id": "XbaeIJXmLN4",
+   "title": "Yêu thương là sự làm trọn luật pháp",
+   "duration": "21:00",
+   "kind": "long"
+  },
+  {
+   "month": 3,
+   "theme": "Lòng Hiếu Kính Cha Mẹ & Sự Khôn Ngoan Tuổi Trẻ",
+   "id": "gNIp0RPAGSU",
+   "title": "Ngày Cha Mẹ và sự hiếu thảo",
+   "duration": "29:50",
+   "kind": "long"
+  },
+  {
+   "month": 4,
+   "theme": "Lễ Vượt Qua Cây Sự Sống & Thói Quen Ngày Sa-bát Thánh",
+   "id": "KT8OsN7r-SA",
+   "title": "Đấng Christ An Xang Hồng ban trái sự sống",
+   "duration": "32:00",
+   "kind": "long"
+  },
+  {
+   "month": 5,
+   "theme": "Tình Bạn Thánh Sạch & Thái Độ Sống Vui Mừng",
+   "id": "3zDyUMUJz8s",
+   "title": "Sự vui sướng được ban cho những người tin vào Đức Chúa Trời",
+   "duration": "31:00",
+   "kind": "long"
+  },
+  {
+   "month": 6,
+   "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem & Hy Vọng Nước Thiên Đàng",
+   "id": "PCmSj-TcRBQ",
+   "title": "Đức Chúa Trời Mẹ trên trời và các con cái của Nước Thiên Đàng",
+   "duration": "29:00",
+   "kind": "long"
+  }
+ ],
+ "cap3": [
+  {
+   "month": 1,
+   "theme": "Bản Sắc Con Cái Đức Chúa Trời & Lẽ Thật Elohim",
+   "id": "dWiX5WqF3AE",
+   "title": "Êlôhim, đặc trưng của Hội Thánh của Đức Chúa Trời",
+   "duration": "19:05",
+   "kind": "long"
+  },
+  {
+   "month": 2,
+   "theme": "Giao Ước Mới & Thực Thể Tha Tội Lễ Vượt Qua",
+   "id": "CFmpkL7Xh0I",
+   "title": "Đức Chúa Trời ban sự tha tội và sự cứu rỗi",
+   "duration": "35:00",
+   "kind": "long"
+  },
+  {
+   "month": 3,
+   "theme": "Thói Quen Sa-bát & Sự Khôn Ngoan Thi Cử",
+   "id": "YMHtJIYnP6E",
+   "title": "Ngày Sabát và luật pháp",
+   "duration": "29:00",
+   "kind": "long"
+  },
+  {
+   "month": 4,
+   "theme": "Sự Khôn Ngoan Đỉnh Cao & Định Hướng Tương Lai",
+   "id": "Vd9wCcrAHAg",
+   "title": "Gia đình Nước Thiên Đàng và sự khôn ngoan",
+   "duration": "29:08",
+   "kind": "long"
+  },
+  {
+   "month": 5,
+   "theme": "Lẽ Thật Đức Chúa Trời Mẹ & Luật Khăn Trùm Đầu",
+   "id": "a7e4k2m2Z9A",
+   "title": "Đừng quên luật pháp của Đức Chúa Trời",
+   "duration": "28:00",
+   "kind": "long"
+  },
+  {
+   "month": 6,
+   "theme": "Ấn Bảo Vệ & Nước Sự Sống Thiên Đàng",
+   "id": "XDrKyEMgwro",
+   "title": "Nước sự sống và Đức Chúa Trời Mẹ",
+   "duration": "30:00",
+   "kind": "long"
+  }
+ ]
+};
   DATA.DEFAULT_PLAN = "doctrinal";
   DATA.progressPercent = function (completed, total) {
     if (!total) return 0;

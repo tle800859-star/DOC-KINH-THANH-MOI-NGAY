@@ -1,4 +1,4 @@
-/* Đọc Kinh Thánh Mỗi Ngày v4 — 5 lộ trình gốc + bài kiểm tra; video và suy ngẫm theo lộ trình (42 video, 42 bài), trích dẫn Phan Khôi 1925. */
+/* Đọc Kinh Thánh Mỗi Ngày v5 — như v4, thêm 42 video bài giảng dài (mỗi tháng 1 video ngắn + 1 video dài) với lọc Tất cả/Ngắn/Dài. */
 (function () {
   "use strict";
   var DATA = window.BIBLE_DATA;
@@ -34,7 +34,8 @@
     highlightId: null,
     quoteTopic: "all",
     quoteSituation: "all",
-    quoteSearch: ""
+    quoteSearch: "",
+    videoFilter: "all"
   };
   function plan() { return planByCode[state.planCode]; }
   function dayId(month, day) { return "m" + month + "d" + day; }
@@ -321,24 +322,40 @@
     });
   }
   function renderVideos() {
-    var list = (DATA.VIDEOS_BY_PLAN && DATA.VIDEOS_BY_PLAN[state.planCode]) || DATA.VIDEOS || [];
+    var shorts = ((DATA.VIDEOS_BY_PLAN && DATA.VIDEOS_BY_PLAN[state.planCode]) || DATA.VIDEOS || []).map(function (v) {
+      return { month: v.month, theme: v.theme, id: v.id, title: v.title, duration: v.duration, kind: "short" };
+    });
+    var longs = ((DATA.LONG_VIDEOS_BY_PLAN && DATA.LONG_VIDEOS_BY_PLAN[state.planCode]) || []).map(function (v) {
+      return { month: v.month, theme: v.theme, id: v.id, title: v.title, duration: v.duration, kind: "long" };
+    });
+    var all = shorts.concat(longs).sort(function (a, b) {
+      return (a.month - b.month) || (a.kind === b.kind ? 0 : (a.kind === "short" ? -1 : 1));
+    });
+    var list = state.videoFilter === "all" ? all : all.filter(function (v) { return v.kind === state.videoFilter; });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-video-filter]"), function (btn) {
+      var active = btn.getAttribute("data-video-filter") === state.videoFilter;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
     var lead = $("video-lead");
-    if (lead) lead.textContent = "Đang hiện " + list.length + " video của lộ trình bạn đang chọn, theo từng tháng. Nhấn vào hình để phát (video chỉ tải khi bạn nhấn).";
-    $("video-grid").innerHTML = list.map(function (v) {
+    if (lead) lead.textContent = "Đang hiện " + list.length + " video của lộ trình bạn đang chọn (" + shorts.length + " video ngắn, " + longs.length + " video bài giảng dài), theo từng tháng. Nhấn vào hình để phát (video chỉ tải khi bạn nhấn).";
+    $("video-grid").innerHTML = list.map(function (v, i) {
+      var kindLabel = v.kind === "long" ? "Dài" : "Ngắn";
       return '<article class="video-card">' +
-        '<button type="button" class="video-thumb" data-video="' + esc(v.id) + '" aria-label="Phát video Tháng ' + v.month + ": " + esc(v.title) + '">' +
+        '<button type="button" class="video-thumb" data-video="' + esc(v.id) + '" data-frame="frame-' + i + '" aria-label="Phát video ' + kindLabel.toLowerCase() + ' Tháng ' + v.month + ": " + esc(v.title) + '">' +
         '<img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" loading="lazy">' +
         '<span class="video-play" aria-hidden="true">▶</span>' +
+        '<span class="video-kind video-kind-' + v.kind + '">' + kindLabel + "</span>" +
         (v.duration ? '<span class="video-duration">' + esc(v.duration) + "</span>" : "") +
         "</button>" +
-        '<div class="video-meta"><p class="video-month">Tháng ' + v.month + (v.theme ? " · " + esc(v.theme) : "") + "</p>" +
+        '<div class="video-meta"><p class="video-month">Tháng ' + v.month + " · " + kindLabel + (v.duration ? " · " + esc(v.duration) : "") + (v.theme ? " · " + esc(v.theme) : "") + "</p>" +
         "<h3>" + esc(v.title) + "</h3></div>" +
-        '<div class="video-frame" id="frame-' + esc(v.id) + '"></div></article>';
+        '<div class="video-frame" id="frame-' + i + '"></div></article>';
     }).join("");
     Array.prototype.forEach.call($("video-grid").querySelectorAll("[data-video]"), function (btn) {
       btn.addEventListener("click", function () {
         var id = btn.getAttribute("data-video");
-        $("frame-" + id).innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1" title="Video YouTube" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+        $(btn.getAttribute("data-frame")).innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1" title="Video YouTube" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
         btn.hidden = true;
       });
     });
@@ -460,6 +477,9 @@
   $("quote-topic-filter").addEventListener("change", function () { state.quoteTopic = this.value; renderQuotes(); });
   $("quote-situation-filter").addEventListener("change", function () { state.quoteSituation = this.value; renderQuotes(); });
   $("quote-search").addEventListener("input", function () { state.quoteSearch = this.value; renderQuotes(); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-video-filter]"), function (btn) {
+    btn.addEventListener("click", function () { state.videoFilter = btn.getAttribute("data-video-filter"); renderVideos(); });
+  });
   $("quote-form").addEventListener("submit", function (e) {
     e.preventDefault();
     var arr = storeGet("personal_quotes", []);
