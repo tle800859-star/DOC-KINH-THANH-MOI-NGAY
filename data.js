@@ -1,7 +1,8 @@
-/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.1.
+/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.2.
    5 lộ trình, ngân hàng bài kiểm tra, suy ngẫm, trích dẫn và 42 video ngắn giữ nguyên văn từ v4.
    v5 thêm: 42 video bài giảng dài (mỗi lộ trình/tháng một video dài bên cạnh video ngắn).
-   v5.1 sửa: thay 12 video đã hỏng (hình thu nhỏ xám) — 2 video ngắn Lộ Trình 2 Tháng 2–3, 3 video ngắn Lộ Trình 4, 4 video ngắn Lộ Trình 5, 3 video dài (Lộ Trình 2 Tháng 6, Lộ Trình 3 Tháng 3, Lộ Trình 5 Tháng 5). */
+   v5.1 sửa: thay 12 video đã hỏng (hình thu nhỏ xám) — 2 video ngắn Lộ Trình 2 Tháng 2–3, 3 video ngắn Lộ Trình 4, 4 video ngắn Lộ Trình 5, 3 video dài (Lộ Trình 2 Tháng 6, Lộ Trình 3 Tháng 3, Lộ Trình 5 Tháng 5).
+   v5.2 bổ sung trích dẫn: gắn 133 nhãn chéo chủ đề/tình trạng vào câu sẵn có và thêm 2 câu Phan Khôi 1925 (Giê-rê-mi 6:14; Xuất Ê-díp-tô Ký 20:10), tổng 109 câu, để mọi tổ hợp 10 chủ đề × 8 tình trạng đều có câu. */
 (function (global) {
   "use strict";
   var DATA = {
@@ -5224,7 +5225,11 @@
    "topics": [
     "Đức tin"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin",
+    "Nản lòng, mất hy vọng",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "Hê-bơ-rơ 11:6",
@@ -5232,7 +5237,9 @@
    "topics": [
     "Đức tin"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "Rô-ma 10:17",
@@ -5241,7 +5248,8 @@
     "Đức tin"
    ],
    "situations": [
-    "Yếu đức tin"
+    "Yếu đức tin",
+    "Gặp tiên tri giả, giáo lý sai"
    ]
   },
   {
@@ -5250,7 +5258,10 @@
    "topics": [
     "Đức tin"
    ],
-   "situations": []
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "Ga-la-ti 2:20",
@@ -5258,7 +5269,10 @@
    "topics": [
     "Đức tin"
    ],
-   "situations": []
+   "situations": [
+    "Bị áp lực, bắt bớ",
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "I Giăng 5:4",
@@ -5266,7 +5280,10 @@
    "topics": [
     "Đức tin"
    ],
-   "situations": []
+   "situations": [
+    "Bị áp lực, bắt bớ",
+    "Khó khăn, hoạn nạn"
+   ]
   },
   {
    "reference": "Giăng 14:27",
@@ -5275,7 +5292,9 @@
     "Bình an"
    ],
    "situations": [
-    "Lo sợ, bất an"
+    "Lo sợ, bất an",
+    "Khó khăn, hoạn nạn",
+    "Muốn bỏ nhóm/bỏ Chúa"
    ]
   },
   {
@@ -5284,7 +5303,9 @@
    "topics": [
     "Bình an"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Ê-sai 26:3",
@@ -5292,7 +5313,10 @@
    "topics": [
     "Bình an"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin",
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "Thi-thiên 29:11",
@@ -5300,7 +5324,10 @@
    "topics": [
     "Bình an"
    ],
-   "situations": []
+   "situations": [
+    "Bị áp lực, bắt bớ",
+    "Khó khăn, hoạn nạn"
+   ]
   },
   {
    "reference": "Cô-lô-se 3:15",
@@ -5308,7 +5335,10 @@
    "topics": [
     "Bình an"
    ],
-   "situations": []
+   "situations": [
+    "Gia đình",
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "Dân-số Ký 6:26",
@@ -5316,7 +5346,9 @@
    "topics": [
     "Bình an"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "Rô-ma 15:13",
@@ -5324,7 +5356,10 @@
    "topics": [
     "Hy vọng"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Giê-rê-mi 29:11",
@@ -5332,7 +5367,11 @@
    "topics": [
     "Hy vọng"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Khó khăn, hoạn nạn",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "Hê-bơ-rơ 6:19",
@@ -5340,7 +5379,9 @@
    "topics": [
     "Hy vọng"
    ],
-   "situations": []
+   "situations": [
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "I Phi-e-rơ 1:3",
@@ -5348,7 +5389,9 @@
    "topics": [
     "Hy vọng"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "Thi-thiên 39:7",
@@ -5356,7 +5399,9 @@
    "topics": [
     "Hy vọng"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Rô-ma 8:25",
@@ -5364,7 +5409,11 @@
    "topics": [
     "Hy vọng"
    ],
-   "situations": []
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "I Giăng 4:8",
@@ -5372,7 +5421,10 @@
    "topics": [
     "Tình yêu thương"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "I Giăng 4:19",
@@ -5380,7 +5432,10 @@
    "topics": [
     "Tình yêu thương"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Giăng 13:34",
@@ -5388,7 +5443,10 @@
    "topics": [
     "Tình yêu thương"
    ],
-   "situations": []
+   "situations": [
+    "Gia đình",
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "I Cô-rinh-tô 13:13",
@@ -5396,7 +5454,9 @@
    "topics": [
     "Tình yêu thương"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "Rô-ma 5:8",
@@ -5404,7 +5464,10 @@
    "topics": [
     "Tình yêu thương"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Khó khăn, hoạn nạn"
+   ]
   },
   {
    "reference": "Giăng 15:13",
@@ -5412,7 +5475,9 @@
    "topics": [
     "Tình yêu thương"
    ],
-   "situations": []
+   "situations": [
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "Phi-líp 4:6",
@@ -5420,7 +5485,10 @@
    "topics": [
     "Cầu nguyện"
    ],
-   "situations": []
+   "situations": [
+    "Lo sợ, bất an",
+    "Khó khăn, hoạn nạn"
+   ]
   },
   {
    "reference": "I Tê-sa-lô-ni-ca 5:17",
@@ -5428,7 +5496,10 @@
    "topics": [
     "Cầu nguyện"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Giê-rê-mi 33:3",
@@ -5436,7 +5507,10 @@
    "topics": [
     "Cầu nguyện"
    ],
-   "situations": []
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "Ma-thi-ơ 7:7",
@@ -5444,7 +5518,11 @@
    "topics": [
     "Cầu nguyện"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin",
+    "Nản lòng, mất hy vọng",
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
   },
   {
    "reference": "Gia-cơ 5:16",
@@ -5452,7 +5530,10 @@
    "topics": [
     "Cầu nguyện"
    ],
-   "situations": []
+   "situations": [
+    "Gia đình",
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "Thi-thiên 145:18",
@@ -5460,7 +5541,11 @@
    "topics": [
     "Cầu nguyện"
    ],
-   "situations": []
+   "situations": [
+    "Lo sợ, bất an",
+    "Bị áp lực, bắt bớ",
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "Sáng-thế Ký 2:3",
@@ -5468,7 +5553,9 @@
    "topics": [
     "Ngày Sa-bát"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "Xuất Ê-díp-tô Ký 20:8",
@@ -5476,7 +5563,11 @@
    "topics": [
     "Ngày Sa-bát"
    ],
-   "situations": []
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai",
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Ê-sai 58:13",
@@ -5484,7 +5575,10 @@
    "topics": [
     "Ngày Sa-bát"
    ],
-   "situations": []
+   "situations": [
+    "Bị áp lực, bắt bớ",
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "Mác 2:27",
@@ -5492,7 +5586,10 @@
    "topics": [
     "Ngày Sa-bát"
    ],
-   "situations": []
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "Lu-ca 4:16",
@@ -5500,7 +5597,9 @@
    "topics": [
     "Ngày Sa-bát"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Hê-bơ-rơ 4:9",
@@ -5508,7 +5607,11 @@
    "topics": [
     "Ngày Sa-bát"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Khó khăn, hoạn nạn",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "Xuất Ê-díp-tô Ký 12:13",
@@ -5516,7 +5619,11 @@
    "topics": [
     "Lễ Vượt Qua"
    ],
-   "situations": []
+   "situations": [
+    "Bị áp lực, bắt bớ",
+    "Lo sợ, bất an",
+    "Khó khăn, hoạn nạn"
+   ]
   },
   {
    "reference": "Xuất Ê-díp-tô Ký 12:14",
@@ -5524,7 +5631,11 @@
    "topics": [
     "Lễ Vượt Qua"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Gia đình",
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
   },
   {
    "reference": "Ma-thi-ơ 26:28",
@@ -5532,7 +5643,10 @@
    "topics": [
     "Lễ Vượt Qua"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Lu-ca 22:15",
@@ -5540,7 +5654,10 @@
    "topics": [
     "Lễ Vượt Qua"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "Giăng 6:54",
@@ -5548,7 +5665,10 @@
    "topics": [
     "Lễ Vượt Qua"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "I Cô-rinh-tô 5:7",
@@ -5556,7 +5676,10 @@
    "topics": [
     "Lễ Vượt Qua"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin",
+    "Khó khăn, hoạn nạn"
+   ]
   },
   {
    "reference": "Ga-la-ti 4:26",
@@ -5564,7 +5687,11 @@
    "topics": [
     "Đức Chúa Trời Mẹ"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Nản lòng, mất hy vọng",
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "Khải-huyền 22:17",
@@ -5572,7 +5699,12 @@
    "topics": [
     "Đức Chúa Trời Mẹ"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Yếu đức tin",
+    "Khó khăn, hoạn nạn"
+   ]
   },
   {
    "reference": "Sáng-thế Ký 1:27",
@@ -5580,7 +5712,10 @@
    "topics": [
     "Đức Chúa Trời Mẹ"
    ],
-   "situations": []
+   "situations": [
+    "Gia đình",
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Ê-sai 66:13",
@@ -5588,7 +5723,11 @@
    "topics": [
     "Đức Chúa Trời Mẹ"
    ],
-   "situations": []
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Lo sợ, bất an",
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "Sáng-thế Ký 3:20",
@@ -5604,7 +5743,10 @@
    "topics": [
     "Đức Chúa Trời Mẹ"
    ],
-   "situations": []
+   "situations": [
+    "Lo sợ, bất an",
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
   },
   {
    "reference": "Châm-ngôn 1:7",
@@ -5612,7 +5754,10 @@
    "topics": [
     "Sự khôn ngoan"
    ],
-   "situations": []
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai",
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "Châm-ngôn 3:5",
@@ -5620,7 +5765,11 @@
    "topics": [
     "Sự khôn ngoan"
    ],
-   "situations": []
+   "situations": [
+    "Lo sợ, bất an",
+    "Yếu đức tin",
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "Châm-ngôn 9:10",
@@ -5637,7 +5786,8 @@
     "Sự khôn ngoan"
    ],
    "situations": [
-    "Yếu đức tin"
+    "Yếu đức tin",
+    "Khó khăn, hoạn nạn"
    ]
   },
   {
@@ -5646,7 +5796,11 @@
    "topics": [
     "Sự khôn ngoan"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Gia đình",
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
   },
   {
    "reference": "Thi-thiên 111:10",
@@ -5654,7 +5808,10 @@
    "topics": [
     "Sự khôn ngoan"
    ],
-   "situations": []
+   "situations": [
+    "Bị áp lực, bắt bớ",
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "Ma-thi-ơ 6:33",
@@ -5662,7 +5819,10 @@
    "topics": [
     "Nước Thiên Đàng"
    ],
-   "situations": []
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "Giăng 14:2",
@@ -5670,7 +5830,11 @@
    "topics": [
     "Nước Thiên Đàng"
    ],
-   "situations": []
+   "situations": [
+    "Nản lòng, mất hy vọng",
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Lo sợ, bất an"
+   ]
   },
   {
    "reference": "Khải-huyền 21:4",
@@ -5678,7 +5842,10 @@
    "topics": [
     "Nước Thiên Đàng"
    ],
-   "situations": []
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Nản lòng, mất hy vọng"
+   ]
   },
   {
    "reference": "Ma-thi-ơ 5:3",
@@ -5686,7 +5853,9 @@
    "topics": [
     "Nước Thiên Đàng"
    ],
-   "situations": []
+   "situations": [
+    "Yếu đức tin"
+   ]
   },
   {
    "reference": "Phi-líp 3:20",
@@ -5694,7 +5863,10 @@
    "topics": [
     "Nước Thiên Đàng"
    ],
-   "situations": []
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Bị áp lực, bắt bớ"
+   ]
   },
   {
    "reference": "Ma-thi-ơ 25:34",
@@ -5702,7 +5874,9 @@
    "topics": [
     "Nước Thiên Đàng"
    ],
-   "situations": []
+   "situations": [
+    "Gia đình"
+   ]
   },
   {
    "reference": "Mác 9:23-24",
@@ -5723,7 +5897,9 @@
   {
    "reference": "Hê-bơ-rơ 10:35",
    "text": "Vậy chớ bỏ lòng dạn-dĩ mình, vốn có một phần thưởng lớn đã để dành cho.",
-   "topics": [],
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
    "situations": [
     "Yếu đức tin"
    ]
@@ -5731,7 +5907,11 @@
   {
    "reference": "Ma-thi-ơ 5:10-12",
    "text": "Phước cho những kẻ chịu bắt-bớ vì sự công-bình, vì nước thiên-đàng là của những kẻ ấy! Khi nào vì cớ ta mà người ta mắng-nhiếc, bắt-bớ, và lấy mọi điều dữ nói vu cho các ngươi, thì các ngươi sẽ được phước. Hãy vui-vẻ, và nức lòng mừng-rỡ, vì phần thưởng các ngươi ở trên trời sẽ lớn lắm; bởi vì người ta cũng từng bắt-bớ các đấng tiên-tri trước các ngươi như vậy.",
-   "topics": [],
+   "topics": [
+    "Hy vọng",
+    "Nước Thiên Đàng",
+    "Ngày Sa-bát"
+   ],
    "situations": [
     "Bị áp lực, bắt bớ"
    ]
@@ -5747,7 +5927,10 @@
   {
    "reference": "Ê-sai 41:10",
    "text": "Đừng sợ, vì ta ở với ngươi; chớ kinh-khiếp, vì ta là Đức Chúa Trời ngươi! Ta sẽ bổ sức cho ngươi; phải, ta sẽ giúp-đỡ ngươi, lấy tay hữu công-bình ta mà nâng-đỡ ngươi.",
-   "topics": [],
+   "topics": [
+    "Bình an",
+    "Tình yêu thương"
+   ],
    "situations": [
     "Bị áp lực, bắt bớ",
     "Lo sợ, bất an"
@@ -5788,7 +5971,9 @@
   {
    "reference": "Thi-thiên 23:4",
    "text": "Dầu khi tôi đi trong trũng bóng chết, Tôi sẽ chẳng sợ tai-họa nào; vì Chúa ở cùng tôi: Cây trượng và cây gậy của Chúa an-ủi tôi.",
-   "topics": [],
+   "topics": [
+    "Tình yêu thương"
+   ],
    "situations": [
     "Khó khăn, hoạn nạn"
    ]
@@ -5796,7 +5981,9 @@
   {
    "reference": "Gia-cơ 1:2-4",
    "text": "Hỡi anh em, hãy coi sự thử-thách trăm bề thoạt đến cho anh em như là điều vui-mừng trọn-vẹn, vì biết rằng sự thử-thách đức-tin anh em sanh ra sự nhịn-nhục. Nhưng sự nhịn-nhục phải làm trọn việc nó, hầu cho chính mình anh em cũng trọn-lành toàn-vẹn, không thiếu-thốn chút nào.",
-   "topics": [],
+   "topics": [
+    "Sự khôn ngoan"
+   ],
    "situations": [
     "Khó khăn, hoạn nạn"
    ]
@@ -5885,7 +6072,9 @@
   {
    "reference": "Châm-ngôn 3:24-26",
    "text": "Khi con nằm, chẳng có điều sợ-hãi; Phải, con sẽ nằm được ngủ ngon giấc. Chớ sợ sự kinh-khiếp xảy đến thình-lình, Cũng đừng kinh-hãi lúc sự tàn-hại giáng trên kẻ ác; Vì Đức Giê-hô-va là nơi nương-cậy của con, Ngài sẽ gìn-giữ chân con khỏi mắc bẫy.",
-   "topics": [],
+   "topics": [
+    "Sự khôn ngoan"
+   ],
    "situations": [
     "Lo sợ, bất an"
    ]
@@ -5893,7 +6082,9 @@
   {
    "reference": "Giăng 6:68-69",
    "text": "Si-môn Phi-e-rơ thưa rằng: Lạy Chúa, chúng tôi đi theo ai? Chúa có những lời của sự sống đời đời; chúng tôi đã tin, và nhận biết rằng Chúa là Đấng Thánh của Đức Chúa Trời.",
-   "topics": [],
+   "topics": [
+    "Đức tin"
+   ],
    "situations": [
     "Muốn bỏ nhóm/bỏ Chúa"
    ]
@@ -5925,7 +6116,9 @@
   {
    "reference": "I Ti-mô-thê 5:8",
    "text": "Ví bằng có ai không săn-sóc đến bà-con mình, nhứt là không săn-sóc đến người nhà mình, ấy là người chối bỏ đức tin, lại xấu hơn người không tin nữa.",
-   "topics": [],
+   "topics": [
+    "Đức tin"
+   ],
    "situations": [
     "Gia đình"
    ]
@@ -5957,7 +6150,9 @@
   {
    "reference": "Ê-phê-sô 6:1-4",
    "text": "Hỡi kẻ làm con-cái, hãy vâng-phục cha mẹ mình trong Chúa, vì điều đó là phải lắm. Hãy tôn-kính cha mẹ ngươi (ấy là điều-răn thứ nhứt, có một lời hứa nối theo), hầu cho ngươi được phước và sống lâu trên đất. Hỡi các người làm cha, chớ chọc cho con-cái mình giận-dữ, hãy dùng sự sửa-phạt khuyên-bảo của Chúa mà nuôi-nấng chúng nó.",
-   "topics": [],
+   "topics": [
+    "Hy vọng"
+   ],
    "situations": [
     "Gia đình"
    ]
@@ -6029,7 +6224,9 @@
   {
    "reference": "Ma-thi-ơ 24:24",
    "text": "Vì nhiều christ giả và tiên-tri giả sẽ dấy lên, làm những dấu lớn, phép lạ, nếu có thể được thì họ cũng đến dỗ-dành chính những người được chọn.",
-   "topics": [],
+   "topics": [
+    "Nước Thiên Đàng"
+   ],
    "situations": [
     "Gặp tiên tri giả, giáo lý sai"
    ]
@@ -6045,7 +6242,9 @@
   {
    "reference": "I Giăng 4:1",
    "text": "Hỡi kẻ rất yêu-dấu, chớ tin-cậy mọi thần, nhưng hãy thử cho biết các thần có phải đến bởi Đức Chúa Trời chăng; vì có nhiều tiên-tri giả đã hiện ra trong thiên-hạ.",
-   "topics": [],
+   "topics": [
+    "Tình yêu thương"
+   ],
    "situations": [
     "Gặp tiên tri giả, giáo lý sai"
    ]
@@ -6061,7 +6260,9 @@
   {
    "reference": "Giê-rê-mi 23:16",
    "text": "Đức Giê-hô-va vạn-quân phán như vầy: Chớ nghe những lời của các tiên-tri nói tiên-tri với các ngươi. Chúng nó dạy cho các ngươi sự hư-không, và nói sự hiện-thấy bởi lòng mình, chẳng phải bởi miệng Đức Giê-hô-va.",
-   "topics": [],
+   "topics": [
+    "Hy vọng"
+   ],
    "situations": [
     "Gặp tiên tri giả, giáo lý sai"
    ]
@@ -6080,6 +6281,26 @@
    "topics": [],
    "situations": [
     "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Giê-rê-mi 6:14",
+   "text": "Họ rịt vít-thương cho dân ta cách sơ-sài mà rằng: Bình-an! Bình-an! mà không bình-an chi hết.",
+   "topics": [
+    "Bình an"
+   ],
+   "situations": [
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Xuất Ê-díp-tô Ký 20:10",
+   "text": "nhưng ngày thứ bảy là ngày nghỉ của Giê-hô-va Đức Chúa Trời ngươi: trong ngày đó, ngươi, con trai, con gái, tôi trai tớ gái, súc-vật của ngươi, hoặc khách ngoại-bang ở trong nhà ngươi, đều chớ làm công-việc chi hết;",
+   "topics": [
+    "Ngày Sa-bát"
+   ],
+   "situations": [
+    "Gia đình"
    ]
   }
  ],
