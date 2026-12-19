@@ -1,4 +1,16 @@
-# Đọc Kinh Thánh Mỗi Ngày — Bản v5.6 (thêm 84 video Giảng đạo)
+# Đọc Kinh Thánh Mỗi Ngày — Bản v5.7 (tối ưu tìm kiếm Google / SEO)
+
+Bản v5.7 **giữ nguyên toàn bộ nội dung và tính năng v5.6** (5 lộ trình, bài kiểm tra, 42 bài suy ngẫm, 168 video, 120 trích dẫn), chỉ tối ưu để Google tìm thấy trang: thêm `robots.txt` và `sitemap.xml`, thẻ canonical chỉ về địa chỉ chính https://doc-kinh-thanh-moi-ngay.vercel.app/ (tránh Google nhầm với địa chỉ -g4z3), thẻ chia sẻ Open Graph/Twitter, dữ liệu cấu trúc JSON-LD (WebSite/WebApplication), `meta robots index, follow`, `theme-color` và tiêu đề/mô tả giàu từ khóa tự nhiên (đọc Kinh Thánh mỗi ngày, lộ trình đọc Kinh Thánh, WATV). Không thay đổi nội dung hiển thị.
+
+## Đưa trang lên Google (Google Search Console)
+
+1. Tải bản v5.7 lên GitHub như mục "Cách đưa lên Vercel" bên dưới (nay có **7 file**, thêm `robots.txt` và `sitemap.xml`), chờ Vercel triển khai **Ready**.
+2. Kiểm tra mở được: https://doc-kinh-thanh-moi-ngay.vercel.app/robots.txt và https://doc-kinh-thanh-moi-ngay.vercel.app/sitemap.xml
+3. Vào https://search.google.com/search-console , đăng nhập tài khoản Google, chọn **Thêm tài sản (Add property)** → **Tiền tố URL (URL prefix)** → nhập `https://doc-kinh-thanh-moi-ngay.vercel.app/` → **Tiếp tục**.
+4. Xác minh quyền sở hữu bằng cách **Thẻ HTML (HTML tag)**: Google đưa một thẻ `<meta name="google-site-verification" ...>` — thẻ này cần được dán vào phần `<head>` của `index.html` rồi tải lại file lên GitHub, chờ Vercel Ready, rồi mới nhấn **Xác minh (Verify)**. (Không gửi mã xác minh qua chat công khai; chỉ dán vào file trang của mình.)
+5. Sau khi xác minh, vào mục **Sơ đồ trang web (Sitemaps)** ở cột trái, nhập `sitemap.xml` rồi nhấn **Gửi (Submit)**.
+6. Vào **Kiểm tra URL (URL Inspection)**, dán địa chỉ trang chính, nhấn **Yêu cầu lập chỉ mục (Request indexing)**.
+7. Google thường cần vài ngày đến vài tuần để đưa trang vào kết quả tìm kiếm; thứ hạng phụ thuộc nội dung và mức độ liên quan, không đảm bảo lên top ngay. Chia sẻ địa chỉ chính (không đuôi -g4z3) khi giới thiệu trang để Google dồn tín hiệu về một địa chỉ.
 
 Bản v5.6 **giữ nguyên toàn bộ v5.5** (5 lộ trình, bài kiểm tra, 42 bài suy ngẫm, 42 video ngắn, 42 video bài giảng dài, 120 trích dẫn), chỉ thêm **84 video Giảng đạo** từ trang Thờ phượng trực tuyến (worship1.watv.org/vi/sermon): mỗi tháng của mỗi lộ trình thêm 2 video khớp chủ đề tháng — Lộ Trình 1 và 2 mỗi lộ trình 24 video, Lộ Trình 3, 4, 5 mỗi lộ trình 12 video. Mục Video có thêm nút lọc **Giảng đạo** bên cạnh **Tất cả / Ngắn / Dài**; mỗi video Giảng đạo có nhãn **Giảng đạo** kèm thời lượng, tháng, chủ đề tháng, tiêu đề, nhấn hình để phát tại chỗ và link “Xem trên trang Giảng đạo”. Tổng số video trên trang: **168**.
 
@@ -42,9 +54,9 @@ Mỗi tháng có bài kiểm tra 3 câu như bản gốc: trắc nghiệm, Đún
 
 Trang là trang tĩnh, không cần build, không cần API key.
 
-1. Giải nén file zip, bạn sẽ có đúng 5 file: `index.html`, `styles.css`, `app.js`, `data.js`, `README.md`.
+1. Giải nén file zip, bạn sẽ có đúng 7 file: `index.html`, `styles.css`, `app.js`, `data.js`, `README.md`, `robots.txt`, `sitemap.xml`.
 2. Vào kho GitHub hiện tại của trang, nhánh `main`, chọn **Add file → Upload files**.
-3. Chọn cả 5 file trên (không tải file zip, không tải cả thư mục), giữ **Commit directly to the main branch**, nhấn **Commit changes**. GitHub sẽ hỏi ghi đè các file trùng tên — cứ xác nhận.
+3. Chọn cả 7 file trên (không tải file zip, không tải cả thư mục), giữ **Commit directly to the main branch**, nhấn **Commit changes**. GitHub sẽ hỏi ghi đè các file trùng tên — cứ xác nhận.
 4. Cả hai địa chỉ Vercel tự triển khai bản mới (Framework Preset: Other, các ô Build/Output/Install để trống như đã cài). Vào Vercel → **Deployments**, chờ bản mới nhất hiện **Ready**.
 5. Mở lại địa chỉ trang, nhấn **Ctrl + F5** nếu vẫn thấy bản cũ.
 
