@@ -1,8 +1,10 @@
-/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.2.
+/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.4.
    5 lộ trình, ngân hàng bài kiểm tra, suy ngẫm, trích dẫn và 42 video ngắn giữ nguyên văn từ v4.
    v5 thêm: 42 video bài giảng dài (mỗi lộ trình/tháng một video dài bên cạnh video ngắn).
    v5.1 sửa: thay 12 video đã hỏng (hình thu nhỏ xám) — 2 video ngắn Lộ Trình 2 Tháng 2–3, 3 video ngắn Lộ Trình 4, 4 video ngắn Lộ Trình 5, 3 video dài (Lộ Trình 2 Tháng 6, Lộ Trình 3 Tháng 3, Lộ Trình 5 Tháng 5).
-   v5.2 bổ sung trích dẫn: gắn 133 nhãn chéo chủ đề/tình trạng vào câu sẵn có và thêm 2 câu Phan Khôi 1925 (Giê-rê-mi 6:14; Xuất Ê-díp-tô Ký 20:10), tổng 109 câu, để mọi tổ hợp 10 chủ đề × 8 tình trạng đều có câu. */
+   v5.2 bổ sung trích dẫn: gắn 133 nhãn chéo chủ đề/tình trạng vào câu sẵn có và thêm 2 câu Phan Khôi 1925 (Giê-rê-mi 6:14; Xuất Ê-díp-tô Ký 20:10), tổng 109 câu, để mọi tổ hợp 10 chủ đề × 8 tình trạng đều có câu.
+   v5.3 thêm chủ đề trích dẫn "Muối và sự sáng" với 6 câu Phan Khôi 1925 (Ma-thi-ơ 5:13, 5:14, 5:16; Giăng 8:12; I Phi-e-rơ 2:9; Ê-sai 60:1), tổng 115 câu, 11 chủ đề, mọi tổ hợp 11 × 8 đều có câu.
+   v5.4 bổ sung chủ đề "Muối và sự sáng": gộp Ma-thi-ơ 5:13, 5:14, 5:16 thành đoạn 5:13-16 và thêm 7 đoạn Phan Khôi 1925 do người dùng gửi (Rô-ma 12:1-2; I Cô-rinh-tô 6:15-20; Hê-bơ-rơ 12:14-17; Hê-bơ-rơ 13:4; Ê-phê-sô 4:17-24; Ê-phê-sô 5:1-5; Rô-ma 15:2, 4), tổng 120 câu, chủ đề có 11 đoạn, mọi tổ hợp 11 × 8 đều có câu. */
 (function (global) {
   "use strict";
   var DATA = {
@@ -6302,6 +6304,132 @@
    "situations": [
     "Gia đình"
    ]
+  },
+  {
+   "reference": "Ma-thi-ơ 5:13-16",
+   "text": "Các ngươi là muối của đất; song nếu mất mặn đi, thì sẽ lấy giống chi mà làm cho mặn lại? Muối ấy không dùng chi được nữa, chỉ phải quăng ra ngoài và bị người ta đạp dưới chân. Các ngươi là sự sáng của thế-gian; một cái thành ở trên núi thì không khi nào bị khuất được: Cũng không ai thắp đèn mà để dưới cái thùng, song người ta để trên chân-đèn, thì nó soi sáng mọi người ở trong nhà. Sự sáng các ngươi hãy soi trước mặt người ta như vậy, đặng họ thấy những việc lành của các ngươi, và ngợi-khen Cha các ngươi ở trên trời.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Yếu đức tin",
+    "Bị áp lực, bắt bớ",
+    "Khó khăn, hoạn nạn",
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Giăng 8:12",
+   "text": "Đức Chúa Jêsus lại cất tiếng phán cùng chúng rằng: Ta là sự sáng của thế-gian; người nào theo ta, chẳng đi trong nơi tối-tăm, nhưng có ánh sáng của sự sống.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Yếu đức tin",
+    "Nản lòng, mất hy vọng",
+    "Lo sợ, bất an"
+   ]
+  },
+  {
+   "reference": "I Phi-e-rơ 2:9",
+   "text": "Nhưng anh em là dòng-giống được lựa-chọn, là chức thầy tế-lễ nhà vua, là dân thánh, là dân thuộc về Đức Chúa Trời, hầu cho anh em rao-giảng nhân-đức của Đấng đã gọi anh em ra khỏi nơi tối-tăm, đến nơi sáng-láng lạ-lùng của Ngài;",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Ê-sai 60:1",
+   "text": "Hãy dấy lên, và sáng lòe ra! Vì sự sáng ngươi đã đến, và vinh-quang Đức Giê-hô-va đã mọc lên trên ngươi.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Khó khăn, hoạn nạn",
+    "Nản lòng, mất hy vọng",
+    "Lo sợ, bất an"
+   ]
+  },
+  {
+   "reference": "Rô-ma 12:1-2",
+   "text": "Vậy, hỡi anh em, tôi lấy sự thương-xót của Đức Chúa Trời khuyên anh em dâng thân-thể mình làm của-lễ sống và thánh, đẹp lòng Đức Chúa Trời, ấy là sự thờ-phượng phải lẽ của anh em. Đừng làm theo đời nầy, nhưng hãy biến-hóa bởi sự đổi mới của tâm-thần mình, để thử cho biết ý-muốn tốt-lành, đẹp lòng và trọn-vẹn của Đức Chúa Trời là thể nào.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Yếu đức tin",
+    "Muốn bỏ nhóm/bỏ Chúa"
+   ]
+  },
+  {
+   "reference": "I Cô-rinh-tô 6:15-20",
+   "text": "Anh em há chẳng biết thân-thể mình là chi-thể của Đấng Christ sao? Vậy thì mình có nên lấy chi-thể của Đấng Christ mà làm thành chi-thể của điếm-đĩ chăng? Đức Chúa Trời nào nỡ vậy! Anh em há chẳng biết người nào kết-hiệp với điếm-đĩ, thì trở nên một xác với nó sao? Vì có chép rằng: Hai người sẽ đồng nên một thịt. Còn ai kết-hiệp với Chúa thì trở nên một tánh thiêng-liêng cùng Ngài. Hãy tránh sự dâm-dục. Mặc dầu người ta phạm tội gì, tội ấy còn là ngoài thân-thể; nhưng kẻ buông mình vào sự dâm-dục, thì phạm đến chính thân-thể mình. Anh em há chẳng biết rằng thân-thể mình là đền-thờ của Đức Thánh-Linh đang ngự trong anh em, là Đấng mà anh em đã nhận bởi Đức Chúa Trời, và anh em chẳng phải thuộc về chính mình sao? Vì chưng anh em đã được chuộc bằng giá cao rồi. Vậy, hãy lấy thân-thể mình làm sáng danh Đức Chúa Trời.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Yếu đức tin",
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Hê-bơ-rơ 12:14-17",
+   "text": "Hãy cầu sự bình-an với mọi người, cùng tìm theo sự nên thánh, vì nếu không nên thánh thì chẳng ai được thấy Đức Chúa Trời. Khá coi chừng kẻo có kẻ trật phần ân-điển của Đức Chúa Trời, kẻo rễ đắng châm ra, có thể ngăn-trở và làm ô-uế phần nhiều trong anh em chăng. Hãy coi chừng, cho trong anh em chớ có ai gian-dâm, cũng đừng có ai khinh-lờn như Ê-sau, chỉ vì một món ăn mà bán quyền con trưởng. Thật vậy, anh em biết rằng đến sau, người muốn cha mình chúc phước cho, thì lại bị bỏ; vì dẫu người khóc-lóc cầu-xin, cũng chẳng đổi được ý cha mình đã định rồi.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Hê-bơ-rơ 13:4",
+   "text": "Mọi người phải kính-trọng sự hôn-nhân, chốn khuê-phòng chớ có ô-uế, vì Đức Chúa Trời sẽ đoán-phạt kẻ dâm-dục cùng kẻ phạm tội ngoại-tình.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Ê-phê-sô 4:17-24",
+   "text": "Vậy, nầy là điều tôi nói và điều tôi nhân danh Chúa mà rao ra: ấy là anh em chớ nên ăn-ở như người ngoại-đạo nữa, họ theo sự hư-không của ý-tưởng mình, bởi sự ngu-muội ở trong họ, và vì lòng họ cứng-cỏi nên trí-khôn tối-tăm, xa cách sự sống của Đức Chúa Trời. Họ đã mất cả sự cảm-biết, đành bỏ mình trong một đời buông-lung, đem lòng mê-đắm không biết chán mà phạm hết mọi điều ô-uế. Nhưng anh em học cho biết Đấng Christ thì chẳng phải như vậy, vì anh em đã nghe đạo Ngài, và được dạy-dỗ trong Ngài (y theo lẽ thật trong Đức Chúa Jêsus) rằng anh em phải bỏ cách ăn nết ở ngày trước, thoát lốt người cũ là người bị hư-hỏng bởi tư-dục dỗ-dành, mà phải làm nên mới trong tâm-chí mình, và mặc lấy người mới, tức là người đã được dựng nên giống như Đức Chúa Trời, trong sự công-bình và sự thánh-sạch của lẽ thật.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Muốn bỏ nhóm/bỏ Chúa",
+    "Gặp tiên tri giả, giáo lý sai"
+   ]
+  },
+  {
+   "reference": "Ê-phê-sô 5:1-5",
+   "text": "Vậy anh em hãy trở nên kẻ bắt chước Đức Chúa Trời như con-cái rất yêu-dấu của Ngài; hãy bước đi trong sự yêu-thương, cũng như Đấng Christ đã yêu-thương anh em, và vì chúng ta phó chính mình Ngài cho Đức Chúa Trời làm của dâng và của tế-lễ, như một thức hương có mùi thơm. Phàm những sự gian-dâm, hoặc sự ô-uế, hoặc sự tham-lam, cũng chớ nên nói đến giữa anh em, theo như cách xứng-đáng cho các thánh-đồ. Chớ nói lời tục-tỉu, chớ giễu-cợt, chớ giả-ngộ tầm-phào, là những điều không đáng, nhưng thà cảm-tạ ơn Chúa thì hơn. Vì anh em phải biết rõ rằng kẻ gian-dâm, ô-uế, tham-lam, tức là kẻ thờ hình-tượng, không một kẻ nào được dự phần kế-nghiệp của nước Đấng Christ và Đức Chúa Trời.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Yếu đức tin",
+    "Gia đình"
+   ]
+  },
+  {
+   "reference": "Rô-ma 15:2, 4",
+   "text": "Mỗi người trong chúng ta nên làm đẹp lòng kẻ lân-cận mình, đặng làm điều ích và nên gương tốt… Vả, mọi sự đã chép từ xưa đều để dạy-dỗ chúng ta, hầu cho bởi sự nhịn-nhục và sự yên-ủi của Kinh-thánh dạy mà chúng ta được sự trông-cậy.",
+   "topics": [
+    "Muối và sự sáng"
+   ],
+   "situations": [
+    "Yếu đức tin",
+    "Khó khăn, hoạn nạn",
+    "Nản lòng, mất hy vọng"
+   ]
   }
  ],
  "QUOTE_TOPICS": [
@@ -6314,6 +6442,7 @@
   "Lễ Vượt Qua",
   "Đức Chúa Trời Mẹ",
   "Sự khôn ngoan",
+  "Muối và sự sáng",
   "Nước Thiên Đàng"
  ],
  "QUOTE_SITUATIONS": [
