@@ -1,4 +1,5 @@
-/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.4.
+/* Dữ liệu "Đọc Kinh Thánh Mỗi Ngày" v5.5.
+   v5.5 đổi tên nhãn tình trạng trích dẫn thành "Muốn bỏ nhóm/bỏ Đức Chúa Trời"; nội dung còn lại giữ nguyên v5.4.
    5 lộ trình, ngân hàng bài kiểm tra, suy ngẫm, trích dẫn và 42 video ngắn giữ nguyên văn từ v4.
    v5 thêm: 42 video bài giảng dài (mỗi lộ trình/tháng một video dài bên cạnh video ngắn).
    v5.1 sửa: thay 12 video đã hỏng (hình thu nhỏ xám) — 2 video ngắn Lộ Trình 2 Tháng 2–3, 3 video ngắn Lộ Trình 4, 4 video ngắn Lộ Trình 5, 3 video dài (Lộ Trình 2 Tháng 6, Lộ Trình 3 Tháng 3, Lộ Trình 5 Tháng 5).
@@ -5240,7 +5241,7 @@
     "Đức tin"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5296,7 +5297,7 @@
    "situations": [
     "Lo sợ, bất an",
     "Khó khăn, hoạn nạn",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5339,7 +5340,7 @@
    ],
    "situations": [
     "Gia đình",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5392,7 +5393,7 @@
     "Hy vọng"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5413,7 +5414,7 @@
    ],
    "situations": [
     "Khó khăn, hoạn nạn",
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Bị áp lực, bắt bớ"
    ]
   },
@@ -5435,7 +5436,7 @@
     "Tình yêu thương"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Yếu đức tin"
    ]
   },
@@ -5447,7 +5448,7 @@
    ],
    "situations": [
     "Gia đình",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5499,7 +5500,7 @@
     "Cầu nguyện"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Yếu đức tin"
    ]
   },
@@ -5546,7 +5547,7 @@
    "situations": [
     "Lo sợ, bất an",
     "Bị áp lực, bắt bớ",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5567,7 +5568,7 @@
    ],
    "situations": [
     "Gặp tiên tri giả, giáo lý sai",
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Yếu đức tin"
    ]
   },
@@ -5579,7 +5580,7 @@
    ],
    "situations": [
     "Bị áp lực, bắt bớ",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5634,7 +5635,7 @@
     "Lễ Vượt Qua"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Gia đình",
     "Gặp tiên tri giả, giáo lý sai"
    ]
@@ -5657,7 +5658,7 @@
     "Lễ Vượt Qua"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Bị áp lực, bắt bớ"
    ]
   },
@@ -5690,7 +5691,7 @@
     "Đức Chúa Trời Mẹ"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Nản lòng, mất hy vọng",
     "Bị áp lực, bắt bớ"
    ]
@@ -5703,7 +5704,7 @@
    ],
    "situations": [
     "Nản lòng, mất hy vọng",
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Yếu đức tin",
     "Khó khăn, hoạn nạn"
    ]
@@ -5758,7 +5759,7 @@
    ],
    "situations": [
     "Gặp tiên tri giả, giáo lý sai",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5801,7 +5802,7 @@
    "situations": [
     "Nản lòng, mất hy vọng",
     "Gia đình",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -5834,7 +5835,7 @@
    ],
    "situations": [
     "Nản lòng, mất hy vọng",
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Lo sợ, bất an"
    ]
   },
@@ -5866,7 +5867,7 @@
     "Nước Thiên Đàng"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Bị áp lực, bắt bớ"
    ]
   },
@@ -6088,7 +6089,7 @@
     "Đức tin"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -6096,7 +6097,7 @@
    "text": "Hãy cầm-giữ sự làm chứng về điều trông-cậy chúng ta chẳng chuyển-lay, vì Đấng đã hứa cùng chúng ta là thành-tín. Ai nấy hãy coi-sóc nhau để khuyên-giục về lòng yêu-thương và việc tốt-lành; chớ bỏ sự nhóm lại như mấy kẻ quen làm, nhưng phải khuyên-bảo nhau, và hễ anh em thấy ngày ấy hầu gần chừng nào, thì càng phải làm như vậy chừng nấy.",
    "topics": [],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -6104,7 +6105,7 @@
    "text": "Vả, chúng nó bởi sự nhận biết Chúa và Cứu-Chúa chúng ta là Đức Chúa Jêsus-Christ, mà đã thoát khỏi sự ô-uế của thế-gian, rồi lại mắc phải và suy-phục những sự đó, thì số-phận sau-cùng của chúng nó trở xấu hơn lúc đầu. Chúng nó đã biết đường công-bình, rồi lại lui đi về lời răn thánh đã truyền cho mình, thế thì thà rằng không biết là hơn.",
    "topics": [],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -6112,7 +6113,7 @@
    "text": "Khi ấy cũng có nhiều kẻ sẽ sa vào chước cám-dỗ, phản-nghịch nhau, và ghen-ghét nhau. Nhiều tiên-tri giả sẽ nổi lên và dỗ-dành lắm kẻ. Lại vì cớ tội-ác sẽ thêm nhiều, thì lòng yêu-mến của phần nhiều người sẽ nguội lần. Nhưng kẻ nào bền chí cho đến cuối cùng, thì sẽ được cứu.",
    "topics": [],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -6315,7 +6316,7 @@
     "Yếu đức tin",
     "Bị áp lực, bắt bớ",
     "Khó khăn, hoạn nạn",
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Gia đình"
    ]
   },
@@ -6338,7 +6339,7 @@
     "Muối và sự sáng"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Gặp tiên tri giả, giáo lý sai"
    ]
   },
@@ -6362,7 +6363,7 @@
    ],
    "situations": [
     "Yếu đức tin",
-    "Muốn bỏ nhóm/bỏ Chúa"
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời"
    ]
   },
   {
@@ -6383,7 +6384,7 @@
     "Muối và sự sáng"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Gặp tiên tri giả, giáo lý sai"
    ]
   },
@@ -6404,7 +6405,7 @@
     "Muối và sự sáng"
    ],
    "situations": [
-    "Muốn bỏ nhóm/bỏ Chúa",
+    "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
     "Gặp tiên tri giả, giáo lý sai"
    ]
   },
@@ -6451,7 +6452,7 @@
   "Khó khăn, hoạn nạn",
   "Nản lòng, mất hy vọng",
   "Lo sợ, bất an",
-  "Muốn bỏ nhóm/bỏ Chúa",
+  "Muốn bỏ nhóm/bỏ Đức Chúa Trời",
   "Gia đình",
   "Gặp tiên tri giả, giáo lý sai"
  ],
