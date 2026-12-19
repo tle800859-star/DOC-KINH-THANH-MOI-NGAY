@@ -1,4 +1,4 @@
-/* Đọc Kinh Thánh Mỗi Ngày v5 — như v4, thêm 42 video bài giảng dài (mỗi tháng 1 video ngắn + 1 video dài) với lọc Tất cả/Ngắn/Dài. */
+/* Đọc Kinh Thánh Mỗi Ngày v5.6 — như v5.5, thêm 84 video Giảng đạo từ worship1.watv.org (mỗi tháng 2 video) với lọc Tất cả/Ngắn/Dài/Giảng đạo. */
 (function () {
   "use strict";
   var DATA = window.BIBLE_DATA;
@@ -328,8 +328,12 @@
     var longs = ((DATA.LONG_VIDEOS_BY_PLAN && DATA.LONG_VIDEOS_BY_PLAN[state.planCode]) || []).map(function (v) {
       return { month: v.month, theme: v.theme, id: v.id, title: v.title, duration: v.duration, kind: "long" };
     });
-    var all = shorts.concat(longs).sort(function (a, b) {
-      return (a.month - b.month) || (a.kind === b.kind ? 0 : (a.kind === "short" ? -1 : 1));
+    var sermons = ((DATA.SERMON_VIDEOS_BY_PLAN && DATA.SERMON_VIDEOS_BY_PLAN[state.planCode]) || []).map(function (v) {
+      return { month: v.month, theme: v.theme, id: v.id, title: v.title, duration: v.duration, kind: "sermon", sourceUrl: v.sourceUrl };
+    });
+    var kindOrder = { short: 0, long: 1, sermon: 2 };
+    var all = shorts.concat(longs).concat(sermons).sort(function (a, b) {
+      return (a.month - b.month) || (kindOrder[a.kind] - kindOrder[b.kind]);
     });
     var list = state.videoFilter === "all" ? all : all.filter(function (v) { return v.kind === state.videoFilter; });
     Array.prototype.forEach.call(document.querySelectorAll("[data-video-filter]"), function (btn) {
@@ -338,9 +342,9 @@
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
     var lead = $("video-lead");
-    if (lead) lead.textContent = "Đang hiện " + list.length + " video của lộ trình bạn đang chọn (" + shorts.length + " video ngắn, " + longs.length + " video bài giảng dài), theo từng tháng. Nhấn vào hình để phát (video chỉ tải khi bạn nhấn).";
+    if (lead) lead.textContent = "Đang hiện " + list.length + " video của lộ trình bạn đang chọn (" + shorts.length + " video ngắn, " + longs.length + " video bài giảng dài, " + sermons.length + " video Giảng đạo), theo từng tháng. Nhấn vào hình để phát (video chỉ tải khi bạn nhấn).";
     $("video-grid").innerHTML = list.map(function (v, i) {
-      var kindLabel = v.kind === "long" ? "Dài" : "Ngắn";
+      var kindLabel = v.kind === "long" ? "Dài" : (v.kind === "sermon" ? "Giảng đạo" : "Ngắn");
       return '<article class="video-card">' +
         '<button type="button" class="video-thumb" data-video="' + esc(v.id) + '" data-frame="frame-' + i + '" aria-label="Phát video ' + kindLabel.toLowerCase() + ' Tháng ' + v.month + ": " + esc(v.title) + '">' +
         '<img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" loading="lazy">' +
@@ -349,7 +353,7 @@
         (v.duration ? '<span class="video-duration">' + esc(v.duration) + "</span>" : "") +
         "</button>" +
         '<div class="video-meta"><p class="video-month">Tháng ' + v.month + " · " + kindLabel + (v.duration ? " · " + esc(v.duration) : "") + (v.theme ? " · " + esc(v.theme) : "") + "</p>" +
-        "<h3>" + esc(v.title) + "</h3></div>" +
+        "<h3>" + esc(v.title) + "</h3>" + (v.sourceUrl ? '<p class="video-source"><a href="' + esc(v.sourceUrl) + '" target="_blank" rel="noopener">Xem trên trang Giảng đạo</a></p>' : "") + "</div>" +
         '<div class="video-frame" id="frame-' + i + '"></div></article>';
     }).join("");
     Array.prototype.forEach.call($("video-grid").querySelectorAll("[data-video]"), function (btn) {

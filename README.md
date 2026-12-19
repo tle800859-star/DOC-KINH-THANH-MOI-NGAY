@@ -1,4 +1,6 @@
-# Đọc Kinh Thánh Mỗi Ngày — Bản v5.5 (đổi tên nhãn tình trạng)
+# Đọc Kinh Thánh Mỗi Ngày — Bản v5.6 (thêm 84 video Giảng đạo)
+
+Bản v5.6 **giữ nguyên toàn bộ v5.5** (5 lộ trình, bài kiểm tra, 42 bài suy ngẫm, 42 video ngắn, 42 video bài giảng dài, 120 trích dẫn), chỉ thêm **84 video Giảng đạo** từ trang Thờ phượng trực tuyến (worship1.watv.org/vi/sermon): mỗi tháng của mỗi lộ trình thêm 2 video khớp chủ đề tháng — Lộ Trình 1 và 2 mỗi lộ trình 24 video, Lộ Trình 3, 4, 5 mỗi lộ trình 12 video. Mục Video có thêm nút lọc **Giảng đạo** bên cạnh **Tất cả / Ngắn / Dài**; mỗi video Giảng đạo có nhãn **Giảng đạo** kèm thời lượng, tháng, chủ đề tháng, tiêu đề, nhấn hình để phát tại chỗ và link “Xem trên trang Giảng đạo”. Tổng số video trên trang: **168**.
 
 Bản v5.5 **giữ nguyên toàn bộ v5.4** (5 lộ trình, bài kiểm tra, 42 bài suy ngẫm, 84 video, 120 trích dẫn), chỉ đổi tên nhãn tình trạng **“Muốn bỏ nhóm/bỏ Đức Chúa Trời”** trong bộ lọc trích dẫn.
 
@@ -14,7 +16,8 @@ Bản v5 **giữ nguyên toàn bộ v4**: 5 lộ trình gốc, bài kiểm tra c
 
 ## Điểm mới của v5
 
-- **Video bài giảng dài (thêm 42 video, tổng 84 video):** mỗi tháng của mỗi lộ trình nay có một video ngắn như v4 và một video bài giảng dài khoảng 19–36 phút bên cạnh, đều từ kênh chính thức @wmscog_vi — Lộ Trình 1 và 2 mỗi lộ trình 12 video ngắn + 12 video dài, Lộ Trình 3, 4, 5 mỗi lộ trình 6 video ngắn + 6 video dài. Mục Video có nút lọc **Tất cả / Ngắn / Dài**; mỗi video có nhãn **Ngắn** hoặc **Dài** kèm thời lượng, ghi rõ tháng, chủ đề tháng và tiêu đề; hiện hình thu nhỏ, nhấn mới phát, và tự đổi theo lộ trình đang chọn.
+- **Video Giảng đạo (thêm 84 video ở v5.6, tổng 168 video):** như mô tả ở đầu file.
+- **Video bài giảng dài (thêm 42 video, tổng 84 video ở v5):** mỗi tháng của mỗi lộ trình nay có một video ngắn như v4 và một video bài giảng dài khoảng 19–36 phút bên cạnh, đều từ kênh chính thức @wmscog_vi — Lộ Trình 1 và 2 mỗi lộ trình 12 video ngắn + 12 video dài, Lộ Trình 3, 4, 5 mỗi lộ trình 6 video ngắn + 6 video dài. Mục Video có nút lọc **Tất cả / Ngắn / Dài**; mỗi video có nhãn **Ngắn** hoặc **Dài** kèm thời lượng, ghi rõ tháng, chủ đề tháng và tiêu đề; hiện hình thu nhỏ, nhấn mới phát, và tự đổi theo lộ trình đang chọn.
 - **Suy ngẫm theo lộ trình (42 bài):** mục Suy ngẫm tự đổi theo lộ trình đang chọn — Lộ Trình 1 và 2 mỗi lộ trình 12 bài, Lộ Trình 3, 4, 5 mỗi lộ trình 6 bài, theo chủ đề từng tháng của lộ trình đó. Mỗi bài có câu gốc chính, nội dung ngắn, câu hỏi tự xét và lời cầu nguyện kết thúc, kèm nút “Đọc bài gốc trên WATV” dẫn tới bài giảng chính thức trên watv.org. Bài của tháng hiện tại được làm nổi bật.
 - **Trích dẫn Kinh Thánh bản dịch Phan Khôi 1925 (120 câu):** các câu theo 11 chủ đề (Đức tin, Bình an, Hy vọng, Tình yêu thương, Cầu nguyện, Ngày Sa-bát, Lễ Vượt Qua, Đức Chúa Trời Mẹ, Sự khôn ngoan, Muối và sự sáng, Nước Thiên Đàng) gộp với các nhóm theo tình trạng người cần giúp (Yếu đức tin; Bị áp lực, bắt bớ; Khó khăn, hoạn nạn; Nản lòng, mất hy vọng; Lo sợ, bất an; Muốn bỏ nhóm/bỏ Đức Chúa Trời; Gia đình; Gặp tiên tri giả, giáo lý sai), đã gắn nhãn chéo để lọc kết hợp chủ đề + tình trạng luôn có câu. Có lọc theo chủ đề, lọc theo tình trạng, tìm kiếm, nút Sao chép và Chia sẻ. Câu gốc trong ngày xoay vòng qua 60 câu theo chủ đề. Vẫn thêm/xóa được trích dẫn cá nhân như trước.
 

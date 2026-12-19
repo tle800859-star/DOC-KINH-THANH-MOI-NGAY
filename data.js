@@ -7708,6 +7708,774 @@
   }
  ]
 };
+  DATA.SERMON_VIDEOS_BY_PLAN = {
+ "chronological": [
+  {
+   "month": 1,
+   "theme": "Khởi Đầu Sáng Tạo, Thời Đại Các Tổ Phụ & Đức Tin Thử Thách",
+   "id": "BCs7Cf1ug3s",
+   "title": "Ý muốn ẩn chứa trong sự quan phòng sáng tạo",
+   "duration": "29:30",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=23683"
+  },
+  {
+   "month": 1,
+   "theme": "Khởi Đầu Sáng Tạo, Thời Đại Các Tổ Phụ & Đức Tin Thử Thách",
+   "id": "Sc3yUE9RPIg",
+   "title": "Lịch sử Êđen và Đấng Cứu Chúa thời đại Đức Thánh Linh",
+   "duration": "30:20",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=18669"
+  },
+  {
+   "month": 2,
+   "theme": "Lễ Vượt Qua Giải Thoát, Xuất Ai Cập & Luật Pháp Tại Núi Si-na-i",
+   "id": "rA6m5TG4pvU",
+   "title": "Lễ Vượt Qua và điều răn của Đức Chúa Trời",
+   "duration": "28:21",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=98542"
+  },
+  {
+   "month": 2,
+   "theme": "Lễ Vượt Qua Giải Thoát, Xuất Ai Cập & Luật Pháp Tại Núi Si-na-i",
+   "id": "93mCu_nISuY",
+   "title": "Lễ Vượt Qua, phước lành của sự sống đời đời",
+   "duration": "35:23",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=149558"
+  },
+  {
+   "month": 3,
+   "theme": "40 Năm Đồng Vắng, Nhắc Lại Luật Pháp & Chiếm Đất Hứa Ca-na-an",
+   "id": "3kQmdf6mPso",
+   "title": "Con đường Nước Thiên Đàng và con đường đồng vắng II",
+   "duration": "36:38",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=10765"
+  },
+  {
+   "month": 3,
+   "theme": "40 Năm Đồng Vắng, Nhắc Lại Luật Pháp & Chiếm Đất Hứa Ca-na-an",
+   "id": "EhQEQt_L45k",
+   "title": "Đức tin và sự vâng phục",
+   "duration": "32:44",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=145055"
+  },
+  {
+   "month": 4,
+   "theme": "Thời Các Quan Xét, Tình Yêu Ru-tơ & Khởi Đầu Vương Triều Đa-vít",
+   "id": "e7wcPcoskAo",
+   "title": "Vua Đavít và giao ước mới",
+   "duration": "34:41",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=1748"
+  },
+  {
+   "month": 4,
+   "theme": "Thời Các Quan Xét, Tình Yêu Ru-tơ & Khởi Đầu Vương Triều Đa-vít",
+   "id": "EWbJsgoVLJs",
+   "title": "Vua Ðavít và Ðấng Christ An Xang Hồng",
+   "duration": "31:49",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=12548"
+  },
+  {
+   "month": 5,
+   "theme": "Đền Thờ Sô-lô-môn & Kho Tàng Thi Ca Khôn Ngoan Ca Ngợi Luật Pháp",
+   "id": "rfQHl8Id3O8",
+   "title": "Đền thờ của Đức Chúa Trời và luật lệ của Đức Chúa Trời",
+   "duration": "30:01",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=76874"
+  },
+  {
+   "month": 5,
+   "theme": "Đền Thờ Sô-lô-môn & Kho Tàng Thi Ca Khôn Ngoan Ca Ngợi Luật Pháp",
+   "id": "no0tR41_1qc",
+   "title": "Điều gì có giá trị hơn trên Nước Thiên Đàng?",
+   "duration": "30:57",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=242551"
+  },
+  {
+   "month": 6,
+   "theme": "Vương Quốc Phân Chia & Phục Hưng Lễ Vượt Qua Triệt Hạ Thần Tượng",
+   "id": "D4R8n8FkKF0",
+   "title": "Vua Asa và vua Giôsaphát",
+   "duration": "37:16",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=251945"
+  },
+  {
+   "month": 6,
+   "theme": "Vương Quốc Phân Chia & Phục Hưng Lễ Vượt Qua Triệt Hạ Thần Tượng",
+   "id": "k1vLQbCMRfY",
+   "title": "Tai vạ có một và Lễ Vượt Qua",
+   "duration": "34:49",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=10795"
+  },
+  {
+   "month": 7,
+   "theme": "Lời Tiên Tri Về Tiệc Rượu Nho Lâu Năm & Giao Ước Mới",
+   "id": "hbANHMjNEFw",
+   "title": "Giao ước mới được Ngài chép vào lòng",
+   "duration": "33:58",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=35849"
+  },
+  {
+   "month": 7,
+   "theme": "Lời Tiên Tri Về Tiệc Rượu Nho Lâu Năm & Giao Ước Mới",
+   "id": "zFhZBv1xVd4",
+   "title": "Lời tiên tri và Đức Chúa Trời",
+   "duration": "32:14",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=10116"
+  },
+  {
+   "month": 8,
+   "theme": "Trở Về Từ Ba-by-lôn, Tái Thiết Si-ôn & Lễ Lều Tạm",
+   "id": "e_W8A_fulqg",
+   "title": "Hoàn thành đền thờ Giêrusalem và Lễ Lều Tạm",
+   "duration": "28:38",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=125389"
+  },
+  {
+   "month": 8,
+   "theme": "Trở Về Từ Ba-by-lôn, Tái Thiết Si-ôn & Lễ Lều Tạm",
+   "id": "fKsXLMLd8sQ",
+   "title": "Lễ Lều Tạm và việc xây dựng đền thờ",
+   "duration": "27:39",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=52224"
+  },
+  {
+   "month": 9,
+   "theme": "Sự Giáng Sinh Của Đấng Christ & Lễ Vượt Qua Giao Ước Mới Ứng Nghiệm",
+   "id": "6OS9dxQAKpg",
+   "title": "Đấng An Xang Hồng, Chiên Lễ Vượt Qua giao ước mới",
+   "duration": "26:37",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=14937"
+  },
+  {
+   "month": 9,
+   "theme": "Sự Giáng Sinh Của Đấng Christ & Lễ Vượt Qua Giao Ước Mới Ứng Nghiệm",
+   "id": "0hYOrmErRx8",
+   "title": "Đức Chúa Jêsus Sơ Lâm và Đấng An Xang Hồng Tái Lâm",
+   "duration": "32:00",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=127257"
+  },
+  {
+   "month": 10,
+   "theme": "Lễ Ngũ Tuần Hội Thánh Sơ Khai & Hành Trình Truyền Giáo Sa-bát",
+   "id": "lBXgIEkU7F4",
+   "title": "Truyền đạo của các thánh đồ Hội Thánh sơ khai và truyền đạo của thời đại cuối cùng",
+   "duration": "30:14",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=16014"
+  },
+  {
+   "month": 10,
+   "theme": "Lễ Ngũ Tuần Hội Thánh Sơ Khai & Hành Trình Truyền Giáo Sa-bát",
+   "id": "pokHRmp6p7o",
+   "title": "Truyền đạo và công việc của Thánh Linh",
+   "duration": "34:48",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=273524"
+  },
+  {
+   "month": 11,
+   "theme": "Các Thư Tín Sứ Đồ & Lẽ Thật Tối Thượng Đức Chúa Trời Mẹ",
+   "id": "q6n-R0NdI0U",
+   "title": "Đức Chúa Trời Mẹ, lẽ thật của Kinh Thánh",
+   "duration": "27:37",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=97816"
+  },
+  {
+   "month": 11,
+   "theme": "Các Thư Tín Sứ Đồ & Lẽ Thật Tối Thượng Đức Chúa Trời Mẹ",
+   "id": "f3rR9C0OgFY",
+   "title": "Tình yêu thương của Đức Chúa Trời Mẹ",
+   "duration": "31:45",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=165868"
+  },
+  {
+   "month": 12,
+   "theme": "Tiên Tri Ngày Sau Rốt & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "JVST7QyhRNk",
+   "title": "Hội Thánh nơi Thánh Linh và Vợ Mới phán rằng “Hãy đến”",
+   "duration": "30:03",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=88497"
+  },
+  {
+   "month": 12,
+   "theme": "Tiên Tri Ngày Sau Rốt & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "3_GYkHvfg5U",
+   "title": "Hãy đến với Thánh Linh và Vợ Mới",
+   "duration": "29:42",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2873"
+  }
+ ],
+ "doctrinal": [
+  {
+   "month": 1,
+   "theme": "Đức Chúa Trời Elohim, Ngày Sa-bát & Lễ Vượt Qua Giao Ước Mới",
+   "id": "MI7_jr7MYoU",
+   "title": "Quyền năng của Đức Chúa Trời Êlôhim",
+   "duration": "31:57",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2237"
+  },
+  {
+   "month": 1,
+   "theme": "Đức Chúa Trời Elohim, Ngày Sa-bát & Lễ Vượt Qua Giao Ước Mới",
+   "id": "dBomNBJkDfk",
+   "title": "Phước lành của Đức Chúa Trời và ngày Sabát I",
+   "duration": "31:03",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=35946"
+  },
+  {
+   "month": 2,
+   "theme": "Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ Trọng Thể & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "PyUNYvXBEzQ",
+   "title": "Lễ Vượt Qua và ban Mênchixêđéc",
+   "duration": "28:37",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=545"
+  },
+  {
+   "month": 2,
+   "theme": "Lễ Vượt Qua Giải Thoát, 3 Kỳ 7 Lễ Trọng Thể & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "Z6-xyX6Z5SE",
+   "title": "Đại Lễ Chuộc Tội và ân huệ của sự chuộc tội",
+   "duration": "27:05",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=124706"
+  },
+  {
+   "month": 3,
+   "theme": "Hành Trình Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
+   "id": "aEXxKjgSt8M",
+   "title": "Sự rèn luyện của đức tin",
+   "duration": "32:23",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2372"
+  },
+  {
+   "month": 3,
+   "theme": "Hành Trình Luyện Rèn Đức Tin & Thói Quen Giữ Ngày Sa-bát",
+   "id": "hFmiKPmf3BY",
+   "title": "Ngày Sabát của giao ước mới",
+   "duration": "27:47",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=854"
+  },
+  {
+   "month": 4,
+   "theme": "Lễ Vượt Qua Chiếm Đất Hứa, Lễ Ngũ Tuần & Sự Sống Lại",
+   "id": "jVrCZCsKfUU",
+   "title": "Phước lành Đức Thánh Linh Lễ Ngũ Tuần",
+   "duration": "25:22",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=24337"
+  },
+  {
+   "month": 4,
+   "theme": "Lễ Vượt Qua Chiếm Đất Hứa, Lễ Ngũ Tuần & Sự Sống Lại",
+   "id": "G6cpEUHiC5c",
+   "title": "Lễ Trái Đầu Mùa và Lễ Phục Sinh",
+   "duration": "30:16",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=100257"
+  },
+  {
+   "month": 5,
+   "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem, Luật Khăn Trùm Đầu & Lễ Vượt Qua",
+   "id": "h96AEbk9LJk",
+   "title": "Đức Chúa Trời Mẹ Giêrusalem",
+   "duration": "32:59",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=44643"
+  },
+  {
+   "month": 5,
+   "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem, Luật Khăn Trùm Đầu & Lễ Vượt Qua",
+   "id": "GrcAqNMrZSA",
+   "title": "Lễ Vượt Qua và gia đình của Đức Chúa Trời",
+   "duration": "33:56",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=98508"
+  },
+  {
+   "month": 6,
+   "theme": "Lễ Vượt Qua Phá Thần Tượng (Ê-xê-chia & Giô-si-a) & Thư Tín Ngục Tù",
+   "id": "__Z5ZprXKsA",
+   "title": "Hãy giữ điều răn Lễ Vượt Qua",
+   "duration": "30:29",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=149411"
+  },
+  {
+   "month": 6,
+   "theme": "Lễ Vượt Qua Phá Thần Tượng (Ê-xê-chia & Giô-si-a) & Thư Tín Ngục Tù",
+   "id": "bZbEWyA3JiQ",
+   "title": "Thập tự giá của Đấng Christ và thập tự giá của chúng ta",
+   "duration": "30:30",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=187848"
+  },
+  {
+   "month": 7,
+   "theme": "Tái Thiết Si-ôn, Lễ Lều Tạm & Cảnh Báo Kẻ Gian Ác Đổi Luật Pháp",
+   "id": "cwxy9ECE_Eg",
+   "title": "Siôn - nơi giữ lễ trọng thể",
+   "duration": "33:23",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2142"
+  },
+  {
+   "month": 7,
+   "theme": "Tái Thiết Si-ôn, Lễ Lều Tạm & Cảnh Báo Kẻ Gian Ác Đổi Luật Pháp",
+   "id": "mthu9CpOUFI",
+   "title": "Những tội lỗi phạm đến Đức Chúa Trời và luật pháp của giao ước mới",
+   "duration": "31:57",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=271233"
+  },
+  {
+   "month": 8,
+   "theme": "Si-ôn Nơi Ban Sự Sống Đời Đời & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "Xs9rhPxoZ30",
+   "title": "Ban Arôn và ban Mênchixêđéc",
+   "duration": "31:18",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2391"
+  },
+  {
+   "month": 8,
+   "theme": "Si-ôn Nơi Ban Sự Sống Đời Đời & Thầy Tế Lễ Mên-chi-xê-đéc",
+   "id": "XVdcW_blqQE",
+   "title": "Mùi hương của Mẹ và Siôn",
+   "duration": "27:11",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=52875"
+  },
+  {
+   "month": 9,
+   "theme": "Sự Khôn Ngoan Thiên Thượng, Tiệc Rượu Nho & Tình Yêu Nhã-ca",
+   "id": "5tBnKyppXos",
+   "title": "Đức Chúa Trời là nguồn sự khôn ngoan",
+   "duration": "38:39",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=9977"
+  },
+  {
+   "month": 9,
+   "theme": "Sự Khôn Ngoan Thiên Thượng, Tiệc Rượu Nho & Tình Yêu Nhã-ca",
+   "id": "9mp5_duwK_o",
+   "title": "Điều răn của tình yêu thương",
+   "duration": "29:13",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=174996"
+  },
+  {
+   "month": 10,
+   "theme": "Tiên Tri Tiệc Rượu Nho Lâu Năm, Si-ôn Lễ Trọng & Giao Ước Mới",
+   "id": "uj5bOCM8TcM",
+   "title": "Lễ trọng thể và điều răn của Đức Chúa Trời",
+   "duration": "30:57",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2530"
+  },
+  {
+   "month": 10,
+   "theme": "Tiên Tri Tiệc Rượu Nho Lâu Năm, Si-ôn Lễ Trọng & Giao Ước Mới",
+   "id": "sRGabnNRqmk",
+   "title": "Tương lai của chúng ta và lời tiên tri",
+   "duration": "27:06",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=159701"
+  },
+  {
+   "month": 11,
+   "theme": "Đổi Thời Kỳ Luật Pháp, Dấu Ấn Đức Chúa Trời & Nước Sự Sống",
+   "id": "xtV6BwhlKVw",
+   "title": "Dấu của Đức Chúa Trời và dấu của con thú",
+   "duration": "29:20",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=45638"
+  },
+  {
+   "month": 11,
+   "theme": "Đổi Thời Kỳ Luật Pháp, Dấu Ấn Đức Chúa Trời & Nước Sự Sống",
+   "id": "ad48WTFK-kE",
+   "title": "Mẹ trên trời: Nguồn nước sự sống",
+   "duration": "26:59",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=16791"
+  },
+  {
+   "month": 12,
+   "theme": "12 Tiên Tri Nhỏ, Lễ Lều Tạm & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "9sQvFehzMag",
+   "title": "Lễ Lều Tạm và ngọn suối nước sự sống",
+   "duration": "27:11",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=52632"
+  },
+  {
+   "month": 12,
+   "theme": "12 Tiên Tri Nhỏ, Lễ Lều Tạm & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "bSxqK4dwRc0",
+   "title": "Thánh Linh Lễ Lều Tạm và ví dụ về talâng",
+   "duration": "29:21",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=126326"
+  }
+ ],
+ "fast6": [
+  {
+   "month": 1,
+   "theme": "Bốn Phúc Âm (Phần 1) – Đức Chúa Giê-xu & Lễ Vượt Qua Giao Ước Mới",
+   "id": "Y1EiWOI_wSc",
+   "title": "Lễ Vượt Qua và giao ước mới",
+   "duration": "24:33",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=42640"
+  },
+  {
+   "month": 1,
+   "theme": "Bốn Phúc Âm (Phần 1) – Đức Chúa Giê-xu & Lễ Vượt Qua Giao Ước Mới",
+   "id": "WFgNP4kZ8Ys",
+   "title": "Lễ Vượt Qua là lẽ thật làm chứng về huyết của Đấng Christ",
+   "duration": "29:28",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=35498"
+  },
+  {
+   "month": 2,
+   "theme": "Bốn Phúc Âm (Phần 2) – Thói Quen Sa-bát & Nước Sự Sống",
+   "id": "4plx7dnlJxM",
+   "title": "Ngày Sabát và phước lành của Đức Chúa Trời",
+   "duration": "30:22",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=1990"
+  },
+  {
+   "month": 2,
+   "theme": "Bốn Phúc Âm (Phần 2) – Thói Quen Sa-bát & Nước Sự Sống",
+   "id": "G0xqAghbr08",
+   "title": "Mẹ, Nguồn Nước Sự Sống",
+   "duration": "25:17",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=456"
+  },
+  {
+   "month": 3,
+   "theme": "Hội Thánh Sơ Khai & Các Thư Tín Truyền Giáo Sa-bát",
+   "id": "0iidVMEA5x8",
+   "title": "Tín ngưỡng của Hội Thánh sơ khai",
+   "duration": "27:15",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=22197"
+  },
+  {
+   "month": 3,
+   "theme": "Hội Thánh Sơ Khai & Các Thư Tín Truyền Giáo Sa-bát",
+   "id": "C4z_Ol6Zk2I",
+   "title": "Lễ Vượt Qua và đức tin của Hội Thánh sơ khai",
+   "duration": "30:38",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=42254"
+  },
+  {
+   "month": 4,
+   "theme": "Thư Tín Sứ Đồ & Lẽ Thật Đức Chúa Trời Mẹ Giê-ru-sa-lem",
+   "id": "ancePcNIFSs",
+   "title": "Giêrusalem và Mẹ trên trời",
+   "duration": "28:54",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=237207"
+  },
+  {
+   "month": 4,
+   "theme": "Thư Tín Sứ Đồ & Lẽ Thật Đức Chúa Trời Mẹ Giê-ru-sa-lem",
+   "id": "CZB5RJhHW44",
+   "title": "Gia đình Nước Thiên Đàng và Đức Chúa Trời Mẹ",
+   "duration": "33:00",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=52949"
+  },
+  {
+   "month": 5,
+   "theme": "Các Tiên Tri Cựu Ước Trọng Tâm (Ê-sai, Đa-ni-ên, Sa-cha-ri)",
+   "id": "9e3dX_mSzZg",
+   "title": "Kinh Thánh và các lời tiên tri",
+   "duration": "29:20",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=75423"
+  },
+  {
+   "month": 5,
+   "theme": "Các Tiên Tri Cựu Ước Trọng Tâm (Ê-sai, Đa-ni-ên, Sa-cha-ri)",
+   "id": "GGkltHZ8mRo",
+   "title": "Đấng An Xang Hồng và lời tiên tri",
+   "duration": "32:50",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=12612"
+  },
+  {
+   "month": 6,
+   "theme": "Khải-huyền & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "EV2FwlUkdjY",
+   "title": "Thánh Linh và Vợ Mới kêu gọi",
+   "duration": "28:28",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=14761"
+  },
+  {
+   "month": 6,
+   "theme": "Khải-huyền & Thánh Linh Cùng Vợ Mới Ban Nước Sự Sống",
+   "id": "6KWg5aHDi6k",
+   "title": "Chúng ta hãy truyền bá vinh hiển của Giêrusalem cho cả thế giới",
+   "duration": "26:58",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=197896"
+  }
+ ],
+ "cap2": [
+  {
+   "month": 1,
+   "theme": "Những Thiếu Niên Anh Hùng Đức Tin & Lắng Nghe Tiếng Đức Chúa Trời",
+   "id": "sn4F9bjkWow",
+   "title": "Đức tin vượt qua thử thách",
+   "duration": "32:59",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=190282"
+  },
+  {
+   "month": 1,
+   "theme": "Những Thiếu Niên Anh Hùng Đức Tin & Lắng Nghe Tiếng Đức Chúa Trời",
+   "id": "AbWWALe2-CM",
+   "title": "Không có gì là không thể trong thế giới của đức tin",
+   "duration": "29:07",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=78921"
+  },
+  {
+   "month": 2,
+   "theme": "Tình Yêu Thương Của Đức Chúa Giê-xu & Lòng Khiêm Nhường",
+   "id": "YNBALP3EuJY",
+   "title": "Hãy bỏ kiêu ngạo và trở nên người khiêm nhường",
+   "duration": "22:22",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=1823"
+  },
+  {
+   "month": 2,
+   "theme": "Tình Yêu Thương Của Đức Chúa Giê-xu & Lòng Khiêm Nhường",
+   "id": "YVyzViwxs_A",
+   "title": "Tình yêu thương đến từ Đức Chúa Trời",
+   "duration": "31:10",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=92614"
+  },
+  {
+   "month": 3,
+   "theme": "Lòng Hiếu Kính Cha Mẹ & Sự Khôn Ngoan Tuổi Trẻ",
+   "id": "3-5rqrjoRCU",
+   "title": "Hãy hiếu kính cha mẹ ngươi",
+   "duration": "27:25",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=12722"
+  },
+  {
+   "month": 3,
+   "theme": "Lòng Hiếu Kính Cha Mẹ & Sự Khôn Ngoan Tuổi Trẻ",
+   "id": "Ln0jr-R68rs",
+   "title": "Sự hiếu thảo hết lòng",
+   "duration": "34:58",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2436"
+  },
+  {
+   "month": 4,
+   "theme": "Lễ Vượt Qua Cây Sự Sống & Thói Quen Ngày Sa-bát Thánh",
+   "id": "Ax3CyG3lh2E",
+   "title": "Trái sự sống và Lễ Vượt Qua 2",
+   "duration": "26:06",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=10129"
+  },
+  {
+   "month": 4,
+   "theme": "Lễ Vượt Qua Cây Sự Sống & Thói Quen Ngày Sa-bát Thánh",
+   "id": "glSHOMbc7SY",
+   "title": "Đấng An Xang Hồng đến để ban trái sự sống cho chúng ta",
+   "duration": "32:45",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=92225"
+  },
+  {
+   "month": 5,
+   "theme": "Tình Bạn Thánh Sạch & Thái Độ Sống Vui Mừng",
+   "id": "tstZ8m4sT7U",
+   "title": "Tiêu điểm của cuộc sống và sự cảm tạ",
+   "duration": "31:55",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=112096"
+  },
+  {
+   "month": 5,
+   "theme": "Tình Bạn Thánh Sạch & Thái Độ Sống Vui Mừng",
+   "id": "0VO8p11fLfY",
+   "title": "Hãy cảm tạ, lại hãy tán dương",
+   "duration": "31:18",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=18511"
+  },
+  {
+   "month": 6,
+   "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem & Hy Vọng Nước Thiên Đàng",
+   "id": "XE7stHOtxg4",
+   "title": "Gia đình Nước Thiên Đàng và Đức Chúa Trời Mẹ",
+   "duration": "29:07",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=138898"
+  },
+  {
+   "month": 6,
+   "theme": "Đức Chúa Trời Mẹ Giê-ru-sa-lem & Hy Vọng Nước Thiên Đàng",
+   "id": "8wUbfHzu5TA",
+   "title": "Vinh hiển Nước Thiên Đàng",
+   "duration": "36:39",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=238221"
+  }
+ ],
+ "cap3": [
+  {
+   "month": 1,
+   "theme": "Bản Sắc Con Cái Đức Chúa Trời & Lẽ Thật Elohim",
+   "id": "VLAN1-MDFG0",
+   "title": "Đức Chúa Trời Cha Đức Chúa Trời Mẹ",
+   "duration": "30:22",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=33978"
+  },
+  {
+   "month": 1,
+   "theme": "Bản Sắc Con Cái Đức Chúa Trời & Lẽ Thật Elohim",
+   "id": "gM9FzUKFQ7E",
+   "title": "Quyền thế trở thành con cái Đức Chúa Trời và Lễ Vượt Qua",
+   "duration": "26:32",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=22639"
+  },
+  {
+   "month": 2,
+   "theme": "Giao Ước Mới & Thực Thể Tha Tội Lễ Vượt Qua",
+   "id": "tGRYBu_ze3I",
+   "title": "Sự mầu nhiệm tha tội và Lễ Vượt Qua",
+   "duration": "35:13",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=2686"
+  },
+  {
+   "month": 2,
+   "theme": "Giao Ước Mới & Thực Thể Tha Tội Lễ Vượt Qua",
+   "id": "f6sZwgLOT9Y",
+   "title": "Sự ăn năn và sự tha tội",
+   "duration": "28:07",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=82076"
+  },
+  {
+   "month": 3,
+   "theme": "Thói Quen Sa-bát & Sự Khôn Ngoan Thi Cử",
+   "id": "2WrEMLJ06CA",
+   "title": "Điều răn ngày Sabát và thờ phượng Chủ nhật",
+   "duration": "30:44",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=30236"
+  },
+  {
+   "month": 3,
+   "theme": "Thói Quen Sa-bát & Sự Khôn Ngoan Thi Cử",
+   "id": "284h-C4_Hjc",
+   "title": "Phước lành của Đức Chúa Trời và ngày Sabát",
+   "duration": "26:38",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=1106"
+  },
+  {
+   "month": 4,
+   "theme": "Sự Khôn Ngoan Đỉnh Cao & Định Hướng Tương Lai",
+   "id": "Lq3_4S13STo",
+   "title": "Mục tiêu và mục đích của đức tin",
+   "duration": "32:35",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=166295"
+  },
+  {
+   "month": 4,
+   "theme": "Sự Khôn Ngoan Đỉnh Cao & Định Hướng Tương Lai",
+   "id": "H8A0H-9f1yo",
+   "title": "Hãy suy ngẫm về tương lai của chúng ta",
+   "duration": "33:38",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=257406"
+  },
+  {
+   "month": 5,
+   "theme": "Lẽ Thật Đức Chúa Trời Mẹ & Luật Khăn Trùm Đầu",
+   "id": "rz7JiRi0hIs",
+   "title": "Đức Chúa Trời Mẹ và con cái sót lại",
+   "duration": "28:17",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=72933"
+  },
+  {
+   "month": 5,
+   "theme": "Lẽ Thật Đức Chúa Trời Mẹ & Luật Khăn Trùm Đầu",
+   "id": "JqD2ErA0TdI",
+   "title": "Cha Mẹ trên trời và các con cái",
+   "duration": "23:14",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=78509"
+  },
+  {
+   "month": 6,
+   "theme": "Ấn Bảo Vệ & Nước Sự Sống Thiên Đàng",
+   "id": "dvKzLtrAfWk",
+   "title": "Mẹ trên trời Giêrusalem, Nguồn của nước sự sống",
+   "duration": "28:30",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=261789"
+  },
+  {
+   "month": 6,
+   "theme": "Ấn Bảo Vệ & Nước Sự Sống Thiên Đàng",
+   "id": "Nmr3B8BdPmg",
+   "title": "Nơi tai vạ giáng xuống và nơi phước lành ban xuống",
+   "duration": "35:19",
+   "kind": "sermon",
+   "sourceUrl": "https://worship1.watv.org/vi/sermon?v=235295"
+  }
+ ]
+};
   DATA.DEFAULT_PLAN = "doctrinal";
   DATA.progressPercent = function (completed, total) {
     if (!total) return 0;

@@ -347,3 +347,7 @@ body {
 .video-kind { position: absolute; left: .5rem; top: .5rem; color: #fff; padding: .1rem .55rem; border-radius: 999px; font-size: .85rem; font-weight: 700; }
 .video-kind-short { background: rgba(2, 90, 140, .88); }
 .video-kind-long { background: rgba(146, 64, 14, .92); }
+
+/* v5.6: video Giảng đạo */
+.video-kind-sermon { background: rgba(21, 101, 52, .92); }
+.video-source { margin: .35rem 0 0; font-size: .9rem; }
